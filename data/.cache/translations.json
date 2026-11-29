@@ -5495,11 +5495,11 @@
     "backTranslationDiff": 0.16666666666666663
   },
   "thepushkarp/cc-gemini-plugin": {
-    "sourceHash": "7fa10386f24d82f0",
-    "chineseDescription": "把 Gemini CLI（命令行工具）集成到 Claude Code 和 Codex 里，说白了，任何 agent（智能体）都能用。",
-    "prompt": "帮我安装 cc-gemini-plugin 这个 Skill。请从 GitHub 仓库 https://github.com/thepushkarp/cc-gemini-plugin 下载全部文件，保存到 .claude/skills/cc-gemini-plugin/ 目录下，完成安装。",
-    "translatedAt": "2026-10-03T05:42:42.940Z",
-    "backTranslationDiff": 0.4285714285714286
+    "sourceHash": "9f7b5d3f7ae66339",
+    "chineseDescription": "把 Agy CLI（以前叫 gemini cli）集成到 Claude Code 和 Codex 里……说白了，任何 agent 都能用。",
+    "prompt": "请帮我安装 cc-gemini-plugin 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/thepushkarp/cc-gemini-plugin 下载全部文件（可以直接 git clone 或下载 zip 解压）；2) 在项目根目录创建 .claude/skills/cc-gemini-plugin/ 目录；3) 把下载的文件放到该目录下，确保 SKILL.md 位于 .claude/skills/cc-gemini-plugin/SKILL.md；4) 安装完成后告诉我文件结构，并简单说明怎么用。如果目录已存在，先备份再覆盖。",
+    "translatedAt": "2026-11-29T07:56:53.132Z",
+    "backTranslationDiff": 0.5555555555555556
   },
   "geeksfino/openskills": {
     "sourceHash": "727cc99990764f83",
@@ -8001,11 +8001,11 @@
     "backTranslationDiff": 1
   },
   "reticlehq/reticle": {
-    "sourceHash": "e7ec29258b768855",
-    "chineseDescription": "AI agent（智能体）能生成代码，但依然很难理解自己到底构建出了什么。Reticle 把 Jev 风格的机器原生运行时感知（machine-native runtime perception）带到了 Web 和桌面应用上。\n\n【使用场景】当你用 AI 写完前端或桌面应用，却想让它真正\"看到\"运行时的界面状态、交互行为和实际渲染结果时使用。",
-    "prompt": "请帮我安装 reticle 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/reticlehq/reticle 下载该 Skill 的全部文件；2) 在项目根目录创建 .claude/skills/reticle/ 目录；3) 把下载的文件保存到该目录下（保留原有的目录结构，比如 SKILL.md 等文件）；4) 完成后告诉我安装了哪些文件，以及这个 Skill 是做什么用的。如果 .claude/skills/ 目录不存在，请先创建。仓库地址：https://github.com/reticlehq/reticle",
-    "translatedAt": "2026-09-21T05:21:43.922Z",
-    "backTranslationDiff": 0.11764705882352944
+    "sourceHash": "4736e8cd716a6ca1",
+    "chineseDescription": "为你的 AI agent（智能体）所做的事提供证明。Reticle 会驱动真实应用——无论是在浏览器里还是在桌面上——并返回通过、失败或无法判断的结果，同时附上证据。",
+    "prompt": "请帮我安装 reticle 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/reticlehq/reticle 下载该 skill 的全部文件（可以用 git clone https://github.com/reticlehq/reticle 或直接下载仓库压缩包）；2) 在项目根目录下创建 .claude/skills/reticle/ 目录；3) 把仓库中 skill 相关文件（如 SKILL.md 及其依赖文件）复制到 .claude/skills/reticle/ 下；4) 确认目录结构正确后告诉我安装完成，并简要说明这个 skill 的用途。",
+    "translatedAt": "2026-11-29T07:56:49.410Z",
+    "backTranslationDiff": 0.33333333333333337
   },
   "desko77/claude-code-skills-1c": {
     "sourceHash": "ffb49a2bdeb35600",
@@ -9807,11 +9807,11 @@
     "backTranslationDiff": 0.33333333333333337
   },
   "mjmirza/app-store-compliance": {
-    "sourceHash": "fe67380e555e7579",
-    "chineseDescription": "帮你避开 App Store 和 Google Play 常见的审核拒绝。提供开放的操作手册（playbook）和提交前检查（pre-submission guard），收录了 125 个有据可查的拒绝案例及对应修复方法；包含隐私清单（privacy manifest）和 Data safety 检查；跟踪 117 个合规截止日期（欧盟 AI Act、DSA、COPPA、年龄相关法律）；还附带一个给 AI 编程代理（AI coding agents）用的 skill。",
-    "prompt": "请帮我安装 app-store-compliance 这个 skill。请从 GitHub 仓库 https://github.com/mjmirza/app-store-compliance 下载全部文件，保存到 .claude/skills/app-store-compliance/ 目录下，完成安装。如果目录不存在就创建它，安装完后告诉我装了哪些文件。",
-    "translatedAt": "2026-11-27T09:07:26.810Z",
-    "backTranslationDiff": 0.2068965517241379
+    "sourceHash": "572f44a05a7ddd50",
+    "chineseDescription": "帮你避开 App Store 和 Google Play 常见的审核拒绝。提供开放的操作手册（playbook）和提交前检查（pre-submission guard），收录了 128 个有据可查的拒绝案例及修复方法，包含隐私清单（privacy manifest）和 Data safety 检查，跟踪 117 个合规截止日期（EU AI Act、DSA、COPPA、年龄相关法律），并附带一个给 AI 编程代理（AI coding agents）用的 skill。",
+    "prompt": "请帮我安装 app-store-compliance 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/mjmirza/app-store-compliance 下载全部文件，保存到 .claude/skills/app-store-compliance/ 目录下，完成安装。如果目录不存在就先创建，安装完后告诉我装了哪些文件、怎么用。",
+    "translatedAt": "2026-11-29T07:56:57.655Z",
+    "backTranslationDiff": 0.10344827586206895
   },
   "innei/artideck": {
     "sourceHash": "2613669aa8f07460",
@@ -9861,5 +9861,19 @@
     "prompt": "帮我安装 agent-skills 这个技能包。请从 GitHub 仓库 https://github.com/j4flmao/agent-skills 下载全部文件，保存到 .claude/skills/agent-skills/ 目录下完成安装。如果目录不存在就先创建，下载完成后告诉我装了多少个 SKILL.md 文件。",
     "translatedAt": "2026-11-28T08:09:21.796Z",
     "backTranslationDiff": 0.15384615384615385
+  },
+  "epoko77-ai/design-diversity": {
+    "sourceHash": "8f35e0b5be8e389e",
+    "chineseDescription": "解决 AI 生成的 PPT、网站、演示文稿看起来都差不多的设计素材包，共 100 种设计风格 —— PPT 60 套（可编辑的原生 .pptx 文件）+ 网页 30 套（单文件 HTML 单页）+ HTML 演示 10 套（在浏览器里直接放映的动态幻灯片）。内含 Claude Code 的 design-pick 技能 · v5 版本，由 Opus 5.5 驱动。",
+    "prompt": "请帮我安装 design-diversity 技能：从 GitHub 仓库 https://github.com/epoko77-ai/design-diversity 下载全部文件，保存到 .claude/skills/design-diversity/ 目录下完成安装。如果该目录不存在就先创建，安装完成后告诉我怎么用。",
+    "translatedAt": "2026-11-29T07:57:01.290Z",
+    "backTranslationDiff": 0.625
+  },
+  "linklyai/linkly-ai-skills": {
+    "sourceHash": "85afdf755486b2d5",
+    "chineseDescription": "Linkly AI 的 Agent Skills（智能体技能）——让你可以在任何 AI 编程助手（AI coding agent）里搜索、浏览和阅读本地文档。",
+    "prompt": "请帮我安装 linkly-ai-skills 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/linklyai/linkly-ai-skills 下载全部文件（可以用 git clone https://github.com/linklyai/linkly-ai-skills 或直接下载压缩包）；2) 在当前项目的 .claude/skills/ 目录下创建 linkly-ai-skills 文件夹（即 .claude/skills/linkly-ai-skills/）；3) 把仓库里的文件复制到该目录中；4) 确认目录结构正确后告诉我安装完成，并简单说明这个 Skill 能做什么。",
+    "translatedAt": "2026-11-29T07:57:04.580Z",
+    "backTranslationDiff": 0.6666666666666667
   }
 }

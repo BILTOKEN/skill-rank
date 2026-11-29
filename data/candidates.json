@@ -7318,6 +7318,25 @@
     "lastPush": "2026-03-05T21:00:58Z"
   },
   {
+    "repo": "epoko77-ai/design-diversity",
+    "name": "design-diversity",
+    "description": "AI가 만든 PPT·웹사이트·발표가 다 비슷해 보이는 문제를 푸는 디자인 팩 100종 — PPT 60(편집 가능한 네이티브 .pptx) + 웹 30(단일 HTML 원페이지) + HTML 발표 10(브라우저에서 바로 발표하는 다이내믹 덱). Claude Code design-pick 스킬 포함 · v5 powered by Opus 5.5",
+    "tags": [
+      "claude-code",
+      "claude-skills",
+      "design-system",
+      "html-presentation",
+      "html-template",
+      "korean",
+      "powerpoint-template",
+      "pptx",
+      "presentation",
+      "slides"
+    ],
+    "stars": 279,
+    "lastPush": "2026-11-28T16:20:20Z"
+  },
+  {
     "repo": "goul4rt/lgpd-skills",
     "name": "lgpd-skills",
     "description": "Agent Skills de conformidade LGPD (Lei 13.709/2018), resoluções ANPD e ECA Digital (Lei 15.211/2025) — instaláveis em Claude Code, Codex, Gemini CLI, Cursor e OpenCode. 1 maestro (lgpd-audit) + 18 sub-skills.",
@@ -12019,6 +12038,28 @@
     "lastPush": "2026-10-29T03:16:19Z"
   },
   {
+    "repo": "linklyai/linkly-ai-skills",
+    "name": "linkly-ai-skills",
+    "description": "Agent Skills for Linkly AI — search, browse, and read your local documents from any AI coding agent.",
+    "tags": [
+      "agent-skills",
+      "agent-tools",
+      "ai-search",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "codex-skills",
+      "knowledge-base",
+      "local-first",
+      "mcp",
+      "memory-management",
+      "research-tool",
+      "skills"
+    ],
+    "stars": 72,
+    "lastPush": "2026-11-28T15:13:59Z"
+  },
+  {
     "repo": "summerkaze/skill-arkts-syntax-assistant",
     "name": "skill-arkts-syntax-assistant",
     "description": "ArkTS language learning and development assistant",
@@ -14222,6 +14263,29 @@
     ],
     "stars": 50,
     "lastPush": "2026-10-19T03:59:00Z"
+  },
+  {
+    "repo": "shifulegend/claude-ready",
+    "name": "claude-ready",
+    "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
+    "tags": [
+      "ai-agent",
+      "ai-agents",
+      "ai-coding",
+      "ai-engineering",
+      "ai-governance",
+      "ai-safety",
+      "ai-tools",
+      "claude-cod",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-plugins",
+      "claude-code-skill",
+      "claude-code-skills",
+      "developer-tools"
+    ],
+    "stars": 50,
+    "lastPush": "2026-11-28T21:56:53Z"
   },
   {
     "repo": "k-kolomeitsev/data-structure-protocol",
@@ -31713,6 +31777,35 @@
     "lastPush": "2026-11-18T02:33:55Z"
   },
   {
+    "repo": "digitalscapemy/super-seo",
+    "name": "super-seo",
+    "description": "Code-first, multi-agent SEO + GEO for Claude Code. /super-seo audits your codebase and localhost build with 8 specialist agents, helps you rank in Google and get cited by ChatGPT, Perplexity & Gemini, and ships every fix as code.",
+    "tags": [
+      "ai-crawlers",
+      "ai-search",
+      "claude-code",
+      "claude-code-agents",
+      "claude-code-skill",
+      "core-web-vitals",
+      "generative-engine-optimization",
+      "geo",
+      "laravel",
+      "llms-txt",
+      "multi-agent",
+      "nextjs",
+      "python",
+      "robots-txt",
+      "saas",
+      "schema-org",
+      "seo",
+      "seo-audit",
+      "sitemap",
+      "technical-seo"
+    ],
+    "stars": 6,
+    "lastPush": "2026-11-28T02:46:34Z"
+  },
+  {
     "repo": "googlarz/health-skill",
     "name": "health-skill",
     "description": "A health workspace and longevity companion for Claude — connects your labs, training, sleep, and family history so every conversation builds on the last.",
@@ -34769,6 +34862,35 @@
     "lastPush": "2026-11-27T09:48:11Z"
   },
   {
+    "repo": "calavraian/democraft",
+    "name": "democraft",
+    "description": "AI agent skill (Claude Code, Antigravity, Cursor, Codex) that autonomously navigates your web app, records screens & interactions, and renders promo ads & tutorials.",
+    "tags": [
+      "agent-skills",
+      "ai-agent-skill",
+      "antigravity",
+      "antigravity-skills",
+      "claude-code",
+      "claude-code-skill",
+      "codex",
+      "codex-skill",
+      "cursor",
+      "cursor-skills",
+      "elevenlabs",
+      "gemini",
+      "openai-tts",
+      "product-demo",
+      "promo-video",
+      "skill-md",
+      "skills-md",
+      "tts",
+      "tutorial-code",
+      "web-app-demo"
+    ],
+    "stars": 4,
+    "lastPush": "2026-11-28T09:27:05Z"
+  },
+  {
     "repo": "yslab-ai/manuscript-writing",
     "name": "manuscript-writing",
     "description": "Installable SKILL.md skill for academic manuscript revision and review with citation, evidence, and clarity checks.",
@@ -37517,6 +37639,35 @@
     ],
     "stars": 3,
     "lastPush": "2026-11-09T01:46:58Z"
+  },
+  {
+    "repo": "applelog/ascii-art-studio",
+    "name": "ascii-art-studio",
+    "description": "Describe it. Get animated ASCII art as runnable Python code. A Claude Code skill (/ascii) + NumPy rendering engine.",
+    "tags": [
+      "3d-rendering",
+      "ai-tools",
+      "animation",
+      "ascii",
+      "ascii-animation",
+      "ascii-art",
+      "christmas",
+      "claude-code",
+      "claude-code-skill",
+      "creative-coding",
+      "demoscene",
+      "generative-art",
+      "numpy",
+      "procedural-generation",
+      "pygame",
+      "python",
+      "raymarching",
+      "sdf",
+      "terminal-art",
+      "text-art"
+    ],
+    "stars": 3,
+    "lastPush": "2026-11-18T00:32:45Z"
   },
   {
     "repo": "teemoweng/lark-video2note",

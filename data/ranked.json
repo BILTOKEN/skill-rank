@@ -9268,6 +9268,30 @@
     "checkedAt": "2026-05-31T16:50:29.114Z"
   },
   {
+    "repo": "epoko77-ai/design-diversity",
+    "name": "design-diversity",
+    "description": "AI가 만든 PPT·웹사이트·발표가 다 비슷해 보이는 문제를 푸는 디자인 팩 100종 — PPT 60(편집 가능한 네이티브 .pptx) + 웹 30(단일 HTML 원페이지) + HTML 발표 10(브라우저에서 바로 발표하는 다이내믹 덱). Claude Code design-pick 스킬 포함 · v5 powered by Opus 5.5",
+    "tags": [
+      "claude-code",
+      "claude-skills",
+      "design-system",
+      "html-presentation",
+      "html-template",
+      "korean",
+      "powerpoint-template",
+      "pptx",
+      "presentation",
+      "slides"
+    ],
+    "stars": 279,
+    "lastPush": "2026-11-28T16:20:20Z",
+    "pool": "ranked",
+    "readmeLength": 1084,
+    "skillEvidence": "存在 .claude/skills/**/SKILL.md",
+    "source": "GitHub topic: claude-skills",
+    "checkedAt": "2026-11-29T07:36:50.006Z"
+  },
+  {
     "repo": "goul4rt/lgpd-skills",
     "name": "lgpd-skills",
     "description": "Agent Skills de conformidade LGPD (Lei 13.709/2018), resoluções ANPD e ECA Digital (Lei 15.211/2025) — instaláveis em Claude Code, Codex, Gemini CLI, Cursor e OpenCode. 1 maestro (lgpd-audit) + 18 sub-skills.",
@@ -15184,6 +15208,33 @@
     "checkedAt": "2026-10-30T05:56:02.802Z"
   },
   {
+    "repo": "linklyai/linkly-ai-skills",
+    "name": "linkly-ai-skills",
+    "description": "Agent Skills for Linkly AI — search, browse, and read your local documents from any AI coding agent.",
+    "tags": [
+      "agent-skills",
+      "agent-tools",
+      "ai-search",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "codex-skills",
+      "knowledge-base",
+      "local-first",
+      "mcp",
+      "memory-management",
+      "research-tool",
+      "skills"
+    ],
+    "stars": 72,
+    "lastPush": "2026-11-28T15:13:59Z",
+    "pool": "ranked",
+    "readmeLength": 1168,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-skills",
+    "checkedAt": "2026-11-29T07:36:50.006Z"
+  },
+  {
     "repo": "summerkaze/skill-arkts-syntax-assistant",
     "name": "skill-arkts-syntax-assistant",
     "description": "ArkTS language learning and development assistant",
@@ -17932,5 +17983,33 @@
     "skillEvidence": "根目录存在 SKILL.md",
     "source": "GitHub topic: claude-skills",
     "checkedAt": "2026-10-19T04:48:57.313Z"
+  },
+  {
+    "repo": "shifulegend/claude-ready",
+    "name": "claude-ready",
+    "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
+    "tags": [
+      "ai-agent",
+      "ai-agents",
+      "ai-coding",
+      "ai-engineering",
+      "ai-governance",
+      "ai-safety",
+      "ai-tools",
+      "claude-cod",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-plugins",
+      "claude-code-skill",
+      "claude-code-skills",
+      "developer-tools"
+    ],
+    "stars": 50,
+    "lastPush": "2026-11-28T21:56:53Z",
+    "pool": "ranked",
+    "readmeLength": 1002,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-code-skill",
+    "checkedAt": "2026-11-29T07:36:50.006Z"
   }
 ]
