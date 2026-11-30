@@ -9875,5 +9875,33 @@
     "prompt": "请帮我安装 linkly-ai-skills 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/linklyai/linkly-ai-skills 下载全部文件（可以用 git clone https://github.com/linklyai/linkly-ai-skills 或直接下载压缩包）；2) 在当前项目的 .claude/skills/ 目录下创建 linkly-ai-skills 文件夹（即 .claude/skills/linkly-ai-skills/）；3) 把仓库里的文件复制到该目录中；4) 确认目录结构正确后告诉我安装完成，并简单说明这个 Skill 能做什么。",
     "translatedAt": "2026-11-29T07:57:04.580Z",
     "backTranslationDiff": 0.6666666666666667
+  },
+  "skillland-io/skills": {
+    "sourceHash": "08e29fba59954c27",
+    "chineseDescription": "这套 Agent skills（智能体技能）用 Skillland 校验器来验证、修复和构建 SKILL.md 文件，适用于 Claude Code、Codex 和 Cursor。",
+    "prompt": "帮我安装一个 Claude Code skill。请从 GitHub 仓库 https://github.com/skillland-io/skills 下载全部文件，保存到 .claude/skills/skills/ 目录下（如果目录不存在就创建）。安装完成后告诉我装好了，并简单说明这个 skill 能干什么。",
+    "translatedAt": "2026-11-30T09:02:41.948Z",
+    "backTranslationDiff": 0.4285714285714286
+  },
+  "krocean/pphtml-bd": {
+    "sourceHash": "2293689219f9e287",
+    "chineseDescription": "这个技能（Skill）能让你在 PowerPoint 幻灯片里直接运行现代网页，网页是活的、能交互的，不是截图。支持 Claude Code、Codex、Gemini CLI 三种 AI 工具，底层用的是 Edge WebView2（微软的网页嵌入组件）。简单说：把网页塞进 PPT 里，还能正常动。",
+    "prompt": "请帮我安装 PPHTML-BD 这个技能。步骤：1) 从 GitHub 仓库 https://github.com/krocean/pphtml-bd 下载全部文件（可以用 git clone https://github.com/krocean/pphtml-bd 或直接下载 zip 解压）；2) 在当前项目的 .claude/skills/ 目录下创建 pphtml-bd 文件夹（如果目录不存在就先创建）；3) 把下载的文件全部放到 .claude/skills/pphtml-bd/ 里；4) 检查一下 SKILL.md 之类的说明文件是否完整，确认安装成功。仓库地址是 https://github.com/krocean/pphtml-bd ，请自己去下载，不要问我有没有提前装好。",
+    "translatedAt": "2026-11-30T09:02:46.272Z",
+    "backTranslationDiff": 0.6428571428571428
+  },
+  "julisman/founder-id": {
+    "sourceHash": "5cd0774373cd8d89",
+    "chineseDescription": "包含 18 个 Claude skill（技能），帮你在印尼正式开业前先验证生意可行性，开业后还能直接用来运营。支持印尼盾（Rupiah）、符合印尼本地规则，适用于任何行业。MIT 许可证。",
+    "prompt": "请帮我安装 founder-id 这个 Claude Code skill 包。请从 GitHub 仓库 https://github.com/julisman/founder-id 下载全部文件，保存到 .claude/skills/founder-id/ 目录下（如果目录不存在就创建）。安装完成后告诉我包含哪些 skill、各自怎么用。",
+    "translatedAt": "2026-11-30T09:02:51.366Z",
+    "backTranslationDiff": 0.4666666666666667
+  },
+  "illien-dev/quiron": {
+    "sourceHash": "3b5f45f217e56f7b",
+    "chineseDescription": "这是一个给 Claude Code、Codex 和 Cursor 用的 AI 文本去味（humanizer）技能。它会去掉 AI 写作的腔调和痕迹，再把改写后的文本跟人类写作基线做对比打分。",
+    "prompt": "帮我安装 quiron 这个技能。请从 GitHub 仓库 https://github.com/illien-dev/quiron 下载全部文件，保存到 .claude/skills/quiron/ 目录下，完成后告诉我装了哪些文件。",
+    "translatedAt": "2026-11-30T09:02:56.081Z",
+    "backTranslationDiff": 0.875
   }
 }
