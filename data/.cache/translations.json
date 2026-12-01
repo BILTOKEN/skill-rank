@@ -2030,11 +2030,11 @@
     "backTranslationDiff": 0
   },
   "garrytan/gstack": {
-    "sourceHash": "fa06d7b48c4b83ce",
-    "chineseDescription": "使用 Garry Tan 的精确 Claude Code 配置：23 个有主见的工具，分别扮演 CEO、设计师、工程经理、发布经理、文档工程师和 QA 角色。【使用场景】适合希望快速获得一套完整开发流程工具链的开发者，尤其适合独立开发者或小团队。",
-    "prompt": "请从 GitHub 仓库 https://github.com/garrytan/gstack 下载该技能的所有文件，并将它们保存到当前项目的 .claude/skills/gstack/ 目录下，完成安装。",
-    "translatedAt": "2026-05-24T08:09:17.103Z",
-    "backTranslationDiff": 0.8
+    "sourceHash": "3d7776900ffa779a",
+    "chineseDescription": "让你放心上线 AI 写的代码：提供代码审查（review）、质量保证（QA）、危险命令防护（destructive-command guard），以及自带证据的 PR（pull request），适用于 Claude Code 和其他编程 agent。",
+    "prompt": "请帮我安装 gstack 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/garrytan/gstack 下载全部文件（可以用 git clone https://github.com/garrytan/gstack 或直接下载压缩包）；2) 在项目根目录创建 .claude/skills/gstack/ 目录；3) 把仓库里的文件复制到 .claude/skills/gstack/ 下，确保 SKILL.md 等文件放在该目录中；4) 安装完成后告诉我目录结构和怎么使用。如果本地没有 git，就用 curl 下载仓库的 zip 包再解压。",
+    "translatedAt": "2026-12-01T16:55:35.123Z",
+    "backTranslationDiff": 0.4666666666666667
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "sourceHash": "cbf1ccdfb3bcda40",
@@ -2912,11 +2912,11 @@
     "backTranslationDiff": 0.09999999999999998
   },
   "agricidaniel/claude-seo": {
-    "sourceHash": "320a35ec8b34937e",
-    "chineseDescription": "Claude Code 的通用 SEO（搜索引擎优化）技能包。包含 26 个子技能（sub-skills）和 19 个子代理（sub-agents），覆盖技术 SEO、E-E-A-T、schema（结构化数据）、GEO/AEO（生成式引擎优化/答案引擎优化）、代理就绪（Agent Readiness，包括 Lighthouse Agentic Browsing、WebMCP、llms.txt）、外链（backlinks）、本地 SEO、电商 SEO、国际化 SEO、Google APIs，以及 PDF/Excel 报告生成。另有 9 个可选扩展，用于接入实时 SEO 数据。",
-    "prompt": "请帮我安装 claude-seo 这个 Claude Code 技能。请从 GitHub 仓库 https://github.com/agricidaniel/claude-seo 下载所有文件，并保存到 .claude/skills/claude-seo/ 目录下完成安装。如果目录不存在请先创建。安装完成后告诉我这个技能包含哪些子技能和子代理。",
-    "translatedAt": "2026-10-06T06:50:43.142Z",
-    "backTranslationDiff": 0.25806451612903225
+    "sourceHash": "dd62b949c1b9a6aa",
+    "chineseDescription": "这是一个给 Claude Code 用的通用 SEO 技能包。它包含 29 个子技能和 20 个子代理，覆盖技术 SEO、E-E-A-T、结构化数据（schema）、GEO/AEO、代理就绪（Lighthouse Agentic Browsing、WebMCP、llms.txt）、外链（backlinks）、本地 SEO、电商 SEO、国际化 SEO、Google API，以及 PDF/HTML/Excel 报告。另外还有 11 个可选扩展，用来接入实时 SEO 数据。",
+    "prompt": "请帮我安装 claude-seo 技能：从 GitHub 仓库 https://github.com/agricidaniel/claude-seo 下载全部文件，保存到 .claude/skills/claude-seo/ 目录下，完成安装。如果目录不存在就先创建。安装完成后告诉我怎么用。",
+    "translatedAt": "2026-12-01T16:55:31.490Z",
+    "backTranslationDiff": 0.19354838709677424
   },
   "pleaseprompto/notebooklm-skill": {
     "sourceHash": "b69c74b91c1064de",
@@ -4872,11 +4872,11 @@
     "backTranslationDiff": 0.5
   },
   "mykpono/ultimate-seo-geo": {
-    "sourceHash": "a10a27d85c398db4",
-    "chineseDescription": "给 AI 编程助手用的 SEO + GEO/AEO skill（技能包）：带评分的站点审计、AI 搜索可见性（AI Overviews、AI Mode、ChatGPT、Perplexity）、Schema.org 结构化数据、E-E-A-T 评估，内含 66 个脚本和一个 GitHub Action。支持 Claude Code、Codex、Cursor、Gemini CLI 以及任何使用 AGENTS.md 的工具。",
-    "prompt": "帮我安装一个 Claude Code skill（技能包），名字叫 ultimate-seo-geo。请你自己去 GitHub 仓库 https://github.com/mykpono/ultimate-seo-geo 把文件下载下来，保存到 .claude/skills/ultimate-seo-geo/ 目录里，完成安装。装好后告诉我这个 skill 是干什么的、怎么用。",
-    "translatedAt": "2026-11-28T08:09:07.489Z",
-    "backTranslationDiff": 0.2962962962962963
+    "sourceHash": "1751817f21ec332a",
+    "chineseDescription": "给 AI 编程助手用的 SEO + GEO/AEO skill（技能包）：带评分的站点审计、AI 搜索可见性（AI Overviews、AI Mode、ChatGPT、Perplexity）、Schema.org、E-E-A-T，内含 68 个脚本和一个 GitHub Action（自动化工作流）。支持 Claude Code、Codex、Cursor、Gemini CLI，以及任何使用 AGENTS.md 的工具。",
+    "prompt": "帮我安装一个叫 ultimate-seo-geo 的 skill。请你自己去 GitHub 仓库 https://github.com/mykpono/ultimate-seo-geo 把仓库里的文件下载下来，保存到 .claude/skills/ultimate-seo-geo/ 目录里（目录不存在就新建）。装好后告诉我这个 skill 是干什么的、怎么用。",
+    "translatedAt": "2026-12-01T16:55:46.668Z",
+    "backTranslationDiff": 0.2222222222222222
   },
   "pcx-wave/vibe-skill": {
     "sourceHash": "0e766e4e0dea1cf8",
@@ -7532,11 +7532,11 @@
     "backTranslationDiff": 0.375
   },
   "artokun/comfyui-mcp": {
-    "sourceHash": "819dffdee0035b3b",
-    "chineseDescription": "本地优先、面向智能体的 ComfyUI 控制平面——MCP 服务器 + 侧边栏智能体，支持生成图像、视频和音频，编写并运行工作流，以及用自然语言编辑实时图表，兼容任何 LLM（Claude、ChatGPT、Gemini、离线 Ollama 或任何托管模型）。包含 178 个工具、36 个 AI 技能、55 个安装包。支持本地、局域网、VPS 或 Comfy Cloud。",
-    "prompt": "请从 https://github.com/artokun/comfyui-mcp 下载 comfyui-mcp 技能文件，并保存到 .claude/skills/comfyui-mcp/ 目录中，完成安装。",
-    "translatedAt": "2026-08-02T04:12:44.399Z",
-    "backTranslationDiff": 0.9473684210526316
+    "sourceHash": "584adb16ed1aaee1",
+    "chineseDescription": "面向本地优先、agent 原生的 ComfyUI 控制平面（control plane）——包含 MCP 服务器（MCP server）和侧边栏 agent（sidebar agent），可以用自然语言生成图片、视频和音频，编写并运行工作流（workflow），还能直接编辑你正在运行的节点图（live graph）。支持任意大模型（LLM），包括 Claude、ChatGPT、Gemini、离线 Ollama 或任何托管模型。内置 38 个 MCP 工具（MCP tools）、42 个 AI 技能（AI skills）、56 个安装包（installer packs）。可部署在本地、局域网（LAN）、VPS 或 Comfy Cloud 上。",
+    "prompt": "请帮我安装 comfyui-mcp 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/artokun/comfyui-mcp 下载全部文件，保存到 .claude/skills/comfyui-mcp/ 目录下，并完成安装配置。安装完成后，请简要说明这个 Skill 的用途和基本用法。",
+    "translatedAt": "2026-12-01T16:55:43.344Z",
+    "backTranslationDiff": 0.3157894736842105
   },
   "viryazheng/recomby-geo": {
     "sourceHash": "c20dcf7e8cb6c545",
@@ -8617,11 +8617,11 @@
     "backTranslationDiff": 0.875
   },
   "mahanaicoach/google-maps-scraper-kit": {
-    "sourceHash": "82f4449371f20d65",
-    "chineseDescription": "免费开源的 Google Maps 抓取工具，用于线索生成（lead generation）。用 Python 写的，不需要 API key，也不需要 Docker。能把商家名称、电话、邮箱、网站、评分，以及 Instagram/Facebook/LinkedIn/TikTok/YouTube/X 链接导出成 CSV。44 秒就能抓 100 个带邮箱的地点；用 --grid 参数可以突破 Google 的 120 条上限。支持 MX 邮箱校验和广告像素（ad-pixel）检测。这是给 Claude Code、Codex 和 Cursor 用的 Skill。",
-    "prompt": "请帮我安装一个 Claude Code Skill，名字叫 google-maps-scraper-kit。请你自己去这个 GitHub 仓库下载：https://github.com/mahanaicoach/google-maps-scraper-kit 。把仓库里的文件保存到 .claude/skills/google-maps-scraper-kit/ 目录下，完成安装。不要假设我已经装好了，直接去下载就行。",
-    "translatedAt": "2026-11-03T07:21:27.870Z",
-    "backTranslationDiff": 0.4571428571428572
+    "sourceHash": "2e3791de922f7e65",
+    "chineseDescription": "免费开源的 Google Maps 爬虫工具，专门用来找潜在客户。能把商家的邮箱、电话、网站、评分和社交账号（Instagram、Facebook、LinkedIn、TikTok、YouTube、X）抓下来导出成 CSV。不用 API key，本地就能跑。实测用一个家庭 IP 19 分钟抓到 2,068 条线索。还能标出哪些商家已经在投 Meta 或 Google 广告。",
+    "prompt": "请帮我安装 google-maps-scraper-kit 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/mahanaicoach/google-maps-scraper-kit 下载全部文件（可以直接 git clone 或下载 zip 解压）；2) 在项目根目录创建 .claude/skills/google-maps-scraper-kit/ 目录；3) 把下载的文件全部放进这个目录；4) 确认目录里有 SKILL.md 文件，然后告诉我安装完成、怎么用。",
+    "translatedAt": "2026-12-01T16:55:39.498Z",
+    "backTranslationDiff": 0.32352941176470584
   },
   "o11y-dev/opentelemetry-skill": {
     "sourceHash": "92f2ab98ae093fbd",
@@ -9884,11 +9884,11 @@
     "backTranslationDiff": 0.4285714285714286
   },
   "krocean/pphtml-bd": {
-    "sourceHash": "2293689219f9e287",
-    "chineseDescription": "这个技能（Skill）能让你在 PowerPoint 幻灯片里直接运行现代网页，网页是活的、能交互的，不是截图。支持 Claude Code、Codex、Gemini CLI 三种 AI 工具，底层用的是 Edge WebView2（微软的网页嵌入组件）。简单说：把网页塞进 PPT 里，还能正常动。",
-    "prompt": "请帮我安装 PPHTML-BD 这个技能。步骤：1) 从 GitHub 仓库 https://github.com/krocean/pphtml-bd 下载全部文件（可以用 git clone https://github.com/krocean/pphtml-bd 或直接下载 zip 解压）；2) 在当前项目的 .claude/skills/ 目录下创建 pphtml-bd 文件夹（如果目录不存在就先创建）；3) 把下载的文件全部放到 .claude/skills/pphtml-bd/ 里；4) 检查一下 SKILL.md 之类的说明文件是否完整，确认安装成功。仓库地址是 https://github.com/krocean/pphtml-bd ，请自己去下载，不要问我有没有提前装好。",
-    "translatedAt": "2026-11-30T09:02:46.272Z",
-    "backTranslationDiff": 0.6428571428571428
+    "sourceHash": "7f9be3391e51493f",
+    "chineseDescription": "PPHTML-BD 是一个让 HTML 网页直接嵌进 PPT 幻灯片里播放的 AI agent skill（智能体技能），幻灯片放映时网页能像真的一样动起来。支持 Claude Code、Codex、Gemini CLI 等工具。",
+    "prompt": "请帮我安装 PPHTML-BD 这个 skill。步骤：1) 从 GitHub 仓库 https://github.com/krocean/pphtml-bd 下载全部文件（可以用 git clone https://github.com/krocean/pphtml-bd 或直接下载 zip 解压）；2) 在项目里创建目录 .claude/skills/pphtml-bd/；3) 把下载到的文件全部放进这个目录；4) 确认目录里有 SKILL.md 等 skill 文件，然后告诉我安装完成。如果目录已存在就先备份再覆盖。",
+    "translatedAt": "2026-12-01T16:55:50.872Z",
+    "backTranslationDiff": 0.8235294117647058
   },
   "julisman/founder-id": {
     "sourceHash": "5cd0774373cd8d89",
@@ -9903,5 +9903,33 @@
     "prompt": "帮我安装 quiron 这个技能。请从 GitHub 仓库 https://github.com/illien-dev/quiron 下载全部文件，保存到 .claude/skills/quiron/ 目录下，完成后告诉我装了哪些文件。",
     "translatedAt": "2026-11-30T09:02:56.081Z",
     "backTranslationDiff": 0.875
+  },
+  "openclaudia/openclaudia-skills": {
+    "sourceHash": "1879d1065dacac4e",
+    "chineseDescription": "这是一套给 Claude Code、Codex 等 AI 编程助手（AI coding agent）用的开源营销技能包（marketing skills），一共 78 个。覆盖 SEO、GEO、内容（content）、邮件（email）、广告（ads）、数据分析（analytics）和增长（growth）。说白了就是让 AI 帮你干营销活的一套现成工具。",
+    "prompt": "帮我安装 openclaudia-skills 这个技能包。请从 GitHub 仓库 https://github.com/openclaudia/openclaudia-skills 下载全部文件，保存到 .claude/skills/openclaudia-skills/ 目录下，完成后告诉我装了哪些技能。",
+    "translatedAt": "2026-12-01T16:55:54.822Z",
+    "backTranslationDiff": 0.1875
+  },
+  "shifulegend/claude-ready": {
+    "sourceHash": "c7bdf1c49fc30399",
+    "chineseDescription": "一个叫 /claude-ready 的 Skill（技能），一条命令就能审计任意仓库（repo），并自动搭建精简的 CLAUDE.md、按范围划分的规则（scoped rules）、权限配置（permissions）和钩子（hooks）。",
+    "prompt": "请帮我安装 claude-ready 这个 Skill。请从 GitHub 仓库 https://github.com/shifulegend/claude-ready 下载全部文件，保存到 .claude/skills/claude-ready/ 目录下，完成安装。安装好后告诉我怎么用。",
+    "translatedAt": "2026-12-01T16:55:58.428Z",
+    "backTranslationDiff": 0.23076923076923073
+  },
+  "yudig12/ganeko-skills": {
+    "sourceHash": "74425319399cd98d",
+    "chineseDescription": "我实际在用的原子化 Claude Code skills（技能）：可以只装一个，也可以全装，每个 skill 只干一件事。",
+    "prompt": "帮我安装 ganeko-skills。请从 GitHub 仓库 https://github.com/yudig12/ganeko-skills 下载全部文件，保存到 .claude/skills/ganeko-skills/ 目录下，完成后告诉我装了哪些 skill、各自是干什么的。",
+    "translatedAt": "2026-12-01T16:56:01.135Z",
+    "backTranslationDiff": 0.19999999999999996
+  },
+  "mingo07-dev/clean_your_phone": {
+    "sourceHash": "25d99fd268d504f6",
+    "chineseDescription": "🧹📱 你的 AI 手机技师：一个 Claude Code skill（技能），能安全地给任何 Android 手机做精简（debloat），免 root（无需获取超级用户权限），全程可回滚；还能帮你检查 iPhone 的隐私设置。它会先问你，逐个解释每个 App 是干嘛的，只删你点头同意的那部分。",
+    "prompt": "请帮我安装一个 Claude Code skill（技能），名字叫 clean_your_phone。请你自己去 GitHub 仓库 https://github.com/mingo07-dev/clean_your_phone 下载这个仓库里的所有文件，然后保存到项目的 .claude/skills/clean_your_phone/ 目录下（如果目录不存在就新建）。安装完成后，告诉我这个 skill 怎么用，以及它需要哪些前置条件。",
+    "translatedAt": "2026-12-01T16:56:04.657Z",
+    "backTranslationDiff": 0.3076923076923077
   }
 }
