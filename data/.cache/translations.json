@@ -5187,11 +5187,11 @@
     "backTranslationDiff": 0.9333333333333333
   },
   "smnandre/symfony-ux-skills": {
-    "sourceHash": "071a69ee44c36ccf",
-    "chineseDescription": "为 Claude、Gemini、Codex 等 AI 提供的 Symfony UX 技能，涵盖 Live Component（实时组件）、Twig Component（Twig 组件）、Turbo、Stimulus 等。",
-    "prompt": "请从 https://github.com/smnandre/symfony-ux-skills 下载仓库文件，并将所有内容保存到 .claude/skills/symfony-ux-skills/ 目录下，完成安装。",
-    "translatedAt": "2026-05-30T13:45:33.639Z",
-    "backTranslationDiff": 0.19999999999999996
+    "sourceHash": "594ca5f50818fc7f",
+    "chineseDescription": "这是给 Claude、Gemini、Codex 用的 Symfony UX Agent Skills（智能体技能包），涵盖 Live Component（实时组件）、Twig Component（Twig 组件）、Turbo、Stimulus、Toolkit（工具包）、Upload（上传）、Twig 这些内容，帮你在 Symfony Web 应用里搭出现代化的前端界面。",
+    "prompt": "请帮我安装 symfony-ux-skills 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/smnandre/symfony-ux-skills 下载全部文件（可以直接 git clone https://github.com/smnandre/symfony-ux-skills.git 到临时目录，或用 curl 拉取仓库压缩包）；2) 在当前项目的 .claude/skills/ 目录下创建 symfony-ux-skills 文件夹（即 .claude/skills/symfony-ux-skills/）；3) 把仓库里的文件复制到这个目录，确保 SKILL.md 等技能文件放在 .claude/skills/symfony-ux-skills/ 根目录下；4) 安装完成后列出目录内容确认安装成功。如果 .claude/skills/ 目录不存在就先创建。",
+    "translatedAt": "2026-12-02T22:06:04.787Z",
+    "backTranslationDiff": 0.16666666666666663
   },
   "sivaprasadreddy/sivalabs-agent-skills": {
     "sourceHash": "3304ce806b34b3f9",
@@ -5789,11 +5789,11 @@
     "backTranslationDiff": 0.8181818181818181
   },
   "brycewang-stanford/auto-empirical-research-skills": {
-    "sourceHash": "9d3e07639f292148",
-    "chineseDescription": "🔬 精心整理的 23,000+ 个 Agent 技能，覆盖 8 个社会科学学科的实证研究。CoPaper.AI 可在 20 分钟内完成一篇可复现的规范实证论文，并支持用户上传技能。-- 由斯坦福 REAP 的 CoPaper.AI 维护。【使用场景】适用于社会科学实证研究，快速获取大量 Agent 技能以辅助论文写作和数据分析。",
-    "prompt": "请自动安装该技能库：从 GitHub 仓库 https://github.com/brycewang-stanford/auto-empirical-research-skills 下载所有文件，并将其保存到 .claude/skills/auto-empirical-research-skills/ 目录下（如果目录不存在则创建），完成安装。",
-    "translatedAt": "2026-05-31T16:24:47.354Z",
-    "backTranslationDiff": 0.1578947368421053
+    "sourceHash": "0af7a82859c594b9",
+    "chineseDescription": "这是一个精选的 AI Agent 技能库（skills），收录了 23,000 多个技能，覆盖 8 大社会科学学科，专门用于可复现的实证研究（empirical research）。用户可以自己上传技能。由斯坦福 REAP 的 CoPaper.AI 团队维护，StatsPAI 也是他们做的。",
+    "prompt": "帮我安装 Auto-Empirical-Research-Skills 技能库。请从 GitHub 仓库 https://github.com/brycewang-stanford/auto-empirical-research-skills 下载全部文件，保存到 .claude/skills/auto-empirical-research-skills/ 目录下，完成安装。如果目录不存在就先创建，装完后告诉我装了哪些内容。",
+    "translatedAt": "2026-12-02T22:05:57.580Z",
+    "backTranslationDiff": 0.4347826086956522
   },
   "davila7/claude-code-templates": {
     "sourceHash": "a9e8da8061b4ddf9",
@@ -7693,11 +7693,11 @@
     "backTranslationDiff": 0.4444444444444444
   },
   "openfate-ai/openfate-mcp": {
-    "sourceHash": "5ba57cb1aa42dc81",
-    "chineseDescription": "OpenFate 八字 MCP 服务器，支持确定性四柱计算、真太阳时、地支相互作用以及反向八字查询。",
-    "prompt": "请从 https://github.com/openfate-ai/openfate-mcp 下载文件，并保存到 .claude/skills/openfate-mcp/ 目录完成安装。",
-    "translatedAt": "2026-07-08T04:12:52.116Z",
-    "backTranslationDiff": 0.19999999999999996
+    "sourceHash": "a3271d56159ad984",
+    "chineseDescription": "给 Claude 和 Cursor 用的八个本地八字工具。可以用真太阳时（True Solar Time）排盘，也能从四柱反推日期。拿任铁樵自记的八字试一次四柱反查，不需要 OpenFate API 金钥。",
+    "prompt": "帮我安装 openfate-mcp 这个 skill。请从 GitHub 仓库 https://github.com/openfate-ai/openfate-mcp 下载所有文件，保存到 .claude/skills/openfate-mcp/ 目录下，完成后告诉我装好了没、目录里都有哪些文件。",
+    "translatedAt": "2026-12-02T22:06:07.950Z",
+    "backTranslationDiff": 0.368421052631579
   },
   "publisher-skill/publisher": {
     "sourceHash": "d8f80f6ee3169c8a",
@@ -8694,11 +8694,11 @@
     "backTranslationDiff": 0.9
   },
   "matteotitta/repo-structure-in-house": {
-    "sourceHash": "99624aa934081e6e",
-    "chineseDescription": "给企业内部营销人员（in-house marketer）用的仓库结构方案：让 Claude Code 在动笔之前先了解你公司的背景信息。包含文件夹布局、11 个上下文技能（context skills），以及一个填好内容的完整示例。",
-    "prompt": "请帮我安装一个 Claude Code Skill，名称是 repo-structure-in-house。\n\n请从 GitHub 仓库 https://github.com/matteotitta/repo-structure-in-house 下载该 Skill 的所有文件，并保存到 .claude/skills/repo-structure-in-house/ 目录下完成安装。\n\n具体步骤：\n1. 克隆或下载 https://github.com/matteotitta/repo-structure-in-house 仓库内容\n2. 在项目根目录创建 .claude/skills/repo-structure-in-house/ 目录\n3. 把仓库里的 Skill 文件（包括 SKILL.md 及相关资源）放到该目录下\n4. 确认安装完成后告诉我这个 Skill 怎么用\n\n如果目录已存在，请先备份或提示我。",
-    "translatedAt": "2026-10-15T05:10:57.620Z",
-    "backTranslationDiff": 0.8823529411764706
+    "sourceHash": "f41769c7bf1fed8e",
+    "chineseDescription": "面向企业内部营销人员的仓库结构（repo structure）方案，让 Claude Code 每次写作时都能读取你公司的背景信息。包含文件夹布局和一个填好内容的示例。",
+    "prompt": "请帮我安装一个 Claude Code Skill，名称是 repo-structure-in-house。请从 GitHub 仓库 https://github.com/matteotitta/repo-structure-in-house 下载全部文件，并保存到 .claude/skills/repo-structure-in-house/ 目录下完成安装。安装完成后告诉我装好了，并简单说明这个 skill 是干什么用的。",
+    "translatedAt": "2026-12-02T22:06:22.618Z",
+    "backTranslationDiff": 0.2941176470588235
   },
   "shadowswaps/rea-reconstruction-companion": {
     "sourceHash": "43a43633fec398ad",
@@ -9527,11 +9527,11 @@
     "backTranslationDiff": 0.2777777777777778
   },
   "kajisho5/ffmpeg-skill": {
-    "sourceHash": "3ce765b8b5e8c543",
-    "chineseDescription": "给编码 agent（coding agent）用的本地视频编辑器：42 个 FFmpeg 工具，带机器可读的契约（machine-readable contract）和 MCP 服务器（MCP server），支持 Claude Code、Cursor 和 Codex。能剪切、加字幕、改画幅（reframe）、调响度（loudness）、按平台导出。全程本地跑，不上云，不需要 API key。",
-    "prompt": "帮我安装 ffmpeg-skill 这个 Claude Code 技能。请从 GitHub 仓库 https://github.com/kajisho5/ffmpeg-skill 下载全部文件，保存到 .claude/skills/ffmpeg-skill/ 目录下（如果目录不存在就创建）。安装完成后，检查一下目录结构，告诉我装了哪些文件、怎么用。",
-    "translatedAt": "2026-11-16T06:55:42.957Z",
-    "backTranslationDiff": 0.21739130434782605
+    "sourceHash": "de0bc19674316c09",
+    "chineseDescription": "给编码 agent（coding agent）用的本地视频编辑器：包含 41 个 FFmpeg 工具，提供机器可读的契约（machine-readable contract）和 MCP server（模型上下文协议服务器），支持 Claude Code、Cursor 和 Codex。可做剪切、字幕（captions）、画面重构图（reframe）、响度（loudness）调整、各平台导出。全程本地运行，不上云，不需要 API key。",
+    "prompt": "请帮我安装 ffmpeg-skill 这个 Claude Code 技能。步骤：1) 从 GitHub 仓库 https://github.com/kajisho5/ffmpeg-skill 下载全部文件（可以用 git clone https://github.com/kajisho5/ffmpeg-skill 或直接下载 zip 解压）；2) 在当前项目的 .claude/skills/ffmpeg-skill/ 目录下创建技能目录（如果目录不存在就新建）；3) 把仓库里的技能文件（包括 SKILL.md 及配套脚本、配置等）复制到 .claude/skills/ffmpeg-skill/ 下；4) 检查依赖是否齐全（比如 ffmpeg 是否已安装），如有缺失请告诉我怎么装；5) 安装完成后确认目录结构和 SKILL.md 是否就位，并简要说明怎么使用。",
+    "translatedAt": "2026-12-02T22:05:53.747Z",
+    "backTranslationDiff": 0.4347826086956522
   },
   "erkamyaman/unslopovich": {
     "sourceHash": "455a7fa794256228",
@@ -9541,11 +9541,11 @@
     "backTranslationDiff": 0.6
   },
   "krisyangdev/motionboard": {
-    "sourceHash": "0ab5a516cbf29a1d",
-    "chineseDescription": "用 Claude Code 或 Codex 制作发布视频和动态图形（motion graphics）：免费的 HyperFrames 技能（skill），外加 48 个镜头配方（shot recipes），包括匹配剪辑（match cut）、logo 揭示（logo reveal）、动态排版（kinetic typography）、液态玻璃效果（liquid glass effect）。",
-    "prompt": "请帮我安装 motionboard 这个 Claude Code 技能（skill）。请从 GitHub 仓库 https://github.com/krisyangdev/motionboard 下载全部文件，保存到 .claude/skills/motionboard/ 目录下，完成后告诉我安装结果和这个技能的用法。",
-    "translatedAt": "2026-11-26T08:54:59.019Z",
-    "backTranslationDiff": 0.26086956521739135
+    "sourceHash": "4a94ab5a214d7a7e",
+    "chineseDescription": "用 Claude Code 或 Codex 制作发布视频和动态图形（motion graphics）：免费的 HyperFrames 技能（skill），外加 100 个镜头配方（shot recipes），包括匹配剪辑（match cut）、logo 揭示（logo reveal）、动态排版（kinetic typography）、液态玻璃效果（liquid glass effect）。",
+    "prompt": "请帮我安装 motionboard 这个 Claude Code 技能。请从 GitHub 仓库 https://github.com/krisyangdev/motionboard 下载全部文件，保存到 .claude/skills/motionboard/ 目录下（如果目录不存在就创建）。安装完成后告诉我这个技能能做什么、怎么用。",
+    "translatedAt": "2026-12-02T22:06:00.722Z",
+    "backTranslationDiff": 0.3913043478260869
   },
   "next-token-tv/next-token-skill": {
     "sourceHash": "46b53af431aa07c4",
@@ -9898,11 +9898,11 @@
     "backTranslationDiff": 0.4666666666666667
   },
   "illien-dev/quiron": {
-    "sourceHash": "3b5f45f217e56f7b",
-    "chineseDescription": "这是一个给 Claude Code、Codex 和 Cursor 用的 AI 文本去味（humanizer）技能。它会去掉 AI 写作的腔调和痕迹，再把改写后的文本跟人类写作基线做对比打分。",
-    "prompt": "帮我安装 quiron 这个技能。请从 GitHub 仓库 https://github.com/illien-dev/quiron 下载全部文件，保存到 .claude/skills/quiron/ 目录下，完成后告诉我装了哪些文件。",
-    "translatedAt": "2026-11-30T09:02:56.081Z",
-    "backTranslationDiff": 0.875
+    "sourceHash": "3f3e63b8dff141aa",
+    "chineseDescription": "给 Claude Code、Codex 和 Cursor 用的 AI 文本人性化（humanizer）技能。把 AI 生成的文字改得像人写的：去掉 AI 味（AI slop）和各种 AI 写作痕迹，然后再拿改写结果跟真人写作做对比测量。",
+    "prompt": "帮我安装 quiron 这个技能。请从 GitHub 仓库 https://github.com/illien-dev/quiron 下载全部文件，保存到 .claude/skills/quiron/ 目录下，完成安装。如果目录不存在就先创建。装好后告诉我怎么用。",
+    "translatedAt": "2026-12-02T22:06:15.328Z",
+    "backTranslationDiff": 0.9444444444444444
   },
   "openclaudia/openclaudia-skills": {
     "sourceHash": "1879d1065dacac4e",
@@ -9931,5 +9931,26 @@
     "prompt": "请帮我安装一个 Claude Code skill（技能），名字叫 clean_your_phone。请你自己去 GitHub 仓库 https://github.com/mingo07-dev/clean_your_phone 下载这个仓库里的所有文件，然后保存到项目的 .claude/skills/clean_your_phone/ 目录下（如果目录不存在就新建）。安装完成后，告诉我这个 skill 怎么用，以及它需要哪些前置条件。",
     "translatedAt": "2026-12-01T16:56:04.657Z",
     "backTranslationDiff": 0.3076923076923077
+  },
+  "eneskeremaydin/seniormode": {
+    "sourceHash": "ca4e54bb15fc31ab",
+    "chineseDescription": "给 AI 编程助手（coding agent）用的实战工程经验知识库。",
+    "prompt": "请帮我安装 SeniorMode 这个 Claude Code Skill。步骤：1）从 GitHub 仓库 https://github.com/eneskeremaydin/seniormode 下载全部文件（可以用 git clone 或直接抓取仓库内容）；2）在当前项目的 .claude/skills/seniormode/ 目录下创建并保存这些文件（如果目录不存在就先创建）；3）确认 SKILL.md 等文件已就位，并告诉我安装完成、怎么用。仓库地址是 https://github.com/eneskeremaydin/seniormode ，请直接去下载，不要假设我已经装好了。",
+    "translatedAt": "2026-12-02T22:06:11.801Z",
+    "backTranslationDiff": 0.4
+  },
+  "alphamao1/alphamao-technology-mapping": {
+    "sourceHash": "f0536102f4218a88",
+    "chineseDescription": "追踪前沿硬科技（hard-tech）领域里谁做了什么——把论文、实验室和衍生公司（spin-off）梳理成清晰的技术谱系图（technical lineage map）。",
+    "prompt": "请帮我安装一个 Claude Code Skill。请从 GitHub 仓库 https://github.com/alphamao1/alphamao-technology-mapping 下载该 Skill 的全部文件，并保存到 .claude/skills/alphamao-technology-mapping/ 目录下（如果目录不存在就创建）。安装完成后，确认文件已就位，并简要告诉我这个 Skill 是做什么的、怎么使用。",
+    "translatedAt": "2026-12-02T22:06:18.869Z",
+    "backTranslationDiff": 0.9285714285714286
+  },
+  "kehanliu/anim-slides": {
+    "sourceHash": "0bb20d46cd79ed15",
+    "chineseDescription": "这个 Agent Skill（智能体技能）能把无聊的幻灯片和文档变成带动画的、自包含的 SVG 图表（可独立运行，不依赖外部资源）。支持 Claude Code、Codex、Cursor、Copilot 等 10 多个智能体。",
+    "prompt": "请帮我安装 anim-slides 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/kehanliu/anim-slides 下载全部文件（可以用 git clone https://github.com/kehanliu/anim-slides 或直接下载压缩包）；2) 在当前项目的 .claude/skills/anim-slides/ 目录下创建文件夹（如果不存在就新建）；3) 把下载的文件全部放进去，确保 SKILL.md 等文件位于 .claude/skills/anim-slides/ 根目录；4) 安装完成后告诉我文件结构，并说明怎么使用。",
+    "translatedAt": "2026-12-02T22:06:25.918Z",
+    "backTranslationDiff": 0.3157894736842105
   }
 }
