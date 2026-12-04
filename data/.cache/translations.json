@@ -2786,11 +2786,11 @@
     "backTranslationDiff": 0.19999999999999996
   },
   "mvanhorn/last30days-skill": {
-    "sourceHash": "ee626e3e638bfc9b",
-    "chineseDescription": "一个 AI agent 技能，可以在 Reddit、X（Twitter）、YouTube、HN（Hacker News）、Polymarket 以及整个网络上研究任何话题，然后综合生成一个有依据的摘要。【使用场景】当你需要快速了解某个话题在各大社交平台和网络上的讨论情况时，可以用这个技能。",
-    "prompt": "请从 https://github.com/mvanhorn/last30days-skill 下载该技能，并将所有文件保存到 .claude/skills/last30days-skill/ 目录下，完成安装。",
-    "translatedAt": "2026-05-24T12:47:52.423Z",
-    "backTranslationDiff": 0.3076923076923077
+    "sourceHash": "2bc8c4b134da27f4",
+    "chineseDescription": "排名第一的 agentic（智能体驱动）社交搜索引擎。这是一个 AI agent skill（智能体技能），能跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15+ 个来源研究任何话题。",
+    "prompt": "帮我安装一个 Claude Code skill，名字叫 last30days-skill。请你自己去这个 GitHub 仓库下载：https://github.com/mvanhorn/last30days-skill ，把仓库里的文件保存到 .claude/skills/last30days-skill/ 目录下，完成安装。装好后告诉我这个 skill 怎么用。",
+    "translatedAt": "2026-12-04T01:37:27.232Z",
+    "backTranslationDiff": 0.19999999999999996
   },
   "k-dense-ai/claude-scientific-skills": {
     "sourceHash": "af97b3e874423688",
@@ -4802,11 +4802,11 @@
     "backTranslationDiff": 1
   },
   "borghei/claude-skills": {
-    "sourceHash": "64dc82d46384bf81",
-    "chineseDescription": "这个技能包里有 403 个 AI 技能（skills）、76 个专家级 agent（智能体），还有 973 个基于 Python 标准库（stdlib）的工具，基本覆盖各类团队的需求：工程研发、UI/UX 设计、产品管理（PM）、市场营销、高管层（C-level）、合规、业务运营、研究、创业者，另外还带一套 LinkedIn 工具包。支持装在 Claude Code、Cursor、Codex、Gemini、Copilot 等 10 多个 AI 助手上。",
+    "sourceHash": "1af586ea95a71a7b",
+    "chineseDescription": "这个技能包里有 411 个 AI 技能（skills）、16 个智能体（agents），还有 1,099 个基于 Python 标准库（stdlib）的工具，基本覆盖各类团队的需求：工程、UI/UX 设计、产品管理（PM）、市场、高管（C-level）、合规、业务运营、研究、创始人，另外还带一套 LinkedIn 工具包。支持装在 Claude Code、Cursor、Codex、Gemini、Copilot 等 10 多个 AI 助手上。",
     "prompt": "帮我安装 Claude-Skills 技能包。请从 GitHub 仓库 https://github.com/borghei/claude-skills 下载全部文件，保存到 .claude/skills/claude-skills/ 目录下，完成后告诉我装了哪些内容。",
-    "translatedAt": "2026-11-09T07:07:19.404Z",
-    "backTranslationDiff": 0.3793103448275862
+    "translatedAt": "2026-12-04T01:37:43.393Z",
+    "backTranslationDiff": 0.1724137931034483
   },
   "jnmetacode/ai-shortfilm-prompts": {
     "sourceHash": "4570a7e0938691ce",
@@ -6321,11 +6321,11 @@
     "backTranslationDiff": 0.3571428571428571
   },
   "virgiliojr94/book-to-skill": {
-    "sourceHash": "3d3ce66fc2535479",
-    "chineseDescription": "把任何技术书籍的 PDF 转成一个 Claude Code Skill，方便你在工作中学习、查阅和使用。",
-    "prompt": "请从 https://github.com/virgiliojr94/book-to-skill 下载项目文件，保存到 .claude/skills/book-to-skill/ 目录，完成安装。",
-    "translatedAt": "2026-05-31T17:02:28.074Z",
-    "backTranslationDiff": 0.41666666666666663
+    "sourceHash": "dce6bf5a278ddb10",
+    "chineseDescription": "把书籍和文档变成结构化的、按需调用的 Agent Skills（智能体技能）——随时可以学习、查阅，并在各种 AI 智能体之间应用这些知识。",
+    "prompt": "请帮我安装 book-to-skill 这个 Skill。请从 GitHub 仓库 https://github.com/virgiliojr94/book-to-skill 下载全部文件，并保存到 .claude/skills/book-to-skill/ 目录下，完成安装。安装好后告诉我怎么用。",
+    "translatedAt": "2026-12-04T01:37:33.512Z",
+    "backTranslationDiff": 0.5333333333333333
   },
   "fireredteam/firered-openstoryline": {
     "sourceHash": "fdc85d353aa7b74f",
@@ -7693,11 +7693,11 @@
     "backTranslationDiff": 0.4444444444444444
   },
   "openfate-ai/openfate-mcp": {
-    "sourceHash": "a3271d56159ad984",
-    "chineseDescription": "给 Claude 和 Cursor 用的八个本地八字工具。可以用真太阳时（True Solar Time）排盘，也能从四柱反推日期。拿任铁樵自记的八字试一次四柱反查，不需要 OpenFate API 金钥。",
-    "prompt": "帮我安装 openfate-mcp 这个 skill。请从 GitHub 仓库 https://github.com/openfate-ai/openfate-mcp 下载所有文件，保存到 .claude/skills/openfate-mcp/ 目录下，完成后告诉我装好了没、目录里都有哪些文件。",
-    "translatedAt": "2026-12-02T22:06:07.950Z",
-    "backTranslationDiff": 0.368421052631579
+    "sourceHash": "2102193f7da5daa5",
+    "chineseDescription": "OpenFate 命盘 MCP（Model Context Protocol），内置 16 个本地工具，让 Claude、Cursor 能排八字、紫微斗数和西洋占星。可查询 83 条紫微格局、36 种占星图形，逐项核对星曜与角距。三个数据库合计 3,336,072 笔命盘样本、43,368,936 章繁体中文解读。不需要 OpenFate API 密钥。",
+    "prompt": "请帮我安装 openfate-mcp 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/openfate-ai/openfate-mcp 下载全部文件（可以用 git clone https://github.com/openfate-ai/openfate-mcp.git 或直接下载压缩包）；2) 在项目根目录创建 .claude/skills/openfate-mcp/ 目录；3) 把仓库里的文件复制到该目录下，确保 SKILL.md 和所有脚本、配置文件都在；4) 检查依赖并按仓库 README 完成配置；5) 告诉我安装结果和怎么用。",
+    "translatedAt": "2026-12-04T01:37:46.963Z",
+    "backTranslationDiff": 0.7777777777777778
   },
   "publisher-skill/publisher": {
     "sourceHash": "d8f80f6ee3169c8a",
@@ -8148,11 +8148,11 @@
     "backTranslationDiff": 0.125
   },
   "ryze-ai-adgent/open-seo-mcp-skills": {
-    "sourceHash": "f1634f47136379fb",
-    "chineseDescription": "免费的 SEO MCP 服务器（MCP server），加上开源的 SEO 和 GEO 技能（skills），专为 Claude 打造：关键词研究、排名跟踪、网站审计、外链分析，以及基于你真实 GSC/GA4/广告数据的 AI 可见度分析。安装命令：claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
-    "prompt": "请帮我安装 open-seo-mcp-skills 这个 Claude Code 技能。请执行以下步骤：\n\n1. 从 GitHub 仓库 https://github.com/ryze-ai-adgent/open-seo-mcp-skills 下载所有文件\n2. 在项目根目录创建 .claude/skills/open-seo-mcp-skills/ 目录\n3. 把下载的文件保存到该目录中\n4. 完成后告诉我安装成功，并简单说明这个技能能做什么\n\n注意：如果 .claude/skills/ 目录不存在，请先创建。如果 git 可用，可以直接用 git clone https://github.com/ryze-ai-adgent/open-seo-mcp-skills 然后移动到目标目录。",
-    "translatedAt": "2026-09-24T05:19:22.230Z",
-    "backTranslationDiff": 0.8095238095238095
+    "sourceHash": "3e534064fd1d6dfc",
+    "chineseDescription": "这套 Claude skills（技能）用于 SEO 审计、关键词研究、排名跟踪和 AI 引荐分析，底层通过 Ryze AI MCP connector（连接器）来调用数据。",
+    "prompt": "请帮我安装 open-seo-mcp-skills 这个 Claude Code skill。步骤：1) 从 GitHub 仓库 https://github.com/ryze-ai-adgent/open-seo-mcp-skills 下载全部文件（可以用 git clone 或直接下载 zip 解压）；2) 在当前项目的 .claude/skills/open-seo-mcp-skills/ 目录下创建文件夹并放入下载的文件；3) 确认目录结构正确后告诉我安装完成，并简单说明怎么用。",
+    "translatedAt": "2026-12-04T01:37:36.896Z",
+    "backTranslationDiff": 0.16666666666666663
   },
   "chen3tu/interview-master-skill": {
     "sourceHash": "7e5b7ce044ce8815",
@@ -9310,11 +9310,11 @@
     "backTranslationDiff": 0.75
   },
   "vibha-ramprakash/claude-video-effects": {
-    "sourceHash": "c65369904e55f272",
-    "chineseDescription": "给 Claude Code 用的 51 个免费视频特效（video effects）：丢一段口播视频（talking-head clip）进去，输入 /effects orbit 就能用。支持人脸追踪（face tracking）、头部后方图层（behind-your-head layers）。出自 @vibha.in.progress 的 Hop Studio。",
-    "prompt": "帮我安装 claude-video-effects 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/vibha-ramprakash/claude-video-effects 下载全部文件，保存到 .claude/skills/claude-video-effects/ 目录下（没有这个目录就自己创建），完成后告诉我装了哪些文件、怎么用。",
-    "translatedAt": "2026-11-10T07:49:45.725Z",
-    "backTranslationDiff": 0.16666666666666663
+    "sourceHash": "e69f721c31416654",
+    "chineseDescription": "给 Claude Code 用的 56 个免费视频特效（video effects）：丢一段口播视频（talking-head clip）进去，输入 /effects orbit 就能用。支持人脸追踪（face tracking）、头部后方图层（behind-your-head layers）。出自 Hop Studio，作者 @vibha.in.progress。",
+    "prompt": "帮我安装 claude-video-effects 这个 Skill。请你自己去 GitHub 仓库 https://github.com/vibha-ramprakash/claude-video-effects 下载全部文件，保存到 .claude/skills/claude-video-effects/ 目录下（如果目录不存在就创建）。装好后告诉我怎么用，比如输入 /effects orbit 这类命令。",
+    "translatedAt": "2026-12-04T01:37:39.981Z",
+    "backTranslationDiff": 0.2222222222222222
   },
   "pqthangv/autointernshipclaude": {
     "sourceHash": "df4dee981e1c7de6",
@@ -9653,11 +9653,11 @@
     "backTranslationDiff": 0.29032258064516125
   },
   "erkamyaman/rust-anything": {
-    "sourceHash": "281aa68b240556a9",
-    "chineseDescription": "把现有应用一块一块地重写成 Rust（Rust），每一步都跟原版对照验证。支持 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。",
-    "prompt": "请帮我安装 rust-anything 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/erkamyaman/rust-anything 下载全部文件（可以用 git clone https://github.com/erkamyaman/rust-anything 或直接抓取仓库内容）；2) 在项目根目录创建 .claude/skills/rust-anything/ 目录；3) 把下载到的 Skill 文件（包括 SKILL.md 及所有相关文件）放到该目录下；4) 确认目录结构正确后告诉我安装完成，并简要说明怎么用。",
-    "translatedAt": "2026-11-27T09:07:23.026Z",
-    "backTranslationDiff": 0.4
+    "sourceHash": "991e3a7fe33c8bd7",
+    "chineseDescription": "把你的应用一块一块地用 Rust 重写，每一步都和原版对照验证。支持 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。",
+    "prompt": "请帮我安装 rust-anything 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/erkamyaman/rust-anything 下载全部文件（可以用 git clone https://github.com/erkamyaman/rust-anything 或直接抓取仓库内容）；2) 在项目根目录创建 .claude/skills/rust-anything/ 目录；3) 把下载到的 Skill 文件（包括 SKILL.md 及所有相关文件）放到该目录下；4) 确认目录结构正确后告诉我安装完成，并简要说明这个 Skill 的用途。",
+    "translatedAt": "2026-12-04T01:37:30.547Z",
+    "backTranslationDiff": 0.4285714285714286
   },
   "mankidev/antialgorithm": {
     "sourceHash": "ba196a5c24abeabe",
@@ -9952,5 +9952,26 @@
     "prompt": "请帮我安装 anim-slides 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/kehanliu/anim-slides 下载全部文件（可以用 git clone https://github.com/kehanliu/anim-slides 或直接下载压缩包）；2) 在当前项目的 .claude/skills/anim-slides/ 目录下创建文件夹（如果不存在就新建）；3) 把下载的文件全部放进去，确保 SKILL.md 等文件位于 .claude/skills/anim-slides/ 根目录；4) 安装完成后告诉我文件结构，并说明怎么使用。",
     "translatedAt": "2026-12-02T22:06:25.918Z",
     "backTranslationDiff": 0.3157894736842105
+  },
+  "ronkenx9/motion-library-skill": {
+    "sourceHash": "a2eff4d7e0d1fcd7",
+    "chineseDescription": "这是一个给 Claude Code 和 Codex 用的 agent skill（智能体技能）：先研究优秀的动效设计（motion design），然后在此基础上创作原创作品，而不是照搬参考案例。",
+    "prompt": "请帮我安装 motion-library-skill 这个 skill。步骤：1) 从 GitHub 仓库 https://github.com/ronkenx9/motion-library-skill 下载全部文件（可以直接 git clone 或下载 zip 解压）；2) 在项目根目录创建 .claude/skills/motion-library-skill/ 目录（如果不存在的话）；3) 把下载的文件放到该目录下，确保 SKILL.md 位于 .claude/skills/motion-library-skill/SKILL.md；4) 安装完成后告诉我目录结构和 SKILL.md 的内容摘要，确认安装成功。",
+    "translatedAt": "2026-12-04T01:37:50.053Z",
+    "backTranslationDiff": 0.3125
+  },
+  "ryze-ai-adgent/open-seo-mcp-claude-skills": {
+    "sourceHash": "3e534064fd1d6dfc",
+    "chineseDescription": "这是一套给 Claude 用的 SEO（搜索引擎优化）技能包，通过 Ryze AI 的 MCP 连接器（MCP connector）实现 SEO 审计（SEO audits）、关键词研究（keyword research）、排名追踪（rank tracking）和 AI 引荐分析（AI referral analysis）。说白了就是让 Claude 帮你干 SEO 的活儿：查网站问题、找关键词、盯排名、看 AI 渠道带来的流量。",
+    "prompt": "请帮我安装 open-seo-mcp-claude-skills 这个 Claude Code 技能包。步骤：1) 从 GitHub 仓库 https://github.com/ryze-ai-adgent/open-seo-mcp-claude-skills 下载全部文件（可以用 git clone 或直接下载 zip 解压）；2) 在当前项目的 .claude/skills/open-seo-mcp-claude-skills/ 目录下创建文件夹并放入下载的文件（如果目录不存在就新建）；3) 确认文件结构完整后告诉我安装完成，并简要说明这个技能包能做什么。注意：不要假设我已经装过任何东西，请自己完成下载和安装。",
+    "translatedAt": "2026-12-04T01:37:53.652Z",
+    "backTranslationDiff": 0.16666666666666663
+  },
+  "ryze-ai-adgent/marketing-engineering-skills": {
+    "sourceHash": "6cac47c094053c9b",
+    "chineseDescription": "这是一个给营销人员用的 Claude 技能包（skills），包含 49 个免费营销技能，适用于 Claude Code 和 claude.ai，覆盖 Google Ads、Meta Ads、SEO 和 AI 可见性（AI visibility）。另外还附带 Ryze 的 Google Ads MCP 和 Meta Ads MCP，安装命令是：claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
+    "prompt": "帮我安装 marketing-engineering-skills 这个 Claude 技能包。请从 GitHub 仓库 https://github.com/ryze-ai-adgent/marketing-engineering-skills 下载全部文件，保存到 .claude/skills/marketing-engineering-skills/ 目录下，完成后告诉我安装了哪些技能。",
+    "translatedAt": "2026-12-04T01:37:56.897Z",
+    "backTranslationDiff": 0.2777777777777778
   }
 }
