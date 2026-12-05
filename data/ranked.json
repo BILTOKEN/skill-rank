@@ -2056,6 +2056,29 @@
     "checkedAt": "2026-11-13T06:52:50.444Z"
   },
   {
+    "repo": "rlaope/oh-my-hermes",
+    "name": "oh-my-hermes",
+    "description": "⚚ The ultrawork agent with AI coworkers wired into you",
+    "tags": [
+      "agent",
+      "AI",
+      "ai-agent",
+      "ai-tools",
+      "claude-code",
+      "codex",
+      "hermes-agent",
+      "hermes-skill",
+      "skills"
+    ],
+    "stars": 6382,
+    "lastPush": "2026-12-05T07:59:25Z",
+    "pool": "ranked",
+    "readmeLength": 2755,
+    "skillEvidence": "存在 .claude/skills/**/SKILL.md",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
     "repo": "q00/ouroboros",
     "name": "ouroboros",
     "description": "Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtimes: Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot, Kiro and more.",
@@ -2087,6 +2110,30 @@
     "skillEvidence": "存在 .claude/skills/**/SKILL.md",
     "source": "GitHub topic: claude-code",
     "checkedAt": "2026-11-13T06:52:50.444Z"
+  },
+  {
+    "repo": "dickwu/apple-design-skill",
+    "name": "apple-design-skill",
+    "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+    "tags": [
+      "apple-hig",
+      "claude-code",
+      "codex",
+      "cursor",
+      "design-system",
+      "electron",
+      "flutter",
+      "liquid-glass",
+      "tauri",
+      "ui-ux"
+    ],
+    "stars": 6280,
+    "lastPush": "2026-12-04T15:04:27Z",
+    "pool": "ranked",
+    "readmeLength": 1608,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
   },
   {
     "repo": "ikaijua/awesome-ai-tools",
@@ -2174,6 +2221,36 @@
     "checkedAt": "2026-11-16T06:40:17.431Z"
   },
   {
+    "repo": "penglonghuang/chinese-novelist-skill",
+    "name": "chinese-novelist-skill",
+    "description": "🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill",
+    "tags": [
+      "agent",
+      "ai-fiction",
+      "ai-novel",
+      "ai-writing",
+      "chinese",
+      "chinese-novel",
+      "claude",
+      "claude-code",
+      "creative-writing",
+      "llm",
+      "novel-writing",
+      "prompt-engineering",
+      "skill",
+      "webnovel",
+      "workbuddy",
+      "writing-assistant"
+    ],
+    "stars": 6032,
+    "lastPush": "2026-12-04T15:22:22Z",
+    "pool": "ranked",
+    "readmeLength": 438,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
     "repo": "zenstory-ai/oh-story-claudecode",
     "name": "oh-story-claudecode",
     "description": "网文/小说写作 skill 包，覆盖长篇与短篇网络小说的扫榜、拆文、写作、去AI味、封面图全流程 | An all-in-one skill pack for long- and short-form web fiction.",
@@ -2256,6 +2333,39 @@
     "skillEvidence": "README 提及 Claude Code Skill",
     "source": "README 关键词: claude code skill",
     "checkedAt": "2026-05-31T15:26:11.340Z"
+  },
+  {
+    "repo": "shinyobjectz/raea",
+    "name": "raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "tags": [
+      "3d",
+      "agent-skills",
+      "ai-agents",
+      "ai-video",
+      "bevy",
+      "claude-code",
+      "game-engine",
+      "gpu",
+      "linux",
+      "macos",
+      "motion-design",
+      "motion-graphics",
+      "react",
+      "rust",
+      "typescript",
+      "video-editing",
+      "video-rendering",
+      "wgpu",
+      "windows"
+    ],
+    "stars": 5717,
+    "lastPush": "2026-12-05T07:56:46Z",
+    "pool": "ranked",
+    "readmeLength": 1637,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
   },
   {
     "repo": "trailofbits/skills",
@@ -2403,6 +2513,54 @@
     "checkedAt": "2026-05-31T15:26:11.340Z"
   },
   {
+    "repo": "leonxlnx/unlazy",
+    "name": "unlazy",
+    "description": "Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the whole task, so effort multiplies with depth. Grounded in 2025-2026 research on model laziness, underthinking and premature completion.",
+    "tags": [
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "llm",
+      "productivity",
+      "prompt-engineering",
+      "skill"
+    ],
+    "stars": 4566,
+    "lastPush": "2026-09-03T09:31:17Z",
+    "pool": "ranked",
+    "readmeLength": 2148,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
+    "repo": "isjiamu/gzh-design-skill",
+    "name": "gzh-design-skill",
+    "description": "把 Markdown 一键排成可直接粘进公众号编辑器的精致 HTML —— 6 套精选主题 + 主题生成器 + 双关卡校验。An AI-agent skill that turns Markdown into paste-ready WeChat article HTML.",
+    "tags": [
+      "agent-skill",
+      "ai-agent",
+      "claude-code",
+      "codex",
+      "cursor",
+      "gongzhonghao",
+      "html",
+      "markdown",
+      "rich-text",
+      "skill",
+      "typesetting",
+      "wechat",
+      "weixin"
+    ],
+    "stars": 4536,
+    "lastPush": "2026-10-21T03:53:41Z",
+    "pool": "ranked",
+    "readmeLength": 1099,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
     "repo": "zarazhangrui/codebase-to-course",
     "name": "codebase-to-course",
     "description": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.",
@@ -2432,6 +2590,29 @@
     "skillEvidence": "README 提及 Claude Code Skill",
     "source": "GitHub topic: claude-code",
     "checkedAt": "2026-05-31T15:26:11.340Z"
+  },
+  {
+    "repo": "aldegad/sprite-gen",
+    "name": "sprite-gen",
+    "description": "Generate clean 2D game sprites & animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases. Codex/Claude skill.",
+    "tags": [
+      "2d-game",
+      "ai-tools",
+      "claude-code",
+      "codex",
+      "game-dev",
+      "gamedev",
+      "pixel-art",
+      "sprite-generation",
+      "sprite-sheet"
+    ],
+    "stars": 4477,
+    "lastPush": "2026-12-01T04:39:26Z",
+    "pool": "ranked",
+    "readmeLength": 1996,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
   },
   {
     "repo": "deanpeters/product-manager-skills",
@@ -2483,6 +2664,27 @@
     "checkedAt": "2026-05-31T15:26:11.340Z"
   },
   {
+    "repo": "muxuuu/serenity-skill",
+    "name": "serenity-skill",
+    "description": "Serenity-inspired Agent Skill for supply-chain bottleneck stock research",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "investment-research",
+      "stock-research",
+      "supply-chain"
+    ],
+    "stars": 4205,
+    "lastPush": "2026-10-11T06:10:53Z",
+    "pool": "ranked",
+    "readmeLength": 493,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
     "repo": "zebbern/claude-code-guide",
     "name": "claude-code-guide",
     "description": "Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks go from beginner to power user!",
@@ -2517,6 +2719,32 @@
     "checkedAt": "2026-05-24T17:24:45.035Z"
   },
   {
+    "repo": "nanako0129/sepia",
+    "name": "sepia",
+    "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
+    "tags": [
+      "agent-skills",
+      "ai-writing",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "fiction",
+      "grok",
+      "humanizer",
+      "llm",
+      "prompt-engineering",
+      "writing-tools"
+    ],
+    "stars": 4031,
+    "lastPush": "2026-12-04T19:06:02Z",
+    "pool": "ranked",
+    "readmeLength": 2708,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
     "repo": "parcadei/continuous-claude-v3",
     "name": "Continuous-Claude-v3",
     "description": "Context management for Claude Code. Hooks maintain state via ledgers and handoffs. MCP execution without context pollution. Agent orchestration with isolated context windows.",
@@ -2540,6 +2768,102 @@
     "checkedAt": "2026-05-26T14:13:16.996Z"
   },
   {
+    "repo": "wesammustafa/claude-code-quest",
+    "name": "Claude-Code-Quest",
+    "description": "Claude Code guide in three levels, Beginner to Advanced: hands-on lessons with checked exercises, every volatile fact cited to its source. Independent community guide.",
+    "tags": [
+      "agent-skills",
+      "agentic-coding",
+      "ai-agents",
+      "anthropic",
+      "anthropic-claude",
+      "best-practices",
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-guide",
+      "claude-code-hooks",
+      "claude-code-plugins",
+      "claude-code-skills",
+      "claude-code-tutorial",
+      "claude-code-workflows",
+      "guide",
+      "learn-claude-code",
+      "mcp",
+      "subagents",
+      "tutorial"
+    ],
+    "stars": 3747,
+    "lastPush": "2026-12-04T19:16:20Z",
+    "pool": "ranked",
+    "readmeLength": 1580,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
+    "repo": "nanaism/yomiyasu",
+    "name": "yomiyasu",
+    "description": "AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese",
+    "tags": [
+      "agent-skills",
+      "ai-writing",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "cursor",
+      "gemini",
+      "japanese",
+      "linter",
+      "llm",
+      "nlp",
+      "写作",
+      "writing-assistant",
+      "writing-tool"
+    ],
+    "stars": 3661,
+    "lastPush": "2026-11-25T08:20:26Z",
+    "pool": "ranked",
+    "readmeLength": 1888,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
+    "repo": "0xsline/openchatcut",
+    "name": "OpenChatCut",
+    "description": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
+    "tags": [
+      "agent-skills",
+      "agentic-ai",
+      "ai-agent",
+      "ai-video-editor",
+      "capcut",
+      "chatcut",
+      "claude-code",
+      "codex",
+      "desktop-app",
+      "electron",
+      "ffmpeg",
+      "local-first",
+      "mcp",
+      "open-source",
+      "openchatcut",
+      "remotion",
+      "text-based-video-editing",
+      "timeline-editor",
+      "video-editing",
+      "video-editor"
+    ],
+    "stars": 3489,
+    "lastPush": "2026-12-02T13:36:25Z",
+    "pool": "ranked",
+    "readmeLength": 5055,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
     "repo": "browserbase/skills",
     "name": "skills",
     "description": "Browserbase's official collection of agent skills to access the web.",
@@ -2551,6 +2875,37 @@
     "skillEvidence": "README 提及 Claude Code Skill",
     "source": "README 关键词: claude code skill",
     "checkedAt": "2026-05-31T15:26:11.340Z"
+  },
+  {
+    "repo": "alisa0808/vox-director",
+    "name": "vox-director",
+    "description": "Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.",
+    "tags": [
+      "AI",
+      "ai-video",
+      "claude-code",
+      "claude-skill",
+      "collage-video",
+      "dsh-plugin",
+      "explainer-video",
+      "ffmpeg",
+      "generative-ai",
+      "llm",
+      "motion-graphics",
+      "python",
+      "text-to-video",
+      "tts",
+      "video",
+      "video-generation",
+      "vox"
+    ],
+    "stars": 3419,
+    "lastPush": "2026-10-05T16:15:11Z",
+    "pool": "ranked",
+    "readmeLength": 1019,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
   },
   {
     "repo": "gotalab/cc-sdd",
@@ -2579,6 +2934,28 @@
     "checkedAt": "2026-05-31T15:26:11.340Z"
   },
   {
+    "repo": "nateherkai/herk-edit-kit",
+    "name": "herk-edit-kit",
+    "description": "Herk Edit Kit by Nate Herk: edit videos, reels, and YouTube Shorts with Codex or Claude Code. 15 skills, transcript-driven cuts, storytelling, 406 motion-graphics cards, and HyperFrames templates.",
+    "tags": [
+      "claude-code",
+      "codex",
+      "herk-edit-kit",
+      "hyperframes",
+      "motion-graphics",
+      "nate-herk",
+      "reels",
+      "video-editing"
+    ],
+    "stars": 3387,
+    "lastPush": "2026-10-14T12:51:12Z",
+    "pool": "ranked",
+    "readmeLength": 1121,
+    "skillEvidence": "存在 .claude/skills/**/SKILL.md",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
     "repo": "htdt/godogen",
     "name": "godogen",
     "description": "Autonomous game development for Godot and Bevy with Claude Code and Codex",
@@ -2601,6 +2978,26 @@
     "skillEvidence": "README 提及 Claude Code Skill",
     "source": "GitHub topic: claude-code-skill",
     "checkedAt": "2026-05-25T13:59:48.785Z"
+  },
+  {
+    "repo": "sybil-solutions/inference-optimisation-skill",
+    "name": "inference-optimisation-skill",
+    "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+    "tags": [
+      "agent-skill",
+      "benchmarking",
+      "claude-code",
+      "inference",
+      "llm",
+      "speculative-decoding"
+    ],
+    "stars": 3233,
+    "lastPush": "2026-12-04T23:01:33Z",
+    "pool": "ranked",
+    "readmeLength": 1146,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
   },
   {
     "repo": "rebelytics/one-skill-to-rule-them-all",
@@ -2661,6 +3058,73 @@
     "checkedAt": "2026-05-31T15:26:11.340Z"
   },
   {
+    "repo": "hotcoffeeshake/tong-jincheng-skill",
+    "name": "tong-jincheng-skill",
+    "description": "童锦程 Skill · Tong Jincheng Skill for Claude Code — 怎么回女生消息、看透关系 | AI dating & texting advice from China's top love guru",
+    "tags": [
+      "ai-wingman",
+      "claude-code",
+      "claude-skill",
+      "dating",
+      "dating-advice",
+      "relationship-advice",
+      "texting",
+      "tong-jincheng",
+      "tongjincheng-skill"
+    ],
+    "stars": 3026,
+    "lastPush": "2026-11-23T04:59:31Z",
+    "pool": "ranked",
+    "readmeLength": 488,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
+    "repo": "maxrave-dev/kotlin-footguns",
+    "name": "kotlin-footguns",
+    "description": "Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a production music app, not from documentation.",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "android",
+      "claude-code",
+      "compose-multiplatform",
+      "jetpack-compose",
+      "kotlin",
+      "kotlin-multiplatform"
+    ],
+    "stars": 3014,
+    "lastPush": "2026-10-29T04:27:53Z",
+    "pool": "ranked",
+    "readmeLength": 1975,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
+    "repo": "denissergeevitch/ex-ussr-kinship-research",
+    "name": "ex-ussr-kinship-research",
+    "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
+    "tags": [
+      "agent-skills",
+      "archives",
+      "claude-code",
+      "codex",
+      "family-history",
+      "familysearch",
+      "genealogy",
+      "ussr"
+    ],
+    "stars": 3002,
+    "lastPush": "2026-12-05T01:23:28Z",
+    "pool": "ranked",
+    "readmeLength": 1933,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
     "repo": "davepoon/buildwithclaude",
     "name": "buildwithclaude",
     "description": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw",
@@ -2718,6 +3182,40 @@
     "skillEvidence": "存在 .claude/skills/**/SKILL.md",
     "source": "GitHub topic: claude-code",
     "checkedAt": "2026-05-31T15:26:11.340Z"
+  },
+  {
+    "repo": "digitalsamba/agent-video-toolkit",
+    "name": "agent-video-toolkit",
+    "description": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
+    "tags": [
+      "agent-skills",
+      "ai-video",
+      "ai-video-generator",
+      "blender",
+      "claude",
+      "claude-code",
+      "codex-cli",
+      "elevenlabs",
+      "ltx-video",
+      "open-source",
+      "opencode-ai",
+      "playwright",
+      "programmatic-video",
+      "qwen-tts",
+      "remotion",
+      "text-to-speech",
+      "text-to-video",
+      "video-editing",
+      "video-production",
+      "youtube"
+    ],
+    "stars": 2954,
+    "lastPush": "2026-12-03T09:37:00Z",
+    "pool": "ranked",
+    "readmeLength": 2083,
+    "skillEvidence": "存在 .claude/skills/**/SKILL.md",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
   },
   {
     "repo": "axtonliu/axton-obsidian-visual-skills",
@@ -2815,6 +3313,32 @@
     "skillEvidence": "根目录存在 SKILL.md",
     "source": "GitHub topic: claude-code-skill",
     "checkedAt": "2026-05-25T13:59:48.785Z"
+  },
+  {
+    "repo": "vincentwei1021/video-talkcraft",
+    "name": "video-talkcraft",
+    "description": "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering.",
+    "tags": [
+      "agent-skills",
+      "ai-agent",
+      "claude",
+      "claude-code",
+      "explainer-video",
+      "kinetic-typography",
+      "motion-design",
+      "motion-graphics",
+      "narration",
+      "remotion",
+      "talking-head",
+      "video-production"
+    ],
+    "stars": 2686,
+    "lastPush": "2026-12-02T08:40:00Z",
+    "pool": "ranked",
+    "readmeLength": 1158,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-code",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
   },
   {
     "repo": "lackeyjb/playwright-skill",
@@ -14245,6 +14769,29 @@
     "checkedAt": "2026-05-27T01:05:21.101Z"
   },
   {
+    "repo": "lufox-digital/agent-rules-skill",
+    "name": "agent-rules-skill",
+    "description": "Agent Skill for generating AGENTS.md files following the agents.md convention | Claude Code compatible",
+    "tags": [
+      "agent-skills",
+      "agents-md",
+      "ai-agent",
+      "ai-agents",
+      "claude-code-skill",
+      "convention",
+      "documentation",
+      "open-standard",
+      "skill"
+    ],
+    "stars": 94,
+    "lastPush": "2026-12-04T16:35:22Z",
+    "pool": "ranked",
+    "readmeLength": 832,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-code-skill",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
+  },
+  {
     "repo": "talkstream/ru-text",
     "name": "ru-text",
     "description": "Russian text quality plugin for Claude Code, Cowork, Codex CLI, Gemini CLI, Cursor, OpenClaw, and Notion — typography, info-style, editorial, UX writing",
@@ -14309,6 +14856,29 @@
     "skillEvidence": "README 提及 Claude Code Skill",
     "source": "GitHub topic: claude-skills",
     "checkedAt": "2026-11-08T06:10:51.274Z"
+  },
+  {
+    "repo": "lufox-digital/jira-skill",
+    "name": "jira-skill",
+    "description": "AI agent plugin for Jira — CLI tools for issues, worklogs, sprints, and more | Server/DC & Cloud",
+    "tags": [
+      "agent-skills",
+      "ai-agent",
+      "atlassian",
+      "claude-code-skill",
+      "jira",
+      "mcp",
+      "open-standard",
+      "project-management",
+      "skill"
+    ],
+    "stars": 93,
+    "lastPush": "2026-12-04T15:14:09Z",
+    "pool": "ranked",
+    "readmeLength": 1418,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-code-skill",
+    "checkedAt": "2026-12-05T07:56:47.045Z"
   },
   {
     "repo": "infranodus/skills",
