@@ -5313,11 +5313,11 @@
     "backTranslationDiff": 0.8461538461538461
   },
   "masriyan/claude-code-cybersecurity-skill": {
-    "sourceHash": "4e9d9771b5d6254c",
-    "chineseDescription": "这个 Skill 包给网络安全从业者准备了 22 个生产级 Claude Code Skill（技能），覆盖范围挺广：攻击性安全（offensive security）、防御运营（defensive operations）、逆向工程（reverse engineering）、威胁狩猎（threat hunting）、威胁情报（threat intelligence）、紫队/对手模拟（purple team / adversary emulation）、CSOC 自动化、AI/LLM 安全、移动安全、OT/ICS（工控安全）、GRC（治理、风险与合规）、软件供应链安全等。基本上从红队到蓝队再到合规，常见的安全工作场景都能用上。",
-    "prompt": "帮我安装 Claude-Code-CyberSecurity-Skill 这个技能包。请你自己去 GitHub 仓库 https://github.com/masriyan/claude-code-cybersecurity-skill 下载全部文件，保存到 .claude/skills/claude-code-cybersecurity-skill/ 目录下，完成安装。不要假设我已经提前下载好了，你需要自己克隆或下载仓库内容并放到正确位置，装完后告诉我包含哪些 Skill。",
-    "translatedAt": "2026-10-17T04:56:57.799Z",
-    "backTranslationDiff": 0.19999999999999996
+    "sourceHash": "c2e4ebf26296d368",
+    "chineseDescription": "这个仓库包含 39 个 Claude Code 技能（skill）：其中 22 个是核心技能（编号 01–22），另外 17 个是质量审查扩展（编号 23–39）。单独安装版本覆盖 37 个元数据（metadata）校验通过的技能；精选的 Claude Code 和 Codex 插件包（plugin bundle）则包含 24 个纯指令型技能（编号 16–39）。",
+    "prompt": "请帮我安装 Claude-Code-CyberSecurity-Skill 技能包。请从 GitHub 仓库 https://github.com/masriyan/claude-code-cybersecurity-skill 下载全部文件，保存到 .claude/skills/claude-code-cybersecurity-skill/ 目录下，完成后告诉我安装了哪些技能（skill）。",
+    "translatedAt": "2026-12-06T07:57:53.138Z",
+    "backTranslationDiff": 0.44999999999999996
   },
   "arabelatso/skills-4-se": {
     "sourceHash": "cccd915f4b1827ab",
@@ -9429,11 +9429,11 @@
     "backTranslationDiff": 0.36
   },
   "serejaris/telegram-skills": {
-    "sourceHash": "e4e28db6d3c14f7c",
-    "chineseDescription": "给 AI agent（Claude Code、Codex、Cursor）用的 Telegram 技能包：教你的 agent 直接调用 Telegram Bot API（机器人接口），不用装框架。支持富文本消息（Rich Messages）、AI 流式回复（streaming）、小组件（widgets）、投票（polls）、贴纸（stickers）、小程序（Mini Apps）、Stars 支付等。",
-    "prompt": "帮我安装 telegram-skills 这个 Claude Code 技能。请你自己去 GitHub 仓库 https://github.com/serejaris/telegram-skills 下载所有文件，保存到项目的 .claude/skills/telegram-skills/ 目录下（如果目录不存在就创建）。下载完成后，检查一下目录结构，确认 SKILL.md 等技能文件都在位，然后告诉我安装好了、怎么用。",
-    "translatedAt": "2026-11-25T08:59:34.131Z",
-    "backTranslationDiff": 0.31999999999999995
+    "sourceHash": "8756b696353b735f",
+    "chineseDescription": "这套 Agent Skills（智能体技能）是给 Claude Code、Codex 和 Cursor 用的，帮你在 Bot API 10.5 上开发 Telegram 机器人：富文本消息、AI 流式回复、HTML 小组件、投票、Mini Apps（小程序）、Telegram Stars 支付、贴纸，以及机器人运维。",
+    "prompt": "请帮我安装 telegram-skills 这个 Claude Code 技能。步骤：1) 从 GitHub 仓库 https://github.com/serejaris/telegram-skills 下载全部文件（可以用 git clone https://github.com/serejaris/telegram-skills 或直接抓取仓库内容）；2) 在当前项目的 .claude/skills/telegram-skills/ 目录下保存这些文件（目录不存在就创建）；3) 确认 SKILL.md 等技能文件已就位，并告诉我安装完成、有哪些技能可用。",
+    "translatedAt": "2026-12-06T07:57:47.316Z",
+    "backTranslationDiff": 0.13043478260869568
   },
   "lowdevco/claude-seo": {
     "sourceHash": "5b20da52f2e62a38",
@@ -10127,5 +10127,110 @@
     "prompt": "请帮我安装 kotlin-footguns 这个 skill。步骤：1) 从 GitHub 仓库 https://github.com/maxrave-dev/kotlin-footguns 下载全部文件（可以用 git clone https://github.com/maxrave-dev/kotlin-footguns 或直接抓取仓库内容）；2) 在项目根目录创建 .claude/skills/kotlin-footguns/ 目录；3) 把下载到的 skill 文件（包括 SKILL.md 及所有相关文件）放到该目录下；4) 确认目录结构正确后告诉我安装完成，并简要说明这个 skill 是干什么的。",
     "translatedAt": "2026-12-05T08:18:31.277Z",
     "backTranslationDiff": 0.33333333333333337
+  },
+  "dogum/procedural-art": {
+    "sourceHash": "5037fe6b5ccb82d3",
+    "chineseDescription": "用代码和真实高程数据生成真实的山脉、玻璃和绘画作品，不依赖图像模型（image model）。包含两个 Claude skill。",
+    "prompt": "请帮我安装 procedural-art 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/dogum/procedural-art 下载全部文件（可用 git clone https://github.com/dogum/procedural-art 或直接下载 ZIP 解压）；2) 在项目根目录创建 .claude/skills/procedural-art/ 目录；3) 把仓库里的 skill 文件（包括 SKILL.md 及相关脚本、资源）复制到该目录下；4) 确认目录结构为 .claude/skills/procedural-art/SKILL.md，并告诉我安装完成。如果目录已存在，请先备份再覆盖。",
+    "translatedAt": "2026-12-06T07:57:50.298Z",
+    "backTranslationDiff": 0.3076923076923077
+  },
+  "huangchihhungleo/claude-real-video": {
+    "sourceHash": "bedb894f842696c7",
+    "chineseDescription": "让 Claude（或任何 LLM）真正“看”视频——从 URL 或本地文件提取场景感知、去重后的帧画面和文字转录（transcript）。本地运行，MIT 协议。",
+    "prompt": "请帮我安装 claude-real-video 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/huangchihhungleo/claude-real-video 下载全部文件（可用 git clone 或直接下载压缩包）；2) 在当前项目的 .claude/skills/claude-real-video/ 目录下创建文件夹并保存所有文件；3) 确认目录结构正确（包含 SKILL.md 等必要文件）；4) 安装完成后告诉我怎么用。仓库地址：https://github.com/huangchihhungleo/claude-real-video",
+    "translatedAt": "2026-12-06T07:57:56.366Z",
+    "backTranslationDiff": 0.9333333333333333
+  },
+  "kevin-2023-code/job-agent": {
+    "sourceHash": "7efa5724159fef4f",
+    "chineseDescription": "这是一套开源的求职技能包，支持 Claude Code、Codex、Cursor、Copilot 和 Gemini CLI 等工具。功能包括：给职位打分、定制简历、自动填写申请（一直填到 Submit 提交那一步）、跟踪进度和面试准备。底层用的是 TrueInterview MCP。",
+    "prompt": "帮我安装 job-agent 这个 Claude Code 技能。请你自己去 GitHub 仓库 https://github.com/kevin-2023-code/job-agent 下载所有文件，然后保存到 .claude/skills/job-agent/ 目录下完成安装。装好后告诉我怎么用。",
+    "translatedAt": "2026-12-06T07:57:59.467Z",
+    "backTranslationDiff": 0.5217391304347826
+  },
+  "danyuchn/asd-ste100-skill": {
+    "sourceHash": "17b5622f225b08cc",
+    "chineseDescription": "把 ASD-STE100 简化技术英语（Simplified Technical English）的规则搬进 Claude Code，做成一个 skill，专门用来改写那些写得含糊、面向 agent 的英文表达。ASD-STE100 本来是航空维修文档的写作规范，核心就是一句话：用词固定、句子短、一句话只说一件事，减少歧义。这个 skill 拿这套规则来收拾给 AI agent 看的英文提示和文档，让意思更明确、不容易被误读。",
+    "prompt": "请帮我安装一个 Claude Code skill。步骤：1) 从 GitHub 仓库 https://github.com/danyuchn/asd-ste100-skill 下载全部文件（可以用 git clone https://github.com/danyuchn/asd-ste100-skill 或直接抓取仓库内容）；2) 在项目根目录创建 .claude/skills/asd-ste100-skill/ 目录；3) 把下载到的文件（包括 SKILL.md 等）放进这个目录；4) 确认目录结构正确后告诉我安装完成，并简单说明这个 skill 怎么用。仓库地址是 https://github.com/danyuchn/asd-ste100-skill ，请自己去下载，不要假设我已经装好了。",
+    "translatedAt": "2026-12-06T07:58:03.261Z",
+    "backTranslationDiff": 0.3076923076923077
+  },
+  "juneyaooo/fixslop": {
+    "sourceHash": "e0c69902a9a53254",
+    "chineseDescription": "别再反复抽卡重来了，哪帧坏了就修哪帧——给 AI 视频（AI video）做一次全身体检和修复。这是一个针对 AI 生成视频的完整检查与修复工具（Skill），帮你定位并修复画面中的问题帧，省得一遍遍重新生成。",
+    "prompt": "请帮我安装 fixslop 这个 Skill。请你自己去 GitHub 仓库 https://github.com/juneyaooo/fixslop 下载所需的文件，然后保存到 .claude/skills/fixslop/ 目录下完成安装。安装好后告诉我怎么用。",
+    "translatedAt": "2026-12-06T07:58:06.430Z",
+    "backTranslationDiff": 0.6666666666666667
+  },
+  "guillaumemeyer/watermarks-remover": {
+    "sourceHash": "eb037c7a3af8c069",
+    "chineseDescription": "一个隐私优先（privacy-first）的应用，能从你拥有所有权的内容中去除 AI 水印（watermark）。",
+    "prompt": "请帮我安装 watermarks-remover 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/guillaumemeyer/watermarks-remover 下载全部文件（可以直接 git clone 或下载 zip 解压）；2) 在当前项目的 .claude/skills/watermarks-remover/ 目录下创建并保存这些文件（如果目录不存在就先创建）；3) 确认 SKILL.md 等文件已就位，并告诉我安装完成、这个 Skill 是做什么的、怎么用。仓库地址是 https://github.com/guillaumemeyer/watermarks-remover ，请自己去下载，不要假设我已经装好了。",
+    "translatedAt": "2026-12-06T07:58:10.338Z",
+    "backTranslationDiff": 0.2857142857142857
+  },
+  "patch-gg/pixelfx": {
+    "sourceHash": "d514651ff71def03",
+    "chineseDescription": "244 个像素艺术（pixel art）特效，每一个都是一小段代码。另外还附带一个 Claude Code skill，让你自己动手做特效。",
+    "prompt": "请帮我安装 pixelfx 这个 Claude Code skill。步骤：1) 从 GitHub 仓库 https://github.com/patch-gg/pixelfx 下载该仓库的文件（可以用 git clone https://github.com/patch-gg/pixelfx 或直接下载压缩包）；2) 在项目里创建目录 .claude/skills/pixelfx/；3) 把仓库里 skill 相关的文件（比如 SKILL.md 以及配套的脚本、资源文件）复制到 .claude/skills/pixelfx/ 目录下，保持原有目录结构；4) 安装完成后告诉我文件都放到了哪里，并简单说明怎么使用这个 skill。",
+    "translatedAt": "2026-12-06T07:58:13.735Z",
+    "backTranslationDiff": 0.7692307692307692
+  },
+  "anthropics/defending-code-reference-harness": {
+    "sourceHash": "8d1db2d5de0adeca",
+    "chineseDescription": "这个 Skill 提供威胁建模（threat modeling）、代码扫描（scanning）、问题分诊（triage）、打补丁（patching）等安全能力，还自带一个可自主运行的扫描工具链（harness），你可以用 /customize 命令按需定制。",
+    "prompt": "请帮我安装 defending-code-reference-harness 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/anthropics/defending-code-reference-harness 下载全部文件，保存到 .claude/skills/defending-code-reference-harness/ 目录下，完成后告诉我安装了哪些文件以及怎么使用。",
+    "translatedAt": "2026-12-06T07:58:16.663Z",
+    "backTranslationDiff": 0.2727272727272727
+  },
+  "elvarofficial/teardown": {
+    "sourceHash": "d8558189e922f8eb",
+    "chineseDescription": "一个 Claude Code 技能（skill），能把任何机器变成可以拆解的 3D 模拟器（3D simulator）。",
+    "prompt": "请帮我安装 teardown 这个 Claude Code 技能。步骤：1) 从 GitHub 仓库 https://github.com/elvarofficial/teardown 下载该技能的全部文件（可以直接 git clone https://github.com/elvarofficial/teardown 到临时目录，或用 curl 拉取仓库内容）；2) 在当前项目的 .claude/skills/teardown/ 目录下创建技能文件夹（如果目录不存在就新建）；3) 把下载到的技能文件（包括 SKILL.md 及所有相关脚本、资源文件）复制到 .claude/skills/teardown/ 中，保持原有目录结构；4) 确认 SKILL.md 已就位，并告诉我安装完成以及如何使用这个技能。",
+    "translatedAt": "2026-12-06T07:58:19.776Z",
+    "backTranslationDiff": 0.30000000000000004
+  },
+  "yanliudesign/mono-color-skill": {
+    "sourceHash": "eec0aea80e496f71",
+    "chineseDescription": "单色油墨编辑印刷风格的图像技能（skill）——暖色纸张质感、半色调（halftone）摄影效果、主动留白（active negative space）以及克制的字体排版。",
+    "prompt": "请帮我安装一个 Claude Code 技能（skill），名字叫 mono-color-skill。请你自己去这个 GitHub 仓库下载：https://github.com/yanliudesign/mono-color-skill ，把仓库里的文件保存到 .claude/skills/mono-color-skill/ 目录下，完成安装。装好后告诉我这个技能是干什么用的、怎么触发使用。",
+    "translatedAt": "2026-12-06T07:58:23.071Z",
+    "backTranslationDiff": 0.4285714285714286
+  },
+  "francyjglisboa/agent-skills-platform": {
+    "sourceHash": "374715ea4a4d2e61",
+    "chineseDescription": "构建经过测试的 agent skill（智能体技能），并通过用户自定义的 marketplace（技能市场）管理其生命周期：证据留存、发现、更新、回滚、隔离（quarantine），以及分发到 17 个平台。",
+    "prompt": "请帮我安装 agent-skills-platform 这个 skill。请你自己去 GitHub 仓库 https://github.com/francyjglisboa/agent-skills-platform 下载所需的文件（如果仓库里有 SKILL.md、README 或安装说明，请按说明操作），然后把 skill 文件保存到 .claude/skills/agent-skills-platform/ 目录下，完成安装。安装完成后告诉我装好了没有、装了哪些文件。",
+    "translatedAt": "2026-12-06T07:58:26.462Z",
+    "backTranslationDiff": 0.2941176470588235
+  },
+  "jesseovo/last30days-skill-cn": {
+    "sourceHash": "92440091a900564f",
+    "chineseDescription": "这是一个给 AI Agent（智能体）用的中文互联网研究 Skill（技能）：能检索 8 大平台最近 30 天的讨论内容，追踪跨平台热点，生成带原始来源链接的报告，还能提供每日全网热榜。支持 Claude Code、Codex、OpenClaw。",
+    "prompt": "请帮我安装一个 Skill（技能），名字叫 last30days-skill-cn。请你自己去 GitHub 仓库 https://github.com/jesseovo/last30days-skill-cn 下载这个仓库的文件，保存到 .claude/skills/last30days-skill-cn/ 目录下，完成安装。安装好后告诉我这个 Skill 能干什么、怎么用。",
+    "translatedAt": "2026-12-06T07:58:29.721Z",
+    "backTranslationDiff": 0.8571428571428572
+  },
+  "sahir619/fable-method": {
+    "sourceHash": "c95cc89334957b58",
+    "chineseDescription": "Fable 工作流（Fable Workflow）：把 Claude Fable 5 的工作方式提炼成任何模型都能跑的技能（skills），还带一套评估（eval）机制来保证它不跑偏。核心就三步：想（Think）、做（Act）、证（Prove）。",
+    "prompt": "帮我安装 fable-method 这个技能。请从 GitHub 仓库 https://github.com/sahir619/fable-method 下载全部文件，保存到 .claude/skills/fable-method/ 目录下，完成后告诉我装了哪些文件、怎么用。",
+    "translatedAt": "2026-12-06T07:58:32.636Z",
+    "backTranslationDiff": 0.4375
+  },
+  "mylxsw/cinematic-video-skill": {
+    "sourceHash": "3136af392d943b0b",
+    "chineseDescription": "这是一个 Claude Code 的 skill（技能）：你只要给一句话的需求，它就能做出一部经过事实核查的电影级动态图形短片，还带原创配乐。整个片子是用代码渲染出来的（Remotion + numpy），并且自带自动化的布局质量检查（QA）。",
+    "prompt": "帮我安装一个 Claude Code skill，名字叫 cinematic-video-skill。请你自己去 GitHub 仓库 https://github.com/mylxsw/cinematic-video-skill 把仓库里的文件下载下来，保存到 .claude/skills/cinematic-video-skill/ 目录里，完成安装。装好之后告诉我这个 skill 怎么用。",
+    "translatedAt": "2026-12-06T07:58:35.720Z",
+    "backTranslationDiff": 0.4
+  },
+  "faisalkhanzemi/insta-edits-for-claude": {
+    "sourceHash": "9577e8a2eef3a7fb",
+    "chineseDescription": "这是给 Mac 上的 Instagram Edits 配的 Claude Code 插件和 MCP server（模型上下文协议服务器），让 Claude 能用上完整的 274 个工具编辑器。你可以让 Claude 直接剪 Reels（短视频）：卡点剪辑、加字幕、转场、导出，全都能干。",
+    "prompt": "请帮我安装 insta-edits-for-claude 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/faisalkhanzemi/insta-edits-for-claude 下载全部文件；2) 保存到 .claude/skills/insta-edits-for-claude/ 目录下；3) 确认目录结构和 SKILL.md 等文件都到位，然后告诉我安装完成、怎么用。",
+    "translatedAt": "2026-12-06T07:58:38.954Z",
+    "backTranslationDiff": 0.42105263157894735
   }
 }
