@@ -10323,5 +10323,54 @@
     "prompt": "请帮我安装 spark-to-paper-skills 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/spark-to-paper-skills/spark-to-paper-skills 下载全部文件（可以用 git clone 或直接下载压缩包）；2) 在项目根目录下创建 .claude/skills/spark-to-paper-skills/ 目录；3) 把下载的文件放到该目录中，确保 SKILL.md 位于 .claude/skills/spark-to-paper-skills/SKILL.md；4) 安装完成后告诉我目录结构和如何使用。",
     "translatedAt": "2026-12-07T08:51:28.589Z",
     "backTranslationDiff": 0.5
+  },
+  "hashgraph-online/awesome-ai-plugins": {
+    "sourceHash": "ccdf9be6e02dd154",
+    "chineseDescription": "这是一个精选的 AI 插件（plugin）清单，收录了适用于各类 AI 助手（AI assistant）的优秀插件，包括 Claude Code、OpenAI Codex / ChatGPT、Gemini、Antigravity、Pi / Oh My Pi、Grok、OpenCodek DSH、Kimi 等。更多内容见 https://hol.org/plugins",
+    "prompt": "帮我安装 awesome-ai-plugins 这个 skill。请从 GitHub 仓库 https://github.com/hashgraph-online/awesome-ai-plugins 下载所需文件，并保存到 .claude/skills/awesome-ai-plugins/ 目录下完成安装。安装好后告诉我它包含哪些内容、怎么用。",
+    "translatedAt": "2026-12-08T11:23:56.846Z",
+    "backTranslationDiff": 0.15000000000000002
+  },
+  "cnwu16/vedic-astro-skills": {
+    "sourceHash": "f8e9b885ca89e0cc",
+    "chineseDescription": "🔱 吠陀占星（Vedic/Jyotish）AI 分析工具包——从排盘开始，到以后的长期追问。支持所有可以挂载 Skill 的平台。感谢大家的支持。",
+    "prompt": "请帮我安装 vedic-astro-skills 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/cnwu16/vedic-astro-skills 下载全部文件（如果 git 可用就 git clone，否则用 curl 下载仓库的 zip 包并解压）；2) 把内容保存到 .claude/skills/vedic-astro-skills/ 目录下（确保 SKILL.md 等文件直接位于该目录内，不要多套一层文件夹）；3) 安装完成后列出该目录的文件清单，确认安装成功。",
+    "translatedAt": "2026-12-08T11:24:00.054Z",
+    "backTranslationDiff": 0.5
+  },
+  "flaqai/backlink_skills": {
+    "sourceHash": "d9fa2ef39f8a449e",
+    "chineseDescription": "这个 skill 帮你把网址提交到各种免费网站，给网站搞更多外链（backlink），从而带来更多流量。",
+    "prompt": "帮我安装 backlink_skills 这个 skill。请从 GitHub 仓库 https://github.com/flaqai/backlink_skills 下载全部文件，保存到 .claude/skills/backlink_skills/ 目录下，完成后告诉我装好了没有、怎么用。",
+    "translatedAt": "2026-12-08T11:24:03.668Z",
+    "backTranslationDiff": 0.5
+  },
+  "emotixco/claude-skills-founder": {
+    "sourceHash": "3f383af6a1287d91",
+    "chineseDescription": "这是一个给创业公司创始人用的 Claude Code 技能包（skills），在终端里就能搞定产品简报（product brief）、竞品分析（competitor analysis）、定价策略（pricing strategy）、路演 PPT（pitch deck）和 GTM 计划（go-to-market plan）。",
+    "prompt": "帮我安装一个 Claude Code 技能包。请从 GitHub 仓库 https://github.com/emotixco/claude-skills-founder 下载所有文件，保存到 .claude/skills/claude-skills-founder/ 目录下。如果目录不存在就先创建，下载完成后告诉我装了哪些技能、怎么用。",
+    "translatedAt": "2026-12-08T11:24:06.683Z",
+    "backTranslationDiff": 0.4117647058823529
+  },
+  "leonchaox/qinyan-academic-skills": {
+    "sourceHash": "980c780c54324fd8",
+    "chineseDescription": "这是一个精选的多语言 AI agent skill（智能体技能）库，包含 182 个可安装的技能，覆盖端到端学术研究全流程——从文献发现、科学写作、基金申请（grant development）、生物信息学（bioinformatics）、药物发现（drug discovery）、临床研究（clinical research）、机器学习（machine learning）到数据分析（data analysis）。",
+    "prompt": "请帮我安装 qinyan-academic-skills 这个 skill 库。步骤：1) 从 GitHub 仓库 https://github.com/leonchaox/qinyan-academic-skills 下载全部文件（可用 git clone 或直接下载压缩包）；2) 在项目根目录创建 .claude/skills/qinyan-academic-skills/ 目录；3) 把下载的文件全部放进该目录；4) 确认目录里有 SKILL.md 等技能文件，并告诉我安装完成、一共装了多少个 skill。如果目录已存在就先备份再覆盖。",
+    "translatedAt": "2026-12-08T11:24:10.663Z",
+    "backTranslationDiff": 0.17391304347826086
+  },
+  "maxbogo/awesome-ai-tools-for-ui": {
+    "sourceHash": "e783891998552c6d",
+    "chineseDescription": "精选的 AI 工具清单，帮你打造好看的 UI/UX（用户界面/用户体验）。",
+    "prompt": "请帮我安装一个 Claude Code Skill。请从 GitHub 仓库 https://github.com/maxbogo/awesome-ai-tools-for-ui 下载该 Skill 的所有文件，并保存到 .claude/skills/awesome-ai-tools-for-ui/ 目录下，完成安装。安装完成后告诉我怎么使用它。\n\n【使用场景】当你想找 AI 工具来设计或优化界面、提升 UI/UX 效果时，可以调用这个 Skill 查看精选工具清单。",
+    "translatedAt": "2026-12-08T11:24:13.511Z",
+    "backTranslationDiff": 0.2857142857142857
+  },
+  "agiwhitelist/auteur": {
+    "sourceHash": "876339b280497ddb",
+    "chineseDescription": "这个 Claude Code skill（技能）能像拍电影一样来导演一个网站。它包含 commit-sheet（提交清单）、自动生成的素材、构建流程，还有一个可执行的 anti-slop linter（反垃圾代码检查器），每次发布上线前都会用它来把关。",
+    "prompt": "请帮我安装 auteur 这个 Claude Code skill。步骤：1) 从 GitHub 仓库 https://github.com/agiwhitelist/auteur 下载全部文件（可以用 git clone https://github.com/agiwhitelist/auteur 或直接下载压缩包）；2) 把下载的内容保存到当前项目的 .claude/skills/auteur/ 目录下（如果目录不存在就创建）；3) 确认 SKILL.md 等文件已就位，然后告诉我安装完成。",
+    "translatedAt": "2026-12-08T11:24:16.902Z",
+    "backTranslationDiff": 0.2222222222222222
   }
 }
