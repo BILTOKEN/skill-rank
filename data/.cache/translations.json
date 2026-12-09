@@ -7651,11 +7651,11 @@
     "backTranslationDiff": 0.31034482758620685
   },
   "ratel-ai/ratel": {
-    "sourceHash": "dcf593939d80c846",
-    "chineseDescription": "给 AI agent（智能体）用的自我改进层。Ratel 会读取你 agent 的运行轨迹（traces），找出哪里出错，给出修复建议，并在你上线前用真实会话跑评测（evals）。支持自托管（self-hosted）：一个应用，一个 Postgres 就够。自带 TypeScript 和 Python SDK。",
-    "prompt": "请帮我安装 ratel 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/ratel-ai/ratel 下载该 Skill 的全部文件（如果仓库根目录没有现成的 SKILL.md，请查看仓库结构找到 skill 定义文件，必要时克隆整个仓库 https://github.com/ratel-ai/ratel 再筛选）；2) 在项目里创建目录 .claude/skills/ratel/，把下载到的 Skill 文件保存进去；3) 确认目录下有 SKILL.md（或等价的主定义文件）以及相关的脚本/资源文件；4) 安装完成后告诉我文件清单和怎么用。注意：不要假设我已经装过任何东西，所有内容都从 https://github.com/ratel-ai/ratel 现拉。",
-    "translatedAt": "2026-11-14T06:58:04.620Z",
-    "backTranslationDiff": 0.24
+    "sourceHash": "86b8fc356dc4538e",
+    "chineseDescription": "给 AI agent（智能体）用的持续改进层。Ratel 会读取每一次运行记录，找出哪里出了问题，然后带着已经测试过的修复方案来找你。自托管（self-hosted）：一个应用，一个 Postgres 数据库。自带 TypeScript 和 Python SDK（软件开发工具包）。",
+    "prompt": "请帮我安装 ratel 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/ratel-ai/ratel 下载该 skill 的全部文件；2) 在项目根目录创建 .claude/skills/ratel/ 目录；3) 把下载的文件保存到 .claude/skills/ratel/ 下（保留原有目录结构，比如 SKILL.md 等）；4) 安装完成后告诉我文件清单和怎么用。如果仓库里有 SKILL.md，请读取它并按其说明完成后续配置。",
+    "translatedAt": "2026-12-09T12:01:58.718Z",
+    "backTranslationDiff": 0.3913043478260869
   },
   "pcliangx/appgenesisforge": {
     "sourceHash": "63a62af436f46bee",
@@ -9366,11 +9366,11 @@
     "backTranslationDiff": 0.3846153846153846
   },
   "phuryn/product-engineering": {
-    "sourceHash": "179737c7c0b9e6b3",
-    "chineseDescription": "这套 skill 包含 38 个 agent skill（智能体技能），来自三个已上线产品的实战经验：帮你决定做什么、用 Claude Code 或 Codex 把它做出来、再让第二个模型来审查、最后发布上线。",
-    "prompt": "请帮我安装 product-engineering 这个 skill 包。步骤：1) 从 GitHub 仓库 https://github.com/phuryn/product-engineering 下载全部文件（可以用 git clone 或直接下载 zip 解压）；2) 在项目里创建目录 .claude/skills/product-engineering/；3) 把下载到的 skill 文件（包括 SKILL.md 和各子技能目录）全部放到该目录下；4) 确认目录结构正确后告诉我安装完成，并列出安装好的 skill 清单。仓库地址是 https://github.com/phuryn/product-engineering ，请自行下载，不要假设我已经装好了。",
-    "translatedAt": "2026-11-27T09:07:08.805Z",
-    "backTranslationDiff": 0.15000000000000002
+    "sourceHash": "e59e6f8cbd99c8db",
+    "chineseDescription": "这套 Skill 包含 38 个 agent skills（智能体技能），来自四个已上线产品的实战经验：帮你决定做什么、用 Claude Code 或 Codex 把它做出来、再让第二个模型来 review（审查）、最后发布上线。",
+    "prompt": "请帮我安装 product-engineering 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/phuryn/product-engineering 下载全部文件（可以用 git clone https://github.com/phuryn/product-engineering 或直接下载 zip 解压）；2) 在当前项目的 .claude/skills/product-engineering/ 目录下创建好目录结构（如果不存在就新建）；3) 把仓库里的 skill 文件（包括 SKILL.md 和各子技能目录）复制到 .claude/skills/product-engineering/ 下；4) 安装完成后列出已安装的 skill 清单，确认 38 个 agent skills 都在位。",
+    "translatedAt": "2026-12-09T12:01:47.701Z",
+    "backTranslationDiff": 0.09999999999999998
   },
   "innei/ryugi": {
     "sourceHash": "2613669aa8f07460",
@@ -9450,11 +9450,11 @@
     "backTranslationDiff": 0.045454545454545414
   },
   "epoko77-ai/im-not-ai": {
-    "sourceHash": "5a8a513ecfe27f89",
-    "chineseDescription": "im-not-ai 是一个 Claude 技能（Skill），专门把 AI 生成的韩语文字润色得像真人写的——它能识别并改写翻译腔（translationese）、机械式排比（mechanical parallelism）以及其他 71 种 AI 写作痕迹。",
-    "prompt": "请帮我安装 im-not-ai 这个 Claude 技能。请从 GitHub 仓库 https://github.com/epoko77-ai/im-not-ai 下载该技能的所有文件，并保存到 .claude/skills/im-not-ai/ 目录下，完成安装。安装完成后告诉我这个技能是做什么用的、怎么触发使用。",
-    "translatedAt": "2026-11-13T07:06:31.488Z",
-    "backTranslationDiff": 0.5
+    "sourceHash": "587ca86741f461c8",
+    "chineseDescription": "一个把 AI 写的韩语润色成真人写作风格的 agent skill（支持 Claude Code、Codex CLI、Gemini CLI、GitHub Copilot CLI）。它能识别并改写翻译腔、机械式排比、生硬的 AI 用词，以及 80 多种其他「AI 味」痕迹。",
+    "prompt": "请帮我安装 im-not-ai 这个 skill。去 GitHub 仓库 https://github.com/epoko77-ai/im-not-ai 把仓库里的文件下载下来，保存到 .claude/skills/im-not-ai/ 目录下，完成安装。如果目录不存在就先创建。装好后告诉我装了什么、怎么用。",
+    "translatedAt": "2026-12-09T12:01:53.488Z",
+    "backTranslationDiff": 0.5238095238095238
   },
   "jimliu/open-artifacts": {
     "sourceHash": "652ad74b0770312b",
@@ -10372,5 +10372,54 @@
     "prompt": "请帮我安装 auteur 这个 Claude Code skill。步骤：1) 从 GitHub 仓库 https://github.com/agiwhitelist/auteur 下载全部文件（可以用 git clone https://github.com/agiwhitelist/auteur 或直接下载压缩包）；2) 把下载的内容保存到当前项目的 .claude/skills/auteur/ 目录下（如果目录不存在就创建）；3) 确认 SKILL.md 等文件已就位，然后告诉我安装完成。",
     "translatedAt": "2026-12-08T11:24:16.902Z",
     "backTranslationDiff": 0.2222222222222222
+  },
+  "tigicion/dao-code": {
+    "sourceHash": "449ed5e3cdcd21a4",
+    "chineseDescription": "开源的 TypeScript 终端编码 agent（智能体），专为 DeepSeek-V4 打造——基于 DeepSeek 出色的性价比和超低的缓存（cache）定价，通过工程化的字节稳定前缀（byte-stable prefix）和可复用缓存的分叉（fork）机制，让跨会话记忆（cross-session memory）和持续自我纠错层（self-correction layer）几乎不增加 token 成本；支持 1M 上下文（context），兼容 Skills/MCP/Hooks，并兼容 Claude Code 配置。",
+    "prompt": "请帮我安装 dao-code 这个 skill。请从 GitHub 仓库 https://github.com/tigicion/dao-code 下载全部文件，保存到 .claude/skills/dao-code/ 目录下完成安装。如果目录不存在请先创建，安装完成后告诉我装好了以及怎么用。",
+    "translatedAt": "2026-12-09T12:02:04.747Z",
+    "backTranslationDiff": 0.375
+  },
+  "danilo-znamerovszkij/draw-your-font": {
+    "sourceHash": "62b550621f6b4388",
+    "chineseDescription": "把你的手写照片变成真正的字体文件（TTF/WOFF/WOFF2）——免费、开源、不上传任何数据。提供 Node CLI（命令行工具）和 Claude Code skill。",
+    "prompt": "请帮我安装 draw-your-font 这个 Claude Code skill。步骤：1) 从 GitHub 仓库 https://github.com/danilo-znamerovszkij/draw-your-font 下载全部文件（可以直接 git clone 或下载 zip 解压）；2) 在项目里创建目录 .claude/skills/draw-your-font/，把下载的内容放进去，确保 SKILL.md 位于该目录下；3) 如果仓库里有 package.json，运行 npm install 安装依赖；4) 安装完成后告诉我怎么用，比如需要准备什么样的手写照片。仓库地址是 https://github.com/danilo-znamerovszkij/draw-your-font",
+    "translatedAt": "2026-12-09T12:02:11.189Z",
+    "backTranslationDiff": 0.8125
+  },
+  "feitangyuan/motion-web": {
+    "sourceHash": "cc4a560e50dfe6d6",
+    "chineseDescription": "用原生 Three.js、Canvas 2D、WebGL 和 CSS 打造以动效为核心、高质感的创意网站。这是一个 Claude Agent Skill（智能体技能），内置真实物理效果和自动化验证。",
+    "prompt": "请帮我安装 motion-web 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/feitangyuan/motion-web 下载全部文件，保存到 .claude/skills/motion-web/ 目录下完成安装。安装完成后告诉我这个 Skill 能做什么、怎么触发使用。",
+    "translatedAt": "2026-12-09T12:02:16.787Z",
+    "backTranslationDiff": 0.38888888888888884
+  },
+  "xiaopu-ai/web-design": {
+    "sourceHash": "7386220bf4a38230",
+    "chineseDescription": "这是一个 Claude Code 的 SKILL（技能），专门用来设计漂亮、风格统一的网页——先写规格说明（spec），再动手写代码。",
+    "prompt": "请帮我安装 web-design 这个 Claude Code Skill。步骤：1. 从 GitHub 仓库 https://github.com/xiaopu-ai/web-design 下载全部文件（可以直接 git clone，或用 curl 拉取仓库内容）；2. 在当前项目的 .claude/skills/web-design/ 目录下创建好文件夹（如果不存在就新建）；3. 把下载到的文件放进这个目录，确保 SKILL.md 等文件结构完整；4. 安装完成后告诉我目录里有哪些文件，并简单说明怎么用这个 skill。如果下载或写入过程中遇到权限、网络问题，请告诉我具体报错。",
+    "translatedAt": "2026-12-09T12:02:22.591Z",
+    "backTranslationDiff": 0.5
+  },
+  "biomate-ai/biomate-bioconductor-kb": {
+    "sourceHash": "8431ec1596edd3c4",
+    "chineseDescription": "BioMate-KB 的 Bioconductor 技能库——收录 200 个 R 包（下载量前 100 名 + 100 个新星包），每个包都基于官方 vignette（使用教程）整理成 Claude/agent 技能，并附带各包的工作流配方（workflow recipes）。",
+    "prompt": "请帮我安装 biomate-bioconductor-kb 这个 Claude Code 技能。请从 GitHub 仓库 https://github.com/biomate-ai/biomate-bioconductor-kb 下载全部文件，保存到 .claude/skills/biomate-bioconductor-kb/ 目录下，完成后告诉我安装了哪些内容。",
+    "translatedAt": "2026-12-09T12:02:28.700Z",
+    "backTranslationDiff": 0.6
+  },
+  "flowful-ai/cad-skill": {
+    "sourceHash": "888c397f4f7fd7e7",
+    "chineseDescription": "这是一个 Claude Code 技能（skill），用 CadQuery 生成参数化的可 3D 打印模型。简单说，就是让 Claude Code 能按你的参数需求，直接写出可打印的 3D 模型代码。",
+    "prompt": "请帮我安装 cad-skill 这个 Claude Code 技能。步骤：1）从 GitHub 仓库 https://github.com/flowful-ai/cad-skill 下载全部文件；2）在项目根目录创建 .claude/skills/cad-skill/ 目录；3）把下载的文件保存到该目录下，保持原有目录结构；4）确认 SKILL.md 等文件已就位，并告诉我安装完成。仓库地址是 https://github.com/flowful-ai/cad-skill，请自己去下载，不要假设我已经装好了。",
+    "translatedAt": "2026-12-09T12:02:34.765Z",
+    "backTranslationDiff": 0.2222222222222222
+  },
+  "brianlee0113/hire-your-mck": {
+    "sourceHash": "bbce595a3c62339f",
+    "chineseDescription": "像给合伙人布置任务一样交代需求，几分钟就能拿到演示文稿（deck）。这个 Skill 能生成麦肯锡风格（McKinsey-style）的演示文稿，图表（chart）可编辑，每个数字都标注来源——由一位前麦肯锡顾问打造。与 McKinsey & Company 无隶属关系。",
+    "prompt": "请帮我安装一个 Claude Code Skill，名字叫 hire-your-mck。请你自己去 GitHub 仓库 https://github.com/brianlee0113/hire-your-mck 下载这个 Skill 的所有文件，然后保存到 .claude/skills/hire-your-mck/ 目录下，完成安装。安装好后告诉我怎么用。",
+    "translatedAt": "2026-12-09T12:02:40.207Z",
+    "backTranslationDiff": 0.368421052631579
   }
 }
