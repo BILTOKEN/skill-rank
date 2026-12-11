@@ -2240,11 +2240,11 @@
     "backTranslationDiff": 0.2857142857142857
   },
   "thatrebeccarae/claude-marketing": {
-    "sourceHash": "30cd5eb275af43d7",
-    "chineseDescription": "一个完整的营销部门（marketing department）给 Claude Code。包含 Klaviyo、Shopify、GA4、Looker Studio、付费媒体（paid media）等技能包（skill packs）。用自然语言（natural language）进行审计（audit）、优化（optimize）和报告（report）。【使用场景】适合需要直接在 Claude Code 里做营销数据分析、广告优化和报告生成的场景。",
-    "prompt": "请从 https://github.com/thatrebeccarae/claude-marketing 下载这个技能包，并将所有文件保存到 .claude/skills/claude-marketing/ 目录下完成安装。",
-    "translatedAt": "2026-05-24T08:24:03.138Z",
-    "backTranslationDiff": 0.09523809523809523
+    "sourceHash": "edc62a6333f38fa2",
+    "chineseDescription": "这是一套给营销人员用的开源 Claude Code 技能包（skills），一共 57 个，覆盖 Google Ads、Meta Ads、Klaviyo、GA4、Shopify、SEO 以及 AEO/GEO 审计，并且都带评分机制。采用 Agent Skills 格式，也能在 Cursor、Copilot、Gemini CLI 里用。",
+    "prompt": "帮我安装 claude-marketing 这个技能包。请从 GitHub 仓库 https://github.com/thatrebeccarae/claude-marketing 下载全部文件，保存到当前项目的 .claude/skills/claude-marketing/ 目录下。如果目录不存在就先创建。下载完成后，确认一下目录里有哪些技能文件，简单列给我看看。",
+    "translatedAt": "2026-12-11T15:48:58.971Z",
+    "backTranslationDiff": 0.18181818181818177
   },
   "julilaoshi/takeaway-skill": {
     "sourceHash": "04a3985e2da9d5eb",
@@ -8155,11 +8155,11 @@
     "backTranslationDiff": 0.16666666666666663
   },
   "chen3tu/interview-master-skill": {
-    "sourceHash": "7e5b7ce044ce8815",
-    "chineseDescription": "跨 Agent（智能体）、多语言的面试准备 Skill（技能）| 支持 Codex、WorkBuddy、Claude | 提供 JD（职位描述）分析、定制化回答、岗位练习和自适应模拟面试",
-    "prompt": "请帮我安装 interview-master-skill 这个 Skill。请从 GitHub 仓库 https://github.com/chen3tu/interview-master-skill 下载全部文件，并保存到 .claude/skills/interview-master-skill/ 目录下完成安装。安装完成后，请确认目录结构和文件是否完整，并告诉我如何使用这个 Skill。",
-    "translatedAt": "2026-10-22T05:19:47.258Z",
-    "backTranslationDiff": 0.46153846153846156
+    "sourceHash": "f96338d4718c7c01",
+    "chineseDescription": "面试工具箱（interview-master-skill）：从 Word / Excel 文件里挖出你的项目证据，按目标岗位准备面试、做模拟面试、面试后复盘，以及比较多个 Offer。整套工具由六个独立的 Agent Skills（智能体技能）组成，每个都能单独使用，所有准备内容都有证据支撑，不是空口编故事。",
+    "prompt": "请帮我安装 interview-master-skill 这个技能。步骤：1）从 GitHub 仓库 https://github.com/chen3tu/interview-master-skill 下载全部文件（可以用 git clone 或直接下载压缩包）；2）把下载的内容保存到当前项目的 .claude/skills/interview-master-skill/ 目录下，确保 SKILL.md 等文件都在这个目录里；3）安装完成后告诉我这个技能包含哪几个子技能、各自怎么用。如果目录不存在就自己创建。",
+    "translatedAt": "2026-12-11T15:48:45.107Z",
+    "backTranslationDiff": 0.6363636363636364
   },
   "foyzulkarim/skills": {
     "sourceHash": "6bdd1102546fbdea",
@@ -8309,11 +8309,11 @@
     "backTranslationDiff": 0.9047619047619048
   },
   "activeing123/mcptoon": {
-    "sourceHash": "74ecc2970785df81",
-    "chineseDescription": "所有 Agent 共用一套 skills 和 MCP（模型上下文协议）。内置压缩功能，用 tiktoken 实测：MCP 工具 schema（模式定义）省下 99.2% 的 token，1,838,061 个 token 的 skill 文本压缩成一个 39 token 的指针。零依赖 CLI（命令行工具），一份配置搞定 Claude Code、Codex、Cursor 和 103+ 个其他 Agent。561KB，纯 Python 写的。",
-    "prompt": "帮我安装 mcptoon 这个 skill。请从 GitHub 仓库 https://github.com/activeing123/mcptoon 下载它的文件，保存到 .claude/skills/mcptoon/ 目录下完成安装。装好后简单告诉我它怎么用。",
-    "translatedAt": "2026-12-07T08:50:32.751Z",
-    "backTranslationDiff": 0.2222222222222222
+    "sourceHash": "9207d431c1a027f2",
+    "chineseDescription": "所有 Agent 共用一套 skills 和 MCP，最多能省下 99% 的上下文 token（context token）：用 tiktoken 实测，MCP 工具 schema 省 99.2%，1.8M token 的 skill 文本压缩成一个 39 token 的指针。零依赖 CLI（zero-dependency CLI），一份配置就能同时给 Claude Code、Codex、Cursor 以及其他 103+ 个 Agent 用。561KB，纯 Python 写的。",
+    "prompt": "帮我安装 mcptoon 这个 skill。请从 GitHub 仓库 https://github.com/activeing123/mcptoon 下载它的文件，保存到 .claude/skills/mcptoon/ 目录下，完成安装。装好后简单告诉我它怎么用。",
+    "translatedAt": "2026-12-11T15:48:40.584Z",
+    "backTranslationDiff": 0.2571428571428571
   },
   "heyixuan2/bambu-studio-ai": {
     "sourceHash": "f1f3ffac76786199",
@@ -9429,11 +9429,11 @@
     "backTranslationDiff": 0.36
   },
   "serejaris/telegram-skills": {
-    "sourceHash": "8756b696353b735f",
-    "chineseDescription": "这套 Agent Skills（智能体技能）是给 Claude Code、Codex 和 Cursor 用的，帮你在 Bot API 10.5 上开发 Telegram 机器人：富文本消息、AI 流式回复、HTML 小组件、投票、Mini Apps（小程序）、Telegram Stars 支付、贴纸，以及机器人运维。",
-    "prompt": "请帮我安装 telegram-skills 这个 Claude Code 技能。步骤：1) 从 GitHub 仓库 https://github.com/serejaris/telegram-skills 下载全部文件（可以用 git clone https://github.com/serejaris/telegram-skills 或直接抓取仓库内容）；2) 在当前项目的 .claude/skills/telegram-skills/ 目录下保存这些文件（目录不存在就创建）；3) 确认 SKILL.md 等技能文件已就位，并告诉我安装完成、有哪些技能可用。",
-    "translatedAt": "2026-12-06T07:57:47.316Z",
-    "backTranslationDiff": 0.13043478260869568
+    "sourceHash": "d8d09e18f4f2023b",
+    "chineseDescription": "这是一个给 Claude Code 和 Codex 用的 Telegram Bot API 10.5 技能包（skills）。专门做 Telegram 机器人相关的东西：小组件（widgets）、富文本消息（rich messages）、投票（polls）、小程序（Mini Apps）、Stars 支付。仓库里还带了俄语说明（Скиллы для Telegram-ботов 就是「Telegram 机器人技能」的意思）。",
+    "prompt": "帮我安装 telegram-skills 这个技能包。请你自己去 GitHub 仓库 https://github.com/serejaris/telegram-skills 下载全部文件，保存到 .claude/skills/telegram-skills/ 目录下，完成安装。装好后告诉我这个技能包能干什么、怎么用。",
+    "translatedAt": "2026-12-11T15:49:09.859Z",
+    "backTranslationDiff": 0.3571428571428571
   },
   "lowdevco/claude-seo": {
     "sourceHash": "5b20da52f2e62a38",
@@ -9541,11 +9541,11 @@
     "backTranslationDiff": 0.6
   },
   "krisyangdev/motionboard": {
-    "sourceHash": "4a94ab5a214d7a7e",
-    "chineseDescription": "用 Claude Code 或 Codex 制作发布视频和动态图形（motion graphics）：免费的 HyperFrames 技能（skill），外加 100 个镜头配方（shot recipes），包括匹配剪辑（match cut）、logo 揭示（logo reveal）、动态排版（kinetic typography）、液态玻璃效果（liquid glass effect）。",
-    "prompt": "请帮我安装 motionboard 这个 Claude Code 技能。请从 GitHub 仓库 https://github.com/krisyangdev/motionboard 下载全部文件，保存到 .claude/skills/motionboard/ 目录下（如果目录不存在就创建）。安装完成后告诉我这个技能能做什么、怎么用。",
-    "translatedAt": "2026-12-02T22:06:00.722Z",
-    "backTranslationDiff": 0.3913043478260869
+    "sourceHash": "9f3645f1b262ab8d",
+    "chineseDescription": "用你的编码 agent（Claude Code、Codex、Cursor、Gemini CLI、Copilot）来制作视频和动态图形（motion graphics）：免费的 HyperFrames skill，外加 120 个镜头配方（shot recipes）。",
+    "prompt": "请帮我安装 motionboard 这个 skill。步骤：1) 从 GitHub 仓库 https://github.com/krisyangdev/motionboard 下载全部文件（可以直接 git clone https://github.com/krisyangdev/motionboard 到临时目录，或用 curl 拉取仓库压缩包并解压）；2) 在当前项目的 .claude/skills/motionboard/ 目录下创建好路径（如果不存在就新建）；3) 把下载到的文件复制到 .claude/skills/motionboard/ 里，确保 SKILL.md 等文件位于该目录根部；4) 安装完成后列出目录内容确认，并告诉我怎么触发这个 skill。",
+    "translatedAt": "2026-12-11T15:48:37.630Z",
+    "backTranslationDiff": 0.30000000000000004
   },
   "next-token-tv/next-token-skill": {
     "sourceHash": "46b53af431aa07c4",
@@ -10442,5 +10442,40 @@
     "prompt": "请帮我安装 claude-ads 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/soyenriquerocha/claude-ads 下载全部文件（可以直接 git clone 或下载 zip 解压）；2) 把文件保存到当前项目的 .claude/skills/claude-ads/ 目录下（如果目录不存在就创建）；3) 确认 SKILL.md 等文件都在位，然后告诉我安装完成、怎么用。",
     "translatedAt": "2026-12-10T14:59:10.856Z",
     "backTranslationDiff": 0.33333333333333337
+  },
+  "kaomei/explainer-video": {
+    "sourceHash": "cc37196c2a2161e2",
+    "chineseDescription": "一句话就能生成 1080p 的 3D 发布视频和无露脸 YouTube 讲解视频，API 成本为 0——内置 100 种纯代码风格（Three.js、WebGL、Canvas），支持 Claude Code、Codex、Antigravity 和 Cursor。",
+    "prompt": "请帮我安装 explainer-video 这个 Skill。去 GitHub 仓库 https://github.com/kaomei/explainer-video 下载全部文件，保存到 .claude/skills/explainer-video/ 目录下，完成后告诉我装了哪些文件、怎么用。",
+    "translatedAt": "2026-12-11T15:48:48.650Z",
+    "backTranslationDiff": 0.35
+  },
+  "mcncarl/yichen-skills": {
+    "sourceHash": "4497f7f277019821",
+    "chineseDescription": "这是一套实用的 Agent Skills（智能体技能包），适用于 Claude Code、Codex 和 Antigravity，涵盖网页调研、X（推特）和微信工作流、本地数据保险库（data vault）、ASR（语音识别）以及 3D 内容生产。",
+    "prompt": "请帮我安装 yichen-skills 技能包：从 GitHub 仓库 https://github.com/mcncarl/yichen-skills 下载全部文件，保存到当前项目的 .claude/skills/yichen-skills/ 目录下（没有该目录就创建），完成后告诉我安装了哪些技能、各自怎么用。",
+    "translatedAt": "2026-12-11T15:48:52.003Z",
+    "backTranslationDiff": 0.375
+  },
+  "syphodev-yt/roblox-ai-skills": {
+    "sourceHash": "8411667239c35c6a",
+    "chineseDescription": "这是一套免费的 Roblox AI 技能包（skill），适用于 Claude Code（也支持 Codex、Cursor、Gemini CLI）。包含 18 个 agent skill（智能体技能），帮你用 AI 做 Roblox 游戏：Luau 代码、UI、地图、3D 模型、VFX（视觉特效）、SFX（音效）、动画、过场动画、游戏创意、数据分析等。作者是 YouTube 上的 SyphoDev。",
+    "prompt": "帮我安装 roblox-ai-skills 这个 Claude Code 技能包。请从 GitHub 仓库 https://github.com/syphodev-yt/roblox-ai-skills 下载全部文件，保存到 .claude/skills/roblox-ai-skills/ 目录下（如果目录不存在就先创建）。下载完成后，检查一下目录结构，确认 SKILL.md 等技能文件都在，然后告诉我安装好了，并简单说明这 18 个技能分别能干什么。",
+    "translatedAt": "2026-12-11T15:48:55.228Z",
+    "backTranslationDiff": 0.2142857142857143
+  },
+  "s0xdk/refactoring-ui-skill": {
+    "sourceHash": "c87d05c453470dad",
+    "chineseDescription": "一个 Claude Code skill（技能），把《Refactoring UI》（Wathan 与 Schoger 著）里的具体设计规则用到界面搭建和修复上——包括受限的间距/字体/颜色/阴影刻度（scale），用字重和颜色建立层级（hierarchy），以及用模拟光照做出层次感（depth）。",
+    "prompt": "请帮我安装 refactoring-ui-skill 这个 Claude Code skill。请从 GitHub 仓库 https://github.com/s0xdk/refactoring-ui-skill 下载该 skill 的全部文件，保存到 .claude/skills/refactoring-ui-skill/ 目录下（如果目录不存在就创建）。安装完成后，确认 SKILL.md 等文件已就位，并告诉我怎么使用它。",
+    "translatedAt": "2026-12-11T15:49:02.373Z",
+    "backTranslationDiff": 0.2692307692307693
+  },
+  "ceorkm/mobile-app-ui-design": {
+    "sourceHash": "78f5accff7e89a30",
+    "chineseDescription": "这是一个给 Claude Code 用的专业移动应用 UI/UX 设计技能（skill），能帮你在做移动端界面设计时提供专业支持。",
+    "prompt": "请帮我安装 mobile-app-ui-design 这个 skill：从 https://github.com/ceorkm/mobile-app-ui-design 下载仓库文件，保存到 .claude/skills/mobile-app-ui-design/ 目录下，完成后告诉我装好了没有。【使用场景】当你要设计移动 App 的界面、交互或做 UI/UX 方案时，可以让 Claude Code 用这个技能来辅助。",
+    "translatedAt": "2026-12-11T15:49:06.070Z",
+    "backTranslationDiff": 0.4285714285714286
   }
 }
