@@ -10477,5 +10477,159 @@
     "prompt": "请帮我安装 mobile-app-ui-design 这个 skill：从 https://github.com/ceorkm/mobile-app-ui-design 下载仓库文件，保存到 .claude/skills/mobile-app-ui-design/ 目录下，完成后告诉我装好了没有。【使用场景】当你要设计移动 App 的界面、交互或做 UI/UX 方案时，可以让 Claude Code 用这个技能来辅助。",
     "translatedAt": "2026-12-11T15:49:06.070Z",
     "backTranslationDiff": 0.4285714285714286
+  },
+  "michaelrubloff/splat-walkthrough": {
+    "sourceHash": "e32acf252a16f707",
+    "chineseDescription": "把 gaussian splat（高斯泼溅）变成一个完全可控的视频。这是一个给 Claude Code 和其他 AI 编程助手用的免费 skill（技能），支持用 Remotion、HyperFrames 或 PlayCanvas 渲染。",
+    "prompt": "请帮我安装 splat-walkthrough 这个 skill。去 GitHub 仓库 https://github.com/michaelrubloff/splat-walkthrough 下载全部文件，保存到 .claude/skills/splat-walkthrough/ 目录下，完成后告诉我装好了没、目录里都有哪些文件。",
+    "translatedAt": "2026-12-12T15:04:49.467Z",
+    "backTranslationDiff": 0.35
+  },
+  "yoorrard/hangeul-gosu": {
+    "sourceHash": "559d54b2aa1cbeba",
+    "chineseDescription": "一个用 AI 制作和检查韩文（HWPX）文档的开源工具。能把报告、计划书、提案、通知里的表格、图示、图表画成韩文表格和图形，把页面填满到底部，并检查句子、数值和个人信息。支持 Claude 技能（Skill），以及 ChatGPT、Gemini、MCP。",
+    "prompt": "请帮我安装 hangeul-gosu 这个 Claude Code 技能（Skill）。请你自己去 GitHub 仓库 https://github.com/yoorrard/hangeul-gosu 下载所需的文件，并保存到 .claude/skills/hangeul-gosu/ 目录下完成安装。安装完成后告诉我装了哪些文件、怎么用。",
+    "translatedAt": "2026-12-12T15:04:53.127Z",
+    "backTranslationDiff": 0.9285714285714286
+  },
+  "shihaanhussain/odysseus": {
+    "sourceHash": "4a5731356739beac",
+    "chineseDescription": "收录 5,001 种动画（animation）、动效（motion）和图像（image）风格，每种都配有 AI 提示词（prompt）、反向提示词（negative prompt）和视频方案（video plan）。提供免费画廊和 Claude 技能（skill）。【使用场景】当你想给 AI 生成动画、动效或图片找风格参考和现成提示词时，直接调用这个技能查库即可。",
+    "prompt": "请帮我安装 odysseus 技能：从 GitHub 仓库 https://github.com/shihaanhussain/odysseus 下载全部文件，保存到 .claude/skills/odysseus/ 目录下，完成后告诉我安装结果和这个技能怎么用。",
+    "translatedAt": "2026-12-12T15:04:56.370Z",
+    "backTranslationDiff": 0.19999999999999996
+  },
+  "phumwiwat/3d-inflate": {
+    "sourceHash": "44e433e523a52c7c",
+    "chineseDescription": "这是一个 AI agent skill（SKILL.md），能把 PNG 图片以及程序化生成或 AI 生成的模型，转成低多边形（low-poly）、可直接用于游戏的 FiveM / GTA V 道具：用 Blender + Sollumz 导出，还带动画、PBR 材质（PBR materials）和粒子特效（particle effects）。",
+    "prompt": "请帮我安装 3d-inflate 这个 skill。去 GitHub 仓库 https://github.com/phumwiwat/3d-inflate 下载它的文件（包括 SKILL.md 和相关资源），保存到 .claude/skills/3d-inflate/ 目录下，完成安装。如果目录不存在就先创建，装好后告诉我装了什么、怎么用。",
+    "translatedAt": "2026-12-12T15:04:59.518Z",
+    "backTranslationDiff": 0.2857142857142857
+  },
+  "eas00000n/persona-loop": {
+    "sourceHash": "570fa0e2164004b7",
+    "chineseDescription": "这个 skill 专门用来调教 AI 角色的人设，目标是让它说话像真人。流程是：先生成几百条样本 → 让 agent 做盲审（blind review）→ 根据结果改人设 → 再循环，直到听起来够自然。简单说就是「把 AI 角色人设调到像人在说话」。",
+    "prompt": "请帮我安装 persona-loop 这个 skill。步骤：1) 从 GitHub 仓库 https://github.com/eas00000n/persona-loop 下载全部文件（可以用 git clone https://github.com/eas00000n/persona-loop 或直接下载 zip）；2) 在项目里创建目录 .claude/skills/persona-loop/；3) 把仓库里的文件复制到该目录下，确保 SKILL.md 等文件结构完整；4) 安装完成后告诉我目录结构，并简单说明怎么用。",
+    "translatedAt": "2026-12-12T15:05:03.452Z",
+    "backTranslationDiff": 0.4444444444444444
+  },
+  "naheel0/dev-skills": {
+    "sourceHash": "e985747a611e57cb",
+    "chineseDescription": "面向在 DEV.to 上发文的开发者的一套 Agent skills（智能体技能）：用你自己的语气起草文章、去掉机器生成的痕迹，并且只有在审计过十篇文章之后才调整策略。",
+    "prompt": "请帮我安装 dev-skills 这个 Claude Code skill。步骤：1) 从 GitHub 仓库 https://github.com/naheel0/dev-skills 下载全部文件（可以用 git clone https://github.com/naheel0/dev-skills 或直接下载 zip 解压）；2) 在当前项目的 .claude/skills/dev-skills/ 目录下创建文件夹（如果不存在就新建）；3) 把仓库里的文件复制到 .claude/skills/dev-skills/ 中，确保 SKILL.md 等文件位于该目录根下；4) 安装完成后列出目录内容确认安装成功，并简要说明这个 skill 的用途。",
+    "translatedAt": "2026-12-12T15:05:06.802Z",
+    "backTranslationDiff": 0.3529411764705882
+  },
+  "liyupi/vibefather": {
+    "sourceHash": "b660a0a5f0fb5aeb",
+    "chineseDescription": "这是一个给 AI 编程助手（AI coding agent）用的网站模板技能（Agent Skill），同时提供远程 MCP 服务器和 CLI，支持 Claude Code、Codex、Cursor、Copilot 和 Gemini CLI。里面有 670+ 个原创模板，每个都带在线演示（live demo）、现成的提示词（prompt）和 DESIGN.md 设计说明。可以用来搭落地页（landing page）、SaaS 网站、作品集（portfolio）、商店、仪表盘（dashboard）和 3D 网站。简单说就是：AI 建站、网站模板、MCP。",
+    "prompt": "请帮我安装 vibefather 这个 Claude Code Skill。步骤：1）从 GitHub 仓库 https://github.com/liyupi/vibefather 下载全部文件（可以直接 git clone https://github.com/liyupi/vibefather.git，或者用 curl 下载仓库压缩包再解压）；2）在当前项目的 .claude/skills/vibefather/ 目录下创建并保存这些文件（如果目录不存在就先创建）；3）确认 SKILL.md 等技能文件已就位，然后告诉我安装完成，并简单说明怎么用。注意：不要假设我已经装过，请自己完成下载和安装。",
+    "translatedAt": "2026-12-12T15:05:10.992Z",
+    "backTranslationDiff": 0.4117647058823529
+  },
+  "priyanshu-byte-coder/contributor-magnet": {
+    "sourceHash": "18bb23b7cb2523a3",
+    "chineseDescription": "十个 agent skill（智能体技能），能把一个没人搭理的仓库变成大家都愿意来贡献的项目：仓库健康度评分审计、文档生成、贡献者机器人（contributor bots）、good first issue（新手友好任务）整理、50+ 开源项目计划汇总、大规模 PR review（代码审查）。",
+    "prompt": "请帮我安装 contributor-magnet 这个 skill。步骤：1) 从 GitHub 仓库 https://github.com/priyanshu-byte-coder/contributor-magnet 下载全部文件（可以直接 git clone 或下载 zip 解压）；2) 在项目根目录创建 .claude/skills/contributor-magnet/ 目录；3) 把下载到的文件全部放进这个目录，确保 SKILL.md 等文件在 .claude/skills/contributor-magnet/ 下；4) 安装完成后列出目录内容确认。仓库地址是 https://github.com/priyanshu-byte-coder/contributor-magnet ，请自己去下载，不要假设我已经装好了。",
+    "translatedAt": "2026-12-12T15:05:14.203Z",
+    "backTranslationDiff": 0.4545454545454546
+  },
+  "yildizdikme/claude-video-edit": {
+    "sourceHash": "90fa5962372d82da",
+    "chineseDescription": "这是一个 Claude Code 的视频剪辑技能（skill），专门用来处理口播（talking-head）、教程、讲解和短视频（Short）：能按词精确剪辑（word-accurate cuts）、用 GSAP 做场景动画、合成音效（synthesized sound effects），并保证响度（loudness）真实不失真。",
+    "prompt": "请帮我安装一个 Claude Code 技能（skill），名字叫 claude-video-edit。请你自己去这个 GitHub 仓库下载：https://github.com/yildizdikme/claude-video-edit ，把仓库里的文件保存到当前项目的 .claude/skills/claude-video-edit/ 目录下（如果目录不存在就创建）。安装完成后，确认一下 SKILL.md 之类的技能文件都在位，然后告诉我怎么用。",
+    "translatedAt": "2026-12-12T15:05:17.975Z",
+    "backTranslationDiff": 0.6111111111111112
+  },
+  "azhi-ss/academic-figure-skills": {
+    "sourceHash": "1e8fda82ba29c00a",
+    "chineseDescription": "这是一个给 Claude Code、Codex、Cursor 和 Gemini CLI 用的论文配图技能包（skill）。整套流程分三步：fig-analyze 先分析你的代码仓库或论文，搞清楚要画什么图；fig-draw 负责出图，支持风格预览（style previews）、生成 FigureSpec 规格文件，还有渲染检查（RenderAudit）；fig-pptx 最后把图导出成可编辑的 PPTX。简单说就是：先看懂论文 → 再画图 → 最后能直接改的 PPT。",
+    "prompt": "请帮我安装 academic-figure-skills 这个 Claude Code 技能包。请你自己去 GitHub 仓库 https://github.com/azhi-ss/academic-figure-skills 下载全部文件，保存到 .claude/skills/academic-figure-skills/ 目录下完成安装（如果目录不存在就创建）。安装完成后，检查一下目录结构，告诉我这个技能包包含哪些子技能（fig-analyze、fig-draw、fig-pptx 等），以及每个子技能是干什么用的、怎么触发。",
+    "translatedAt": "2026-12-12T15:05:22.159Z",
+    "backTranslationDiff": 0.5454545454545454
+  },
+  "naomimetzger/cookbook": {
+    "sourceHash": "3699021ab87349c8",
+    "chineseDescription": "给 Claude Code 和 Codex 用的 10 个免费剪辑配方（recipe）。做的是有品味的口播（talking-head）剪辑，一次只上一个效果：先给你看一帧静帧（still），你点头说行才真正渲染（render）。",
+    "prompt": "请帮我安装 cookbook 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/naomimetzger/cookbook 下载全部文件（可以用 git clone https://github.com/naomimetzger/cookbook 或直接下载 zip 解压）；2) 在项目里创建目录 .claude/skills/cookbook/；3) 把仓库里的文件复制到该目录下，确保 SKILL.md 位于 .claude/skills/cookbook/SKILL.md；4) 安装完成后列出目录内容确认，并告诉我怎么用。",
+    "translatedAt": "2026-12-12T15:05:25.691Z",
+    "backTranslationDiff": 0.2941176470588235
+  },
+  "byttrade-org/bytx-skills": {
+    "sourceHash": "05763cb50ce503e8",
+    "chineseDescription": "bytx 上给 AI 助手用的加密货币交易技能（skill）：包含 MCP server（模型上下文协议服务器）、CLI（命令行工具）和 Claude skills。默认走模拟盘（paper trading），没有你点头绝不会动真钱。",
+    "prompt": "帮我安装 bytx-skills 这个 Claude Code 技能。请你自己去 GitHub 仓库 https://github.com/byttrade-org/bytx-skills 下载全部文件，保存到 .claude/skills/bytx-skills/ 目录下，装好后告诉我怎么用。注意：这个技能默认是模拟盘（paper trading），任何真实交易都必须先问我确认。",
+    "translatedAt": "2026-12-12T15:05:29.228Z",
+    "backTranslationDiff": 0.9285714285714286
+  },
+  "webkubor/logo-brand-designer": {
+    "sourceHash": "6d8c9659a43818ba",
+    "chineseDescription": "这是一个给 Codex、Claude Code 等 AI 助手用的开源 Logo 设计技能（Skill）。它能对比不同方案的轮廓和配色，记录评审意见，最后交付透明背景的 SVG 文件和应用图标。",
+    "prompt": "帮我安装 logo-brand-designer 这个 Skill。请从 https://github.com/webkubor/logo-brand-designer 下载仓库文件，保存到 .claude/skills/logo-brand-designer/ 目录下，装好后告诉我怎么用。",
+    "translatedAt": "2026-12-12T15:05:33.020Z",
+    "backTranslationDiff": 0.8333333333333334
+  },
+  "vynoxgames/claude-roblox-blender-skill-uiverse": {
+    "sourceHash": "156ffbfd121c21d5",
+    "chineseDescription": "给 Roblox 创作者用的免费 Claude 技能（Skill）：把参考图变成 Blender 里干净、已拆分部件的 Roblox 模型（用 Hunyuan3D + Claude）。",
+    "prompt": "帮我安装一个 Claude Code 技能（Skill），名字叫 claude-roblox-blender-skill-uiverse。请你自己去 GitHub 仓库 https://github.com/vynoxgames/claude-roblox-blender-skill-uiverse 下载这个仓库的文件（比如用 git clone 或直接下载压缩包），然后把内容保存到当前项目的 .claude/skills/claude-roblox-blender-skill-uiverse/ 目录下，确保 SKILL.md 等文件都在这个目录里。装完告诉我装好了，并简单说明这个技能怎么用。",
+    "translatedAt": "2026-12-12T15:05:36.202Z",
+    "backTranslationDiff": 0.5384615384615384
+  },
+  "bangtutorial/bang-film": {
+    "sourceHash": "5ac673379ac5dc1d",
+    "chineseDescription": "这个 Agent skill（智能体技能）专门用来设计 AI 真人视频——竖屏微短剧系列、短片、单个场景——并负责写提示词：概念、演员设定集（cast bible）、分镜表（shot list）、角色设定卡（character sheets），以及适配各种 AI 视频模型的视频提示词（video prompts）。",
+    "prompt": "请帮我安装 bang-film 这个 Claude Code skill。步骤：1) 从 GitHub 仓库 https://github.com/bangtutorial/bang-film 下载全部文件（可以用 git clone https://github.com/bangtutorial/bang-film 或直接下载 zip 解压）；2) 在项目里创建目录 .claude/skills/bang-film/；3) 把下载到的文件全部放进该目录（确保 SKILL.md 位于 .claude/skills/bang-film/SKILL.md）；4) 安装完成后告诉我目录结构和 SKILL.md 的内容摘要，确认 skill 已就绪。",
+    "translatedAt": "2026-12-12T15:05:39.466Z",
+    "backTranslationDiff": 0.41666666666666663
+  },
+  "avalancheturkey/claude-bughunter-lite": {
+    "sourceHash": "1e0c33117ab317bc",
+    "chineseDescription": "Claude-BugHunter 的社区分支（fork）——一套用于漏洞挖掘（bug hunting）和红队（red-team）工作的 Claude Code 技能包（skill bundle），精简为 25 个核心技能（skill）的快速版本，并附带离线模式包（offline pattern packs）。",
+    "prompt": "请帮我安装 Claude-BugHunter-Lite 这个 Claude Code 技能包。请从 GitHub 仓库 https://github.com/avalancheturkey/claude-bughunter-lite 下载全部文件，保存到 .claude/skills/claude-bughunter-lite/ 目录下完成安装。如果目录不存在请先创建，安装完成后告诉我装了哪些技能（skill）。",
+    "translatedAt": "2026-12-12T15:05:42.815Z",
+    "backTranslationDiff": 0.2222222222222222
+  },
+  "kelano86/reverse-video": {
+    "sourceHash": "107228bb3d3cdbef",
+    "chineseDescription": "把任意视频拆开来看，搞清楚它到底是怎么做出来的：脚本（script）、节奏（pacing）、剪辑（cuts）、字幕（captions）、动画（animation）、色彩（colour）、音乐和音效（music and sound effects）。这是一个免费的 Claude Code skill，本地运行，不需要 API key。",
+    "prompt": "请帮我安装 reverse-video 这个 Claude Code skill。步骤：1）从 GitHub 仓库 https://github.com/kelano86/reverse-video 下载全部文件（可以用 git clone https://github.com/kelano86/reverse-video 或直接下载压缩包）；2）在当前项目的 .claude/skills/reverse-video/ 目录下创建文件夹并放入下载的文件（确保 SKILL.md 位于 .claude/skills/reverse-video/SKILL.md）；3）安装完成后告诉我文件结构，并说明怎么使用这个 skill。如果目录不存在请自动创建。",
+    "translatedAt": "2026-12-12T15:05:45.913Z",
+    "backTranslationDiff": 0.21739130434782605
+  },
+  "lehengthu/humanize-ml-paper": {
+    "sourceHash": "7aa1408cea0e6cad",
+    "chineseDescription": "这个 skill 用来帮你写机器学习会议论文（ICLR、NeurIPS、ICML），写出来的风格像真人写的、符合学术规范，不会一眼看出是 AI 生成的。",
+    "prompt": "请帮我安装 humanize-ml-paper 这个 skill：从 GitHub 仓库 https://github.com/lehengthu/humanize-ml-paper 下载全部文件，保存到 .claude/skills/humanize-ml-paper/ 目录下，完成后告诉我装了哪些文件。",
+    "translatedAt": "2026-12-12T15:05:49.077Z",
+    "backTranslationDiff": 0.3571428571428571
+  },
+  "vibha-ramprakash/claude-caption-styles": {
+    "sourceHash": "89e8a106f9e25f20",
+    "chineseDescription": "给 Claude Code 用的 7 种免费动态字幕样式（caption styles）：Instagram Reels、TikTok 和 Shorts 的字幕，能跟着你的语音自动对时间轴。输入 /captions pop-sticker 就能用。出自 @vibha.in.progress 的 Hop Studio。",
+    "prompt": "帮我安装 claude-caption-styles 这个 Skill。请你自己去 GitHub 仓库 https://github.com/vibha-ramprakash/claude-caption-styles 把仓库里的文件下载下来，保存到 .claude/skills/claude-caption-styles/ 目录里（如果目录不存在就先创建）。安装完成后告诉我怎么用，比如 /captions pop-sticker 这个命令是干嘛的。",
+    "translatedAt": "2026-12-12T15:05:52.309Z",
+    "backTranslationDiff": 0.30000000000000004
+  },
+  "rewrite-rs/skills": {
+    "sourceHash": "8cc91a4d5fa6d2de",
+    "chineseDescription": "最全面的 Rust agent skills（智能体技能包），帮你写出真正地道、符合 Rust 习惯的代码，也能把其他语言的代码移植过来。",
+    "prompt": "请帮我安装一个 Claude Code Skill。请从 GitHub 仓库 https://github.com/rewrite-rs/skills 下载该技能的所有文件，并保存到项目的 .claude/skills/skills/ 目录下完成安装。如果目录不存在请先创建。安装完成后告诉我装了哪些文件、怎么用。",
+    "translatedAt": "2026-12-12T15:05:55.856Z",
+    "backTranslationDiff": 0.3846153846153846
+  },
+  "abdelaalimouid/qgis-agent": {
+    "sourceHash": "236a3bde61449956",
+    "chineseDescription": "这是一个给 QGIS 和遥感（remote sensing）用的 Agent skill（Claude Code、Codex 都能用）。它的工作方式是：先做规划（plans first），再调用 QGIS 自带的工具干活，最后对每个结果都做检查。支持 Sentinel-2 数据处理、NDVI 计算、地物分类（classes）、面积统计（areas）和地图出图（maps）。",
+    "prompt": "帮我安装 qgis-agent 这个 skill。请从 GitHub 仓库 https://github.com/abdelaalimouid/qgis-agent 下载全部文件，保存到当前项目的 .claude/skills/qgis-agent/ 目录下。如果目录不存在就先创建。下载完成后确认一下 SKILL.md 之类的入口文件是否齐全，然后告诉我安装好了。",
+    "translatedAt": "2026-12-12T15:05:58.759Z",
+    "backTranslationDiff": 0.47619047619047616
+  },
+  "yaxeen/storytelling-skills": {
+    "sourceHash": "7fa7b1fc3b3264be",
+    "chineseDescription": "这套 storytelling-skills 包含七个 Claude Code 技能（skill），把六种基于心理学的讲故事手法（storytelling levers）用到短视频、YouTube、标题与缩略图、轮播图（carousel）、邮件和网站线框图（wireframe）上。通用性强，任何领域都能用。",
+    "prompt": "请帮我安装 storytelling-skills 这个 Claude Code 技能包。步骤：1) 从 GitHub 仓库 https://github.com/yaxeen/storytelling-skills 下载全部文件（可以用 git clone https://github.com/yaxeen/storytelling-skills 或直接下载 zip 解压）；2) 在当前项目的 .claude/skills/storytelling-skills/ 目录下创建并保存这些文件（如果目录不存在就先创建）；3) 安装完成后列出已安装的 skill 文件，确认七个技能都在。",
+    "translatedAt": "2026-12-12T15:06:02.330Z",
+    "backTranslationDiff": 0.19047619047619047
   }
 }
