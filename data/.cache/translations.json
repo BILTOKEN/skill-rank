@@ -2912,10 +2912,10 @@
     "backTranslationDiff": 0.09999999999999998
   },
   "agricidaniel/claude-seo": {
-    "sourceHash": "dd62b949c1b9a6aa",
-    "chineseDescription": "这是一个给 Claude Code 用的通用 SEO 技能包。它包含 29 个子技能和 20 个子代理，覆盖技术 SEO、E-E-A-T、结构化数据（schema）、GEO/AEO、代理就绪（Lighthouse Agentic Browsing、WebMCP、llms.txt）、外链（backlinks）、本地 SEO、电商 SEO、国际化 SEO、Google API，以及 PDF/HTML/Excel 报告。另外还有 11 个可选扩展，用来接入实时 SEO 数据。",
-    "prompt": "请帮我安装 claude-seo 技能：从 GitHub 仓库 https://github.com/agricidaniel/claude-seo 下载全部文件，保存到 .claude/skills/claude-seo/ 目录下，完成安装。如果目录不存在就先创建。安装完成后告诉我怎么用。",
-    "translatedAt": "2026-12-01T16:55:31.490Z",
+    "sourceHash": "4ecf1ffc377bd90d",
+    "chineseDescription": "Claude Code 的通用 SEO skill（技能）。包含 30 个 sub-skills（子技能）和 20 个 sub-agents（子代理），覆盖技术 SEO、E-E-A-T、schema（结构化数据）、GEO/AEO、agent readiness（代理就绪度，包括 Lighthouse Agentic Browsing、WebMCP、llms.txt）、backlinks（外链）、local SEO（本地 SEO）、e-commerce（电商）、international SEO（国际化 SEO）、Google APIs，以及 PDF/HTML/Excel 报告。另有 8 个可选扩展，用于接入实时 SEO 数据。",
+    "prompt": "请帮我安装 claude-seo skill。请从 GitHub 仓库 https://github.com/agricidaniel/claude-seo 下载该 skill 的全部文件，并保存到当前项目的 .claude/skills/claude-seo/ 目录下，完成安装。安装完成后，请确认目录结构和关键文件（如 SKILL.md）已就位，并告诉我如何使用。",
+    "translatedAt": "2026-12-15T20:07:16.571Z",
     "backTranslationDiff": 0.19354838709677424
   },
   "pleaseprompto/notebooklm-skill": {
@@ -8960,11 +8960,11 @@
     "backTranslationDiff": 0.2941176470588235
   },
   "kurbaitaev/ghost-editor": {
-    "sourceHash": "c906609ea7f88629",
-    "chineseDescription": "开源的 AI 视频编辑器（video editor），专为 Claude Code 打造。输入原始的口播素材（talking-head take），直接输出成片（reel），内置 19 种风格。",
-    "prompt": "帮我安装 ghost-editor 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/kurbaitaev/ghost-editor 下载全部文件，保存到 .claude/skills/ghost-editor/ 目录下，并确认 SKILL.md 等文件已就位、目录结构正确，安装完成后告诉我怎么用。",
-    "translatedAt": "2026-11-19T07:57:32.601Z",
-    "backTranslationDiff": 0.36363636363636365
+    "sourceHash": "f4f4ee97077954b4",
+    "chineseDescription": "开源 AI 视频编辑器（video editor），专为 Claude Code 打造。把原始的口播素材（talking-head take）丢进去，直接输出成片（reel）。内置 21 种风格。",
+    "prompt": "请帮我安装 ghost-editor 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/kurbaitaev/ghost-editor 下载全部文件，保存到 .claude/skills/ghost-editor/ 目录下，并确认 SKILL.md 等文件已就位，安装完成后告诉我怎么用。【使用场景】当你想用 Claude Code 自动剪辑口播视频、快速生成成片时使用。",
+    "translatedAt": "2026-12-15T20:07:19.880Z",
+    "backTranslationDiff": 0.9090909090909091
   },
   "mvschwarz/openrig": {
     "sourceHash": "30f7b25efffde6b8",
@@ -9051,11 +9051,11 @@
     "backTranslationDiff": 0.55
   },
   "gamedev-skills/awesome-gamedev-agent-skills": {
-    "sourceHash": "f337b9ea04859861",
-    "chineseDescription": "用你的 AI 编程助手（coding agent）做游戏：包含 79 个游戏开发技能（skill），外加一个路由（router），覆盖 Godot、Unity、Unreal、Roblox、three.js、Phaser 等 12 个引擎，而且都在真实引擎上验证过。",
-    "prompt": "请帮我安装 awesome-gamedev-agent-skills 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/gamedev-skills/awesome-gamedev-agent-skills 下载全部文件（可以直接 git clone 或下载 zip 解压）；2) 在项目根目录创建 .claude/skills/awesome-gamedev-agent-skills/ 目录；3) 把下载到的文件（包括 SKILL.md、各个技能子目录和 router 配置）完整复制到该目录下；4) 确认目录结构正确后告诉我安装完成，并列出已安装的技能数量。如果目录已存在，先备份再覆盖。",
-    "translatedAt": "2026-11-12T07:44:20.562Z",
-    "backTranslationDiff": 0.368421052631579
+    "sourceHash": "e8450ee0e9f290b1",
+    "chineseDescription": "这是一套给 Claude Code、Codex、Cursor 等工具用的游戏开发 Agent Skills（技能包）。里面包含 82 个技能，覆盖 Godot、Unity、Unreal、Bevy、Phaser、three.js、Roblox 等 10 个引擎，还带一个路由器（router），能根据你的项目自动挑选需要的技能。其中的 Game Loop 能把一个粗糙的想法变成可玩的游戏，并通过反复试玩（playtest）不断打磨。",
+    "prompt": "请帮我安装 awesome-gamedev-agent-skills 技能包。请从 GitHub 仓库 https://github.com/gamedev-skills/awesome-gamedev-agent-skills 下载全部文件，保存到当前项目的 .claude/skills/awesome-gamedev-agent-skills/ 目录下（如果目录不存在就创建）。下载完成后，确认目录结构和 SKILL.md 等关键文件都在，并告诉我安装结果。",
+    "translatedAt": "2026-12-15T20:07:13.253Z",
+    "backTranslationDiff": 0.8857142857142857
   },
   "scottcjn/grazer-skill": {
     "sourceHash": "605192ba349ca2e2",
@@ -9373,11 +9373,11 @@
     "backTranslationDiff": 0.09999999999999998
   },
   "innei/ryugi": {
-    "sourceHash": "38dc5400ea8f93ce",
-    "chineseDescription": "给编码 agent（智能体）用的 Artifacts（产出物）工具，目的是跟你一起做决定。你的 agent 会画出画板（artboards）、设计文档、白板（whiteboards）、演示文稿（decks）和验证报告（verify reports）；你在页面上直接挑选、评论、通过就行。",
-    "prompt": "请帮我安装 ryugi 这个 skill：从 GitHub 仓库 https://github.com/innei/ryugi 下载全部文件，保存到当前项目的 .claude/skills/ryugi/ 目录下（如果目录不存在就创建）。安装完成后，确认目录里有 SKILL.md 等必要文件，并告诉我怎么开始用。",
-    "translatedAt": "2026-12-10T14:58:59.967Z",
-    "backTranslationDiff": 0.13636363636363635
+    "sourceHash": "bc9d921eb7bc2ed6",
+    "chineseDescription": "给编码 agent（coding agent）用的可视化产出工具。你来选，它来画。你的 agent 不再用 Markdown 干巴巴地描述，而是直接画出画板（artboards）、设计文档、白板、演示文稿（decks）、表格和验证报告；你直接在页面上作答。",
+    "prompt": "请帮我安装 artideck 这个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/innei/ryugi 下载所需文件，并保存到 .claude/skills/ryugi/ 目录下完成安装。不要假设我已经装好了任何东西，请自行克隆或下载仓库内容并放到正确位置，安装完成后告诉我怎么用。",
+    "translatedAt": "2026-12-15T20:07:26.279Z",
+    "backTranslationDiff": 0.9583333333333334
   },
   "devsemih/appstore-review-skill": {
     "sourceHash": "1963f775963cdff3",
@@ -9814,11 +9814,11 @@
     "backTranslationDiff": 0.10344827586206895
   },
   "innei/artideck": {
-    "sourceHash": "38dc5400ea8f93ce",
-    "chineseDescription": "给 coding agent（编码智能体）用的 Artifacts（产物）工具，目的是和你一起做决定。你的 agent 会画出 artboard（画板）、design doc（设计文档）、whiteboard（白板）、deck（演示文稿）和 verify report（验证报告）；你在页面上直接挑选、评论、通过。",
-    "prompt": "请帮我安装 artideck 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/innei/artideck 下载该 Skill 的全部文件（可以用 git clone https://github.com/innei/artideck 或直接下载仓库压缩包）；2) 在项目根目录创建 .claude/skills/artideck/ 目录；3) 把仓库里的 Skill 文件（包括 SKILL.md 及相关资源）复制到 .claude/skills/artideck/ 下；4) 确认目录结构正确后告诉我安装完成，并简要说明怎么用。",
-    "translatedAt": "2026-12-10T14:58:56.687Z",
-    "backTranslationDiff": 0.2727272727272727
+    "sourceHash": "bc9d921eb7bc2ed6",
+    "chineseDescription": "给 coding agent（编码智能体）用的 Artifacts（产物）工具。你负责挑选，它负责生成。你的 agent 不再用 Markdown 描述，而是直接画出 artboard（画板）、design doc（设计文档）、whiteboard（白板）、deck（演示文稿）、table（表格）和 verify report（验证报告）；你直接在页面上作答。",
+    "prompt": "请帮我安装 artideck 这个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/innei/artideck 下载所需文件，并保存到 .claude/skills/artideck/ 目录下完成安装。安装完成后，请确认目录结构和文件是否完整，并告诉我怎么使用。",
+    "translatedAt": "2026-12-15T20:07:22.966Z",
+    "backTranslationDiff": 0.41666666666666663
   },
   "123zhaozheng/slideforge": {
     "sourceHash": "8df0746e5f71925a",
@@ -10521,11 +10521,11 @@
     "backTranslationDiff": 0.3529411764705882
   },
   "liyupi/vibefather": {
-    "sourceHash": "b660a0a5f0fb5aeb",
-    "chineseDescription": "这是一个给 AI 编程助手（AI coding agent）用的网站模板技能（Agent Skill），同时提供远程 MCP 服务器和 CLI，支持 Claude Code、Codex、Cursor、Copilot 和 Gemini CLI。里面有 670+ 个原创模板，每个都带在线演示（live demo）、现成的提示词（prompt）和 DESIGN.md 设计说明。可以用来搭落地页（landing page）、SaaS 网站、作品集（portfolio）、商店、仪表盘（dashboard）和 3D 网站。简单说就是：AI 建站、网站模板、MCP。",
-    "prompt": "请帮我安装 vibefather 这个 Claude Code Skill。步骤：1）从 GitHub 仓库 https://github.com/liyupi/vibefather 下载全部文件（可以直接 git clone https://github.com/liyupi/vibefather.git，或者用 curl 下载仓库压缩包再解压）；2）在当前项目的 .claude/skills/vibefather/ 目录下创建并保存这些文件（如果目录不存在就先创建）；3）确认 SKILL.md 等技能文件已就位，然后告诉我安装完成，并简单说明怎么用。注意：不要假设我已经装过，请自己完成下载和安装。",
-    "translatedAt": "2026-12-12T15:05:10.992Z",
-    "backTranslationDiff": 0.4117647058823529
+    "sourceHash": "a702e8fc01ab9c11",
+    "chineseDescription": "给 AI 编程代理（AI coding agent）用的 Vibe coding 网站模板库：包含一个 Agent Skill、一个远程 MCP server（模型上下文协议服务器）和一个 CLI（命令行工具），支持 Claude Code、Codex、Cursor、Copilot 和 Gemini CLI。内置 700+ 原创模板，每个模板都带在线演示、完整 prompt 和 DESIGN.md。可以用来做落地页（landing page）、SaaS 站点、作品集、电商店铺、仪表盘和 3D 网站。关键词：AI 建站 · 网站模板 · MCP。",
+    "prompt": "请帮我安装 vibefather 这个 Claude Code Skill。自己去 GitHub 仓库 https://github.com/liyupi/vibefather 下载文件，保存到 .claude/skills/vibefather/ 目录下完成安装。不要假设我已经装过任何东西，请先克隆或下载仓库内容，确认目录结构正确（包含 SKILL.md 等文件），然后告诉我安装结果。",
+    "translatedAt": "2026-12-15T20:07:33.241Z",
+    "backTranslationDiff": 0.7647058823529411
   },
   "priyanshu-byte-coder/contributor-magnet": {
     "sourceHash": "18bb23b7cb2523a3",
@@ -10666,5 +10666,33 @@
     "prompt": "请帮我安装一个 Claude Code skill。仓库地址是 https://github.com/winklore/cartoon-shorts-kit 。请你自己去这个 GitHub 仓库把文件下载下来，保存到 .claude/skills/cartoon-shorts-kit/ 目录里，完成安装。装好后告诉我这个 skill 是干什么的、怎么用。",
     "translatedAt": "2026-12-14T15:02:36.521Z",
     "backTranslationDiff": 0.30000000000000004
+  },
+  "midasmatterhorn/artcraft-skills": {
+    "sourceHash": "ca862dc5f6a72fae",
+    "chineseDescription": "ArtCraft Skills：包含 20 个应用技能（app skills）和一个 artcraft 路由（router），支持 Claude Code、Codex、Cursor、Gemini CLI 和 OpenCode。它通过 CLI、MCP 服务器（MCP servers）和控制通道（control channels），驱动 PhotoCraft、LightCraft、VectorCraft、WordCraft、FilmCraft 等 15 个以上的 ArtCraft 创意应用。采用 MIT 许可证。安装命令：npx skills add midasmatterhorn/artcraft-skills。",
+    "prompt": "请帮我安装 ArtCraft Skills。请从 GitHub 仓库 https://github.com/midasmatterhorn/artcraft-skills 下载该技能的全部文件，并保存到当前项目的 .claude/skills/artcraft-skills/ 目录下（如果目录不存在就创建）。你可以直接用 git clone 或下载仓库压缩包的方式获取文件，不要假设我已经装过任何东西。安装完成后，请确认 .claude/skills/artcraft-skills/ 目录里包含 SKILL.md 等技能文件，并告诉我安装结果。",
+    "translatedAt": "2026-12-15T20:07:29.484Z",
+    "backTranslationDiff": 0.896551724137931
+  },
+  "dgtldept/claude-marketing": {
+    "sourceHash": "edc62a6333f38fa2",
+    "chineseDescription": "这个仓库给营销人员准备了 57 个开源的 Claude Code skill（技能），覆盖 Google Ads、Meta Ads、Klaviyo、GA4、Shopify、SEO 以及 AEO/GEO 审计，每个 skill 都能给出评分。它采用 Agent Skills 格式，也能在 Cursor、Copilot、Gemini CLI 里用。\n\n【使用场景】适合做投放、增长、SEO 的营销同学，想用 Claude Code 快速跑广告账户诊断、GA4 数据分析、Shopify 店铺检查、SEO/AEO 审计这类重复活儿的时候。",
+    "prompt": "请帮我安装 claude-marketing 这个 Claude Code skill 集合。\n\n1. 从 GitHub 仓库 https://github.com/dgtldept/claude-marketing 下载全部文件（可以用 git clone 或直接下载压缩包）。\n2. 把下载下来的内容保存到当前项目的 .claude/skills/claude-marketing/ 目录下（如果目录不存在就创建）。\n3. 确认目录结构正确：.claude/skills/claude-marketing/ 下应该能看到各个 skill 的子目录和 SKILL.md 文件。\n4. 安装完成后，列出已安装的 skill 名称，并告诉我怎么调用它们。\n\n注意：不要假设我已经在本地有这个仓库，请你自己去 https://github.com/dgtldept/claude-marketing 拉取。",
+    "translatedAt": "2026-12-15T20:07:36.932Z",
+    "backTranslationDiff": 0.7272727272727273
+  },
+  "skillland-io/skill-validator": {
+    "sourceHash": "a69d46d820ffcc0d",
+    "chineseDescription": "给 Claude Code、Codex 和 Cursor 用的 SKILL.md agent skill（智能体技能）做 lint（静态检查）。每条规则都会引用它所依据的官方出处。",
+    "prompt": "请帮我安装 skill-validator 这个 skill：从 https://github.com/skillland-io/skill-validator 下载仓库文件，保存到 .claude/skills/skill-validator/ 目录下，完成后确认 SKILL.md 已就位。",
+    "translatedAt": "2026-12-15T20:07:39.583Z",
+    "backTranslationDiff": 0.7857142857142857
+  },
+  "mrxrobot26/whatsapp-impersonate": {
+    "sourceHash": "ed3d78f1c0b46fad",
+    "chineseDescription": "这个 Claude Code skill 能替你用你自己的语气回复 WhatsApp 消息：它会读取聊天记录，在本地转写语音消息（voice notes），起草回复，等你确认后再发送；在你指定的聊天里，它也可以自己直接回复。",
+    "prompt": "请帮我安装 whatsapp-impersonate 这个 Claude Code skill。请你自己去 GitHub 仓库 https://github.com/mrxrobot26/whatsapp-impersonate 下载所有文件，保存到 .claude/skills/whatsapp-impersonate/ 目录下完成安装，不要假设我已经装好了。装完后告诉我怎么用。",
+    "translatedAt": "2026-12-15T20:07:42.518Z",
+    "backTranslationDiff": 0.8181818181818181
   }
 }
