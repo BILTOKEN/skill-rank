@@ -10694,5 +10694,12 @@
     "prompt": "请帮我安装 whatsapp-impersonate 这个 Claude Code skill。请你自己去 GitHub 仓库 https://github.com/mrxrobot26/whatsapp-impersonate 下载所有文件，保存到 .claude/skills/whatsapp-impersonate/ 目录下完成安装，不要假设我已经装好了。装完后告诉我怎么用。",
     "translatedAt": "2026-12-15T20:07:42.518Z",
     "backTranslationDiff": 0.8181818181818181
+  },
+  "griddynamics/rosetta": {
+    "sourceHash": "1cd3a616b9b1b924",
+    "chineseDescription": "面向 AI 编程代理（AI coding agents）的开源工程治理与上下文框架（context framework）。提供共享的指令（instructions）、技能（skills）、工作流（workflows）和护栏（guardrails），兼容 Claude Code、Cursor、GitHub Copilot、Codex 等工具。核心理念是教代理怎么思考，而不是告诉它具体做什么。【使用场景】适合想让多个 AI 编程工具遵循同一套工程规范、共享技能和工作流的团队，用来统一代理的行为方式和上下文管理。",
+    "prompt": "请帮我安装 rosetta 这个 Claude Code Skill。仓库地址是 https://github.com/griddynamics/rosetta 。请你自行从该 GitHub 仓库下载所需文件（如果本地没有 git 或网络受限，请用 curl 或 GitHub API 下载仓库压缩包并解压），然后把 Skill 内容保存到当前项目的 .claude/skills/rosetta/ 目录下（如果目录不存在就创建）。安装完成后，请列出 .claude/skills/rosetta/ 里的文件结构，确认安装成功，并简要说明这个 Skill 提供了哪些能力。",
+    "translatedAt": "2026-12-16T12:01:32.197Z",
+    "backTranslationDiff": 0.9230769230769231
   }
 }
