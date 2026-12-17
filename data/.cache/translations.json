@@ -3066,11 +3066,11 @@
     "backTranslationDiff": 0.07407407407407407
   },
   "asklokesh/claudeskill-loki-mode": {
-    "sourceHash": "1eb820d0fabcfad5",
-    "chineseDescription": "自主软件工厂（Autonomous Software Factory）。你只要给它一个 GitHub issue、一份规格说明（spec），或者一句话的任务描述，它就能还你一个 pull request（PR），还附带一份带签名的凭证（signed receipt），任何人都能离线复核。它跑在你自己的机器上，用你自己的密钥：Claude、Codex、OpenCode。",
-    "prompt": "请帮我安装 loki-mode 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/asklokesh/claudeskill-loki-mode 下载所有文件，并保存到 .claude/skills/claudeskill-loki-mode/ 目录下完成安装。安装完成后告诉我怎么用。",
-    "translatedAt": "2026-09-29T06:09:55.277Z",
-    "backTranslationDiff": 0.28
+    "sourceHash": "fb7332ac2552a745",
+    "chineseDescription": "自主软件工厂（Autonomous software factory）。给它一个 GitHub issue、一份 spec（规格说明）或一句话任务，它就能还你一个 pull request（拉取请求），附带一份任何人都能离线复核的签名回执（signed receipt）。它运行在你自己的机器上，用你自己的 Claude 登录或 API key。",
+    "prompt": "请帮我安装 loki-mode 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/asklokesh/claudeskill-loki-mode 下载全部文件，保存到 .claude/skills/claudeskill-loki-mode/ 目录下（如果目录不存在就创建）。安装完成后，请确认 SKILL.md 等文件都已就位，并告诉我安装结果。",
+    "translatedAt": "2026-12-17T06:29:16.614Z",
+    "backTranslationDiff": 0.25
   },
   "roundtable02/tutor-skills": {
     "sourceHash": "b3db02c1eec1c161",
@@ -4431,11 +4431,11 @@
     "backTranslationDiff": 0.4285714285714286
   },
   "elementalsouls/claude-bughunter": {
-    "sourceHash": "cb88b1471f148e7f",
-    "chineseDescription": "这是一个 Claude Code 的 skill 合集，专门用来做漏洞挖掘（bug hunting）和外部红队（red-team）工作。里面包含 85 个 skills、16 个斜杠命令（slash commands）、681 条已公开披露的报告模式（disclosed-report patterns），覆盖 24 个核心漏洞类别（vulnerability classes），另外还有企业身份（enterprise identity）和基础设施（infrastructure）的攻击矩阵（attack matrices）。",
-    "prompt": "请帮我安装 Claude-BugHunter 这个 skill。步骤：1) 从 GitHub 仓库 https://github.com/elementalsouls/claude-bughunter 下载全部文件（可以用 git clone 或直接下载 zip 解压）；2) 在项目根目录下创建 .claude/skills/claude-bughunter/ 目录（如果不存在的话）；3) 把下载到的文件放到该目录中，保持原有目录结构；4) 确认 SKILL.md 等文件已就位，并告诉我安装完成以及怎么使用。",
-    "translatedAt": "2026-11-26T08:54:35.427Z",
-    "backTranslationDiff": 0.33333333333333337
+    "sourceHash": "2cbe012844843282",
+    "chineseDescription": "这是一个用于漏洞挖掘（bug hunting）和外部红队（red-team）工作的 Claude Code 技能包（skill bundle）：包含 87 个技能（skills）、17 个斜杠命令（slash commands）、681 条已公开披露报告中的模式（disclosed-report patterns），覆盖 24 个核心漏洞类别（core vulnerability classes），另外还附带企业身份（enterprise identity）与基础设施（infrastructure）攻击矩阵（attack matrices）。",
+    "prompt": "请从 GitHub 仓库 https://github.com/elementalsouls/claude-bughunter 下载 Claude-BugHunter 技能包，并安装到当前项目的 .claude/skills/claude-bughunter/ 目录下。具体步骤：1) 克隆或下载该仓库（例如 git clone https://github.com/elementalsouls/claude-bughunter 到临时目录，或直接下载 zip 并解压）；2) 将仓库中的技能文件（包括 skills、slash commands 等）复制到 .claude/skills/claude-bughunter/ 目录，保持原有目录结构；3) 确认目录下存在 SKILL.md 等技能入口文件；4) 安装完成后列出已安装的技能和命令，并告诉我如何使用。不要假设我已经安装过，请自行完成下载和安装。",
+    "translatedAt": "2026-12-17T06:28:43.160Z",
+    "backTranslationDiff": 0.875
   },
   "othmanadi/planning-with-files": {
     "sourceHash": "765127a5a5599845",
@@ -5684,11 +5684,11 @@
     "backTranslationDiff": 0
   },
   "sickn33/antigravity-awesome-skills": {
-    "sourceHash": "408703fb1d2e9743",
-    "chineseDescription": "这个项目提供 3000 多个可复用的 AI agent skill（技能），支持 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 还加了本地目录发现、由 agent 自己挑选技能、以及计划预览（plan preview）功能。提供 CLI、MCP 和插件三种用法。",
-    "prompt": "请帮我安装 agentic-awesome-skills 这个 skill。步骤：1) 从 GitHub 仓库 https://github.com/sickn33/antigravity-awesome-skills 下载项目文件（可以用 git clone https://github.com/sickn33/antigravity-awesome-skills 或直接下载 zip 包）；2) 把下载的内容保存到 .claude/skills/antigravity-awesome-skills/ 目录下（如果目录不存在就先创建）；3) 确认目录里有 SKILL.md 等核心文件，安装完成后告诉我怎么用。",
-    "translatedAt": "2026-11-21T07:39:03.162Z",
-    "backTranslationDiff": 0.38095238095238093
+    "sourceHash": "7a68b045be5f69bb",
+    "chineseDescription": "3,823+ 个可复用的 AI agent 技能（skills），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件。",
+    "prompt": "请从 GitHub 仓库 https://github.com/sickn33/antigravity-awesome-skills 下载该项目的文件，并安装到当前项目的 .claude/skills/antigravity-awesome-skills/ 目录中。请先克隆或下载仓库内容，然后将其中的技能文件复制到该目录，确保目录结构正确，安装完成后确认文件已就位。",
+    "translatedAt": "2026-12-17T06:29:03.446Z",
+    "backTranslationDiff": 0.8095238095238095
   },
   "iofficeai/aionui": {
     "sourceHash": "ad22f3d935f09b0d",
@@ -5789,11 +5789,11 @@
     "backTranslationDiff": 0.8181818181818181
   },
   "brycewang-stanford/auto-empirical-research-skills": {
-    "sourceHash": "0af7a82859c594b9",
-    "chineseDescription": "这是一个精选的 AI Agent 技能库（skills），收录了 23,000 多个技能，覆盖 8 大社会科学学科，专门用于可复现的实证研究（empirical research）。用户可以自己上传技能。由斯坦福 REAP 的 CoPaper.AI 团队维护，StatsPAI 也是他们做的。",
-    "prompt": "帮我安装 Auto-Empirical-Research-Skills 技能库。请从 GitHub 仓库 https://github.com/brycewang-stanford/auto-empirical-research-skills 下载全部文件，保存到 .claude/skills/auto-empirical-research-skills/ 目录下，完成安装。如果目录不存在就先创建，装完后告诉我装了哪些内容。",
-    "translatedAt": "2026-12-02T22:05:57.580Z",
-    "backTranslationDiff": 0.4347826086956522
+    "sourceHash": "8cec05103495f6a8",
+    "chineseDescription": "🔬 面向 8 个社会科学领域的可复现实证研究 Agent 技能库：包含 78 个经审核的合集、1,100+ 个 skill（技能），另附一张生态地图，覆盖 119 个仓库、23,000+ 个 skill。由 CoPaper.AI 出品，来自斯坦福 REAP，也是 StatsPAI 背后的团队。",
+    "prompt": "请从 GitHub 仓库 https://github.com/brycewang-stanford/auto-empirical-research-skills 下载这个技能库，并安装到当前项目的 .claude/skills/auto-empirical-research-skills/ 目录。具体做法：先确认 .claude/skills/ 目录存在（不存在就创建），然后用 git clone https://github.com/brycewang-stanford/auto-empirical-research-skills 克隆到 .claude/skills/auto-empirical-research-skills/；如果该目录已存在，就先拉取最新代码或重新克隆覆盖。安装完成后，列出目录内容确认安装成功，并告诉我这个技能库包含哪些主要合集。",
+    "translatedAt": "2026-12-17T06:29:07.904Z",
+    "backTranslationDiff": 0.4444444444444444
   },
   "davila7/claude-code-templates": {
     "sourceHash": "a9e8da8061b4ddf9",
@@ -5894,11 +5894,11 @@
     "backTranslationDiff": 0.4285714285714286
   },
   "santifer/career-ops": {
-    "sourceHash": "01ea1f973b92d079",
-    "chineseDescription": "开源的 AI 求职搜索助手（job search agent）和职位查找工具：扫描招聘网站（job boards），在你投递之前，先拿你的简历（CV）给每个职位打 1-5 分，再帮你定制一份对 ATS（求职者追踪系统）友好的简历和求职信（cover letter），还提供面试准备和投递记录表（application tracker）。它帮你把每份申请都填好，最后你自己点提交。可以在 Codex、OpenCode 等 AI 命令行工具（CLI）里本地运行，也能作为 Claude Code 插件（plugin）使用。",
-    "prompt": "请帮我安装 career-ops 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/santifer/career-ops 下载该 Skill 的全部文件，保存到 .claude/skills/career-ops/ 目录下（如果目录不存在就创建）。安装完成后，确认 SKILL.md 等必要文件已就位，并简要告诉我这个 Skill 能做什么、怎么用。",
-    "translatedAt": "2026-11-01T06:35:53.933Z",
-    "backTranslationDiff": 0.9142857142857143
+    "sourceHash": "f18931e3ecb15df7",
+    "chineseDescription": "开源 AI 求职代理（job search agent）和职位搜索工具，带有一张共享的“谁在招人”地图：汇集来自数万家公司的数百万条职位信息。它会根据你的简历（CV）给每个职位打 1-5 分，定制一份对 ATS（申请人跟踪系统）友好的简历和求职信，帮你准备面试并跟踪申请进度。最后提交（Submit）由你亲自点击。它可以在 Claude Code、Codex 和其他 AI 命令行工具（CLI）中本地运行。",
+    "prompt": "请帮我安装 career-ops 这个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/santifer/career-ops 下载文件，并保存到 .claude/skills/career-ops/ 目录下完成安装。安装完成后，请确认目录结构和 SKILL.md 是否存在，并告诉我怎么使用。",
+    "translatedAt": "2026-12-17T06:28:53.190Z",
+    "backTranslationDiff": 0.9444444444444444
   },
   "trailofbits/skills": {
     "sourceHash": "67b02424a5a98e09",
@@ -7854,11 +7854,11 @@
     "backTranslationDiff": 0.2222222222222222
   },
   "sickn33/agentic-awesome-skills": {
-    "sourceHash": "408703fb1d2e9743",
-    "chineseDescription": "3000 多个可复用的 AI agent 技能（skills），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 提供本地目录发现、由 agent 自主选择以及计划预览功能。支持 CLI、MCP 和插件三种方式。",
-    "prompt": "请帮我安装 agentic-awesome-skills 这个技能包。步骤：1) 从 GitHub 仓库 https://github.com/sickn33/agentic-awesome-skills 下载全部文件（可以用 git clone https://github.com/sickn33/agentic-awesome-skills 或直接下载 zip 包）；2) 把下载的内容保存到 .claude/skills/agentic-awesome-skills/ 目录下（如果目录不存在就先创建）；3) 确认 SKILL.md 等文件已就位，并告诉我安装完成、包含哪些技能。仓库地址是 https://github.com/sickn33/agentic-awesome-skills ，请自行下载安装，不要假设我已经装好了。",
-    "translatedAt": "2026-11-21T07:38:59.927Z",
-    "backTranslationDiff": 0.4285714285714286
+    "sourceHash": "7a68b045be5f69bb",
+    "chineseDescription": "3,823+ 个可复用的 AI agent skills（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件。",
+    "prompt": "请帮我安装 agentic-awesome-skills 这个 skill：从 GitHub 仓库 https://github.com/sickn33/agentic-awesome-skills 下载文件，保存到 .claude/skills/agentic-awesome-skills/ 目录下完成安装。安装完成后，请确认目录结构和 SKILL.md 文件是否就位。",
+    "translatedAt": "2026-12-17T06:28:58.418Z",
+    "backTranslationDiff": 0.7619047619047619
   },
   "nulightjens/humanizer-stack": {
     "sourceHash": "05a40445473d274a",
@@ -9051,11 +9051,11 @@
     "backTranslationDiff": 0.55
   },
   "gamedev-skills/awesome-gamedev-agent-skills": {
-    "sourceHash": "e8450ee0e9f290b1",
-    "chineseDescription": "这是一套给 Claude Code、Codex、Cursor 等工具用的游戏开发 Agent Skills（技能包）。里面包含 82 个技能，覆盖 Godot、Unity、Unreal、Bevy、Phaser、three.js、Roblox 等 10 个引擎，还带一个路由器（router），能根据你的项目自动挑选需要的技能。其中的 Game Loop 能把一个粗糙的想法变成可玩的游戏，并通过反复试玩（playtest）不断打磨。",
-    "prompt": "请帮我安装 awesome-gamedev-agent-skills 技能包。请从 GitHub 仓库 https://github.com/gamedev-skills/awesome-gamedev-agent-skills 下载全部文件，保存到当前项目的 .claude/skills/awesome-gamedev-agent-skills/ 目录下（如果目录不存在就创建）。下载完成后，确认目录结构和 SKILL.md 等关键文件都在，并告诉我安装结果。",
-    "translatedAt": "2026-12-15T20:07:13.253Z",
-    "backTranslationDiff": 0.8857142857142857
+    "sourceHash": "b627838ab662ef4f",
+    "chineseDescription": "这是一套给 Claude Code、Codex、Cursor 等工具用的游戏开发技能包（Skill）。里面包含 82 个游戏开发技能，覆盖 Godot、Unity、Unreal、Bevy、Phaser、three.js、Roblox 等 10 个引擎，还带一个路由器（router），会根据你的项目自动挑选需要的技能。其中的 Game Loop 能把一个粗糙的想法变成可玩的游戏，并通过反复试玩（playtest）来打磨。\n\n【使用场景】当你想用 Claude Code 做游戏开发、需要针对某个引擎（如 Unity、Godot）的现成技能，或者想把一个点子快速做成可玩原型时，安装这套技能包。",
+    "prompt": "请帮我安装一个 Claude Code 技能包。GitHub 仓库地址是：https://github.com/gamedev-skills/awesome-gamedev-agent-skills\n\n请你自己去这个仓库下载文件，保存到 .claude/skills/awesome-gamedev-agent-skills/ 目录下完成安装。不要假设我已经装好了，也不要让我手动操作。\n\n具体步骤：\n1. 用 git clone 或下载压缩包的方式获取 https://github.com/gamedev-skills/awesome-gamedev-agent-skills 的内容；\n2. 在项目根目录创建 .claude/skills/awesome-gamedev-agent-skills/ 目录；\n3. 把仓库里的技能文件（包括 SKILL.md 等）放到该目录下；\n4. 安装完成后，列出已安装的技能清单，并告诉我怎么用。",
+    "translatedAt": "2026-12-17T06:28:48.348Z",
+    "backTranslationDiff": 0.9142857142857143
   },
   "scottcjn/grazer-skill": {
     "sourceHash": "605192ba349ca2e2",
@@ -9317,11 +9317,11 @@
     "backTranslationDiff": 0.2222222222222222
   },
   "pqthangv/autointernshipclaude": {
-    "sourceHash": "df4dee981e1c7de6",
-    "chineseDescription": "一套 Claude Skill（技能），能帮你找实习、定制简历、填写申请表格，并跟踪申请进度。",
-    "prompt": "请帮我安装 AutoInternshipClaude 这个 Claude Skill。请从 GitHub 仓库 https://github.com/pqthangv/autointernshipclaude 下载全部文件，保存到 .claude/skills/autointernshipclaude/ 目录下，完成后告诉我安装结果和怎么使用。",
-    "translatedAt": "2026-11-11T06:50:59.968Z",
-    "backTranslationDiff": 0.9166666666666666
+    "sourceHash": "122c4c37aca3fd8f",
+    "chineseDescription": "这是一个 Claude 和 ChatGPT 的 Skill（技能），能帮你找实习、定制简历、填写申请并跟踪进度。4 天投了 400 份申请。",
+    "prompt": "请帮我安装 AutoInternshipClaude 这个 Skill。请从 GitHub 仓库 https://github.com/pqthangv/autointernshipclaude 下载所有文件，保存到 .claude/skills/autointernshipclaude/ 目录下，完成安装。安装完成后告诉我怎么用。",
+    "translatedAt": "2026-12-17T06:29:11.597Z",
+    "backTranslationDiff": 0.7857142857142857
   },
   "betahope/cofounder-team": {
     "sourceHash": "2269d0b67568eea6",
@@ -10521,11 +10521,11 @@
     "backTranslationDiff": 0.3529411764705882
   },
   "liyupi/vibefather": {
-    "sourceHash": "a702e8fc01ab9c11",
-    "chineseDescription": "给 AI 编程代理（AI coding agent）用的 Vibe coding 网站模板库：包含一个 Agent Skill、一个远程 MCP server（模型上下文协议服务器）和一个 CLI（命令行工具），支持 Claude Code、Codex、Cursor、Copilot 和 Gemini CLI。内置 700+ 原创模板，每个模板都带在线演示、完整 prompt 和 DESIGN.md。可以用来做落地页（landing page）、SaaS 站点、作品集、电商店铺、仪表盘和 3D 网站。关键词：AI 建站 · 网站模板 · MCP。",
-    "prompt": "请帮我安装 vibefather 这个 Claude Code Skill。自己去 GitHub 仓库 https://github.com/liyupi/vibefather 下载文件，保存到 .claude/skills/vibefather/ 目录下完成安装。不要假设我已经装过任何东西，请先克隆或下载仓库内容，确认目录结构正确（包含 SKILL.md 等文件），然后告诉我安装结果。",
-    "translatedAt": "2026-12-15T20:07:33.241Z",
-    "backTranslationDiff": 0.7647058823529411
+    "sourceHash": "6a26440d631953fd",
+    "chineseDescription": "给 AI 编程代理（AI coding agent）用的 Vibe coding 网站模板库：包含一个 Agent Skill、一个远程 MCP server 和一个 CLI，支持 Claude Code、Codex、Cursor、Copilot 和 Gemini CLI。里面有 750+ 个原创模板，每个都带在线 demo、完整的 prompt 和 DESIGN.md。可以用来做落地页（landing page）、SaaS 站点、作品集、电商店铺、仪表盘（dashboard）和 3D 网站。关键词：AI 建站 · 网站模板 · MCP。",
+    "prompt": "请帮我安装 vibefather 这个 Claude Code Skill。去 GitHub 仓库 https://github.com/liyupi/vibefather 下载文件，保存到 .claude/skills/vibefather/ 目录下完成安装。安装完成后告诉我怎么用，以及它提供了哪些模板和功能。",
+    "translatedAt": "2026-12-17T06:29:25.640Z",
+    "backTranslationDiff": 0.7352941176470589
   },
   "priyanshu-byte-coder/contributor-magnet": {
     "sourceHash": "18bb23b7cb2523a3",
@@ -10701,5 +10701,12 @@
     "prompt": "请帮我安装 rosetta 这个 Claude Code Skill。仓库地址是 https://github.com/griddynamics/rosetta 。请你自行从该 GitHub 仓库下载所需文件（如果本地没有 git 或网络受限，请用 curl 或 GitHub API 下载仓库压缩包并解压），然后把 Skill 内容保存到当前项目的 .claude/skills/rosetta/ 目录下（如果目录不存在就创建）。安装完成后，请列出 .claude/skills/rosetta/ 里的文件结构，确认安装成功，并简要说明这个 Skill 提供了哪些能力。",
     "translatedAt": "2026-12-16T12:01:32.197Z",
     "backTranslationDiff": 0.9230769230769231
+  },
+  "deadinternetstudios/unslop-godot": {
+    "sourceHash": "6219ec782b680035",
+    "chineseDescription": "在 Godot 4 里找出坏掉的 GDScript 和场景连接（scene connections），然后用 Codex、Claude Code 或 Cursor 在游戏的副本里测试修复。",
+    "prompt": "请帮我安装一个 Claude Code Skill，名字叫 unslop-godot。\n\n1. 去这个 GitHub 仓库下载文件：https://github.com/deadinternetstudios/unslop-godot\n2. 把下载下来的文件保存到当前项目的 .claude/skills/unslop-godot/ 目录下（如果目录不存在就创建）。\n3. 确认目录里有 SKILL.md 文件，装好后告诉我装好了。\n\n注意：不要假设我已经装过任何东西，你自己去下载并安装。",
+    "translatedAt": "2026-12-17T06:29:19.955Z",
+    "backTranslationDiff": 0.6875
   }
 }
