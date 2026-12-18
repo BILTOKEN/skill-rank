@@ -10708,5 +10708,12 @@
     "prompt": "请帮我安装一个 Claude Code Skill，名字叫 unslop-godot。\n\n1. 去这个 GitHub 仓库下载文件：https://github.com/deadinternetstudios/unslop-godot\n2. 把下载下来的文件保存到当前项目的 .claude/skills/unslop-godot/ 目录下（如果目录不存在就创建）。\n3. 确认目录里有 SKILL.md 文件，装好后告诉我装好了。\n\n注意：不要假设我已经装过任何东西，你自己去下载并安装。",
     "translatedAt": "2026-12-17T06:29:19.955Z",
     "backTranslationDiff": 0.6875
+  },
+  "playlikemen/roblox-reels-skill": {
+    "sourceHash": "673c0d4c77a986d2",
+    "chineseDescription": "这个 Claude Skill（技能）用来通过代码制作竖屏故事短视频（reels）：包括 Roblox 风格的「In this town」短片、卡通 3D 短片、与语音同步的字幕（word-synced captions）以及 Minecraft 短片。它使用 three.js 和 Remotion，不依赖 AI 视频生成器。",
+    "prompt": "请帮我安装一个 Claude Code Skill（技能）。请从 GitHub 仓库 https://github.com/playlikemen/roblox-reels-skill 下载全部文件，并保存到 .claude/skills/roblox-reels-skill/ 目录中，完成安装。安装完成后，请确认目录结构和 SKILL.md 文件都在，并告诉我怎么使用。",
+    "translatedAt": "2026-12-18T05:42:51.749Z",
+    "backTranslationDiff": 0.35
   }
 }

@@ -27149,6 +27149,37 @@
     }
   },
   {
+    "repo": "playlikemen/roblox-reels-skill",
+    "name": "roblox-reels-skill",
+    "description": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
+    "description_zh": "这个 Claude Skill（技能）用来通过代码制作竖屏故事短视频（reels）：包括 Roblox 风格的「In this town」短片、卡通 3D 短片、与语音同步的字幕（word-synced captions）以及 Minecraft 短片。它使用 three.js 和 Remotion，不依赖 AI 视频生成器。",
+    "description_en": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
+    "prompt": "请帮我安装一个 Claude Code Skill（技能）。请从 GitHub 仓库 https://github.com/playlikemen/roblox-reels-skill 下载全部文件，并保存到 .claude/skills/roblox-reels-skill/ 目录中，完成安装。安装完成后，请确认目录结构和 SKILL.md 文件都在，并告诉我怎么使用。",
+    "tags": [
+      "agent-skills",
+      "captions",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "reels",
+      "remotion",
+      "roblox",
+      "text-to-speech",
+      "threejs",
+      "video-generation",
+      "youtube-shorts"
+    ],
+    "metrics": {
+      "stars_total": 53,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "last_push": ""
+    }
+  },
+  {
     "repo": "j4flmao/agent-skills",
     "name": "agent-skills",
     "description": "587 fact-checked agent skills (SKILL.md) for Claude Code, Codex, Cursor, Copilot, Gemini, Windsurf, OpenCode and Amp. Secure-by-default rules, a skill advisor with 78 tracks and bundles, BM25 skill routing and offline routing evals. Install with npx skills add.",
