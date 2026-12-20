@@ -10729,5 +10729,19 @@
     "prompt": "请帮我安装 web-vuln-skills 这个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/dsokeyyv/web-vuln-skills 下载全部文件，并保存到当前项目的 .claude/skills/web-vuln-skills/ 目录下（如果目录不存在就创建）。下载完成后确认文件结构完整，并告诉我安装好了。",
     "translatedAt": "2026-12-19T05:53:58.693Z",
     "backTranslationDiff": 1
+  },
+  "gokalpgecekusu/artcraft-skills": {
+    "sourceHash": "8280fc843fea287f",
+    "chineseDescription": "ArtCraft Skills：为 Claude Code、Codex、Cursor、Gemini CLI 和 OpenCode 提供 20 个应用技能（skill），外加一个 artcraft 路由器（router）——通过它们的 CLI、MCP 服务器（MCP server）和控制通道（control channel），驱动 PhotoCraft、LightCraft、VectorCraft、WordCraft、FilmCraft 以及另外 15 个 ArtCraft 创意应用。MIT 许可。安装：npx skills add gokalpgecekusu/artcraft-skills",
+    "prompt": "请帮我安装 artcraft-skills 这个 Claude Code 技能包。请从 GitHub 仓库 https://github.com/gokalpgecekusu/artcraft-skills 下载所有文件，并保存到 .claude/skills/artcraft-skills/ 目录下完成安装。如果该目录不存在，请先创建它。安装完成后，请确认技能文件已正确放置，并告诉我安装结果。",
+    "translatedAt": "2026-12-20T05:23:41.159Z",
+    "backTranslationDiff": 0.8620689655172413
+  },
+  "grimesprg/paper-review-and-digest": {
+    "sourceHash": "fe6cbdd349f59fb4",
+    "chineseDescription": "这个仓库包含两个 Claude Code skill（技能），专门用来读论文：/paper-review 做论文质量评估，用确定性的 GRADE 方法加 CrossRef 核对；/paper-digest 做内容摘要。",
+    "prompt": "请帮我安装这个 Claude Code skill：https://github.com/grimesprg/paper-review-and-digest 。你自己去这个 GitHub 仓库下载文件，保存到 .claude/skills/paper-review-and-digest/ 目录，完成安装。装好后告诉我怎么用 /paper-review 和 /paper-digest。",
+    "translatedAt": "2026-12-20T05:23:44.163Z",
+    "backTranslationDiff": 0.6666666666666667
   }
 }

@@ -22200,6 +22200,45 @@
     }
   },
   {
+    "repo": "gokalpgecekusu/artcraft-skills",
+    "name": "artcraft-skills",
+    "description": "ArtCraft Skills: 20 app skills plus an artcraft router for Claude Code, Codex, Cursor, Gemini CLI and OpenCode — drive PhotoCraft, LightCraft, VectorCraft, WordCraft, FilmCraft and 15 more ArtCraft creative apps through their CLI, MCP servers and control channels. MIT. Install: npx skills add gokalpgecekusu/artcraft-skills",
+    "description_zh": "ArtCraft Skills：为 Claude Code、Codex、Cursor、Gemini CLI 和 OpenCode 提供 20 个应用技能（skill），外加一个 artcraft 路由器（router）——通过它们的 CLI、MCP 服务器（MCP server）和控制通道（control channel），驱动 PhotoCraft、LightCraft、VectorCraft、WordCraft、FilmCraft 以及另外 15 个 ArtCraft 创意应用。MIT 许可。安装：npx skills add gokalpgecekusu/artcraft-skills",
+    "description_en": "ArtCraft Skills: 20 app skills plus an artcraft router for Claude Code, Codex, Cursor, Gemini CLI and OpenCode — drive PhotoCraft, LightCraft, VectorCraft, WordCraft, FilmCraft and 15 more ArtCraft creative apps through their CLI, MCP servers and control channels. MIT. Install: npx skills add gokalpgecekusu/artcraft-skills",
+    "prompt": "请帮我安装 artcraft-skills 这个 Claude Code 技能包。请从 GitHub 仓库 https://github.com/gokalpgecekusu/artcraft-skills 下载所有文件，并保存到 .claude/skills/artcraft-skills/ 目录下完成安装。如果该目录不存在，请先创建它。安装完成后，请确认技能文件已正确放置，并告诉我安装结果。",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "artcraft",
+      "claude-code",
+      "claude-skills",
+      "cli",
+      "codex",
+      "cursor",
+      "deckcraft",
+      "filmcraft",
+      "gemini-cli",
+      "mcp",
+      "model-context-protocol",
+      "opencode",
+      "pdfcraft",
+      "photocraft",
+      "skills",
+      "skills-sh",
+      "vectorcraft",
+      "wordcraft"
+    ],
+    "metrics": {
+      "stars_total": 148,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 15,
+      "last_push": ""
+    }
+  },
+  {
     "repo": "solanabr/ai-kit",
     "name": "ai-kit",
     "description": "Claude Code / Codex / AI configs for the expert Solana builder. CLAUDE.md, agents, commands, hooks, rules, skills and settings across Web, Anchor, Pinnochio, Unity, Mobile, security and more.",
@@ -22225,6 +22264,45 @@
       "issues_closed_7d": 1,
       "issue_comments": 0,
       "commits_7d": 30,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "griddynamics/rosetta",
+    "name": "rosetta",
+    "description": "Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.",
+    "description_zh": "面向 AI 编程代理（AI coding agents）的开源工程治理与上下文框架（context framework）。提供共享的指令（instructions）、技能（skills）、工作流（workflows）和护栏（guardrails），兼容 Claude Code、Cursor、GitHub Copilot、Codex 等工具。核心理念是教代理怎么思考，而不是告诉它具体做什么。【使用场景】适合想让多个 AI 编程工具遵循同一套工程规范、共享技能和工作流的团队，用来统一代理的行为方式和上下文管理。",
+    "description_en": "Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.",
+    "prompt": "请帮我安装 rosetta 这个 Claude Code Skill。仓库地址是 https://github.com/griddynamics/rosetta 。请你自行从该 GitHub 仓库下载所需文件（如果本地没有 git 或网络受限，请用 curl 或 GitHub API 下载仓库压缩包并解压），然后把 Skill 内容保存到当前项目的 .claude/skills/rosetta/ 目录下（如果目录不存在就创建）。安装完成后，请列出 .claude/skills/rosetta/ 里的文件结构，确认安装成功，并简要说明这个 Skill 提供了哪些能力。",
+    "tags": [
+      "agent-skills",
+      "AI",
+      "ai-agents",
+      "ai-coding-agents",
+      "ai-sdlc",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "codex-skills",
+      "context-engineering",
+      "cursor-plugin",
+      "cursor-rules",
+      "cursor-skills",
+      "developer-tools",
+      "engineering-governance",
+      "github-copilot",
+      "griddynamics",
+      "guardrails",
+      "plugins",
+      "prompt-engineering",
+      "windsurf"
+    ],
+    "metrics": {
+      "stars_total": 385,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 4,
+      "issues_closed_7d": 1,
+      "issue_comments": 0,
+      "commits_7d": 5,
       "last_push": ""
     }
   },
@@ -22407,45 +22485,6 @@
       "issues_closed_7d": 0,
       "issue_comments": 0,
       "commits_7d": 12,
-      "last_push": ""
-    }
-  },
-  {
-    "repo": "griddynamics/rosetta",
-    "name": "rosetta",
-    "description": "Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.",
-    "description_zh": "面向 AI 编程代理（AI coding agents）的开源工程治理与上下文框架（context framework）。提供共享的指令（instructions）、技能（skills）、工作流（workflows）和护栏（guardrails），兼容 Claude Code、Cursor、GitHub Copilot、Codex 等工具。核心理念是教代理怎么思考，而不是告诉它具体做什么。【使用场景】适合想让多个 AI 编程工具遵循同一套工程规范、共享技能和工作流的团队，用来统一代理的行为方式和上下文管理。",
-    "description_en": "Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.",
-    "prompt": "请帮我安装 rosetta 这个 Claude Code Skill。仓库地址是 https://github.com/griddynamics/rosetta 。请你自行从该 GitHub 仓库下载所需文件（如果本地没有 git 或网络受限，请用 curl 或 GitHub API 下载仓库压缩包并解压），然后把 Skill 内容保存到当前项目的 .claude/skills/rosetta/ 目录下（如果目录不存在就创建）。安装完成后，请列出 .claude/skills/rosetta/ 里的文件结构，确认安装成功，并简要说明这个 Skill 提供了哪些能力。",
-    "tags": [
-      "agent-skills",
-      "AI",
-      "ai-agents",
-      "ai-coding-agents",
-      "ai-sdlc",
-      "claude-code-plugin",
-      "claude-code-skill",
-      "codex-skills",
-      "context-engineering",
-      "cursor-plugin",
-      "cursor-rules",
-      "cursor-skills",
-      "developer-tools",
-      "engineering-governance",
-      "github-copilot",
-      "griddynamics",
-      "guardrails",
-      "plugins",
-      "prompt-engineering",
-      "windsurf"
-    ],
-    "metrics": {
-      "stars_total": 385,
-      "stars_added_7d": 0,
-      "issues_opened_7d": 4,
-      "issues_closed_7d": 1,
-      "issue_comments": 0,
-      "commits_7d": 5,
       "last_push": ""
     }
   },
@@ -23108,6 +23147,32 @@
       "issues_closed_7d": 0,
       "issue_comments": 0,
       "commits_7d": 2,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "grimesprg/paper-review-and-digest",
+    "name": "Paper-Review-And-Digest",
+    "description": "Two Claude Code skills for reading one paper: /paper-review (appraisal with deterministic GRADE and a CrossRef check) and /paper-digest (content digest)",
+    "description_zh": "这个仓库包含两个 Claude Code skill（技能），专门用来读论文：/paper-review 做论文质量评估，用确定性的 GRADE 方法加 CrossRef 核对；/paper-digest 做内容摘要。",
+    "description_en": "Two Claude Code skills for reading one paper: /paper-review (appraisal with deterministic GRADE and a CrossRef check) and /paper-digest (content digest)",
+    "prompt": "请帮我安装这个 Claude Code skill：https://github.com/grimesprg/paper-review-and-digest 。你自己去这个 GitHub 仓库下载文件，保存到 .claude/skills/paper-review-and-digest/ 目录，完成安装。装好后告诉我怎么用 /paper-review 和 /paper-digest。",
+    "tags": [
+      "academic-papers",
+      "claude-code",
+      "claude-skills",
+      "critical-appraisal",
+      "evidence-based-medicine",
+      "grade",
+      "pubmed"
+    ],
+    "metrics": {
+      "stars_total": 73,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 1,
       "last_push": ""
     }
   },
@@ -27191,6 +27256,37 @@
     }
   },
   {
+    "repo": "playlikemen/roblox-reels-skill",
+    "name": "roblox-reels-skill",
+    "description": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
+    "description_zh": "这个 Claude Skill（技能）用来通过代码制作竖屏故事短视频（reels）：包括 Roblox 风格的「In this town」短片、卡通 3D 短片、与语音同步的字幕（word-synced captions）以及 Minecraft 短片。它使用 three.js 和 Remotion，不依赖 AI 视频生成器。",
+    "description_en": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
+    "prompt": "请帮我安装一个 Claude Code Skill（技能）。请从 GitHub 仓库 https://github.com/playlikemen/roblox-reels-skill 下载全部文件，并保存到 .claude/skills/roblox-reels-skill/ 目录中，完成安装。安装完成后，请确认目录结构和 SKILL.md 文件都在，并告诉我怎么使用。",
+    "tags": [
+      "agent-skills",
+      "captions",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "reels",
+      "remotion",
+      "roblox",
+      "text-to-speech",
+      "threejs",
+      "video-generation",
+      "youtube-shorts"
+    ],
+    "metrics": {
+      "stars_total": 53,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "last_push": ""
+    }
+  },
+  {
     "repo": "eth0izzle/security-skills",
     "name": "security-skills",
     "description": "A collection of Claude Code skills that help security teams stay secure",
@@ -27418,37 +27514,6 @@
       "gh-cli",
       "github-cli",
       "skills"
-    ],
-    "metrics": {
-      "stars_total": 53,
-      "stars_added_7d": 0,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 0,
-      "last_push": ""
-    }
-  },
-  {
-    "repo": "playlikemen/roblox-reels-skill",
-    "name": "roblox-reels-skill",
-    "description": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
-    "description_zh": "这个 Claude Skill（技能）用来通过代码制作竖屏故事短视频（reels）：包括 Roblox 风格的「In this town」短片、卡通 3D 短片、与语音同步的字幕（word-synced captions）以及 Minecraft 短片。它使用 three.js 和 Remotion，不依赖 AI 视频生成器。",
-    "description_en": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
-    "prompt": "请帮我安装一个 Claude Code Skill（技能）。请从 GitHub 仓库 https://github.com/playlikemen/roblox-reels-skill 下载全部文件，并保存到 .claude/skills/roblox-reels-skill/ 目录中，完成安装。安装完成后，请确认目录结构和 SKILL.md 文件都在，并告诉我怎么使用。",
-    "tags": [
-      "agent-skills",
-      "captions",
-      "claude-code",
-      "claude-code-plugin",
-      "claude-skills",
-      "reels",
-      "remotion",
-      "roblox",
-      "text-to-speech",
-      "threejs",
-      "video-generation",
-      "youtube-shorts"
     ],
     "metrics": {
       "stars_total": 53,

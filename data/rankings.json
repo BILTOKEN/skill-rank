@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-19 05:53",
+  "last_update": "2026-12-20 05:23",
   "weekly_growth": [
     {
       "repo": "mksglu/context-mode",
@@ -22927,6 +22927,46 @@
       ]
     },
     {
+      "repo": "gokalpgecekusu/artcraft-skills",
+      "name": "artcraft-skills",
+      "description": "ArtCraft Skills: 20 app skills plus an artcraft router for Claude Code, Codex, Cursor, Gemini CLI and OpenCode — drive PhotoCraft, LightCraft, VectorCraft, WordCraft, FilmCraft and 15 more ArtCraft creative apps through their CLI, MCP servers and control channels. MIT. Install: npx skills add gokalpgecekusu/artcraft-skills",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "artcraft",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "cursor",
+        "deckcraft",
+        "filmcraft",
+        "gemini-cli",
+        "mcp",
+        "model-context-protocol",
+        "opencode",
+        "pdfcraft",
+        "photocraft",
+        "skills",
+        "skills-sh",
+        "vectorcraft",
+        "wordcraft"
+      ],
+      "stars_total": 148,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 15,
+      "commits_capped": false,
+      "last_push": "2026-12-19T15:48:26Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ]
+    },
+    {
       "repo": "solanabr/ai-kit",
       "name": "ai-kit",
       "description": "Claude Code / Codex / AI configs for the expert Solana builder. CLAUDE.md, agents, commands, hooks, rules, skills and settings across Web, Anchor, Pinnochio, Unity, Mobile, security and more.",
@@ -22954,6 +22994,46 @@
       "quality_flags": [
         "存在 .claude/skills/**/SKILL.md",
         "source:GitHub topic: claude-skills"
+      ]
+    },
+    {
+      "repo": "griddynamics/rosetta",
+      "name": "rosetta",
+      "description": "Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.",
+      "tags": [
+        "agent-skills",
+        "AI",
+        "ai-agents",
+        "ai-coding-agents",
+        "ai-sdlc",
+        "claude-code-plugin",
+        "claude-code-skill",
+        "codex-skills",
+        "context-engineering",
+        "cursor-plugin",
+        "cursor-rules",
+        "cursor-skills",
+        "developer-tools",
+        "engineering-governance",
+        "github-copilot",
+        "griddynamics",
+        "guardrails",
+        "plugins",
+        "prompt-engineering",
+        "windsurf"
+      ],
+      "stars_total": 385,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 2,
+      "issues_closed_7d": 1,
+      "issue_comments": 0,
+      "commits_7d": 10,
+      "commits_capped": false,
+      "last_push": "2026-12-18T18:28:38Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "存在 .claude/skills/**/SKILL.md",
+        "source:GitHub topic: claude-code-skill"
       ]
     },
     {
@@ -23142,46 +23222,6 @@
       "quality_flags": [
         "根目录存在 SKILL.md",
         "source:GitHub topic: claude-skills"
-      ]
-    },
-    {
-      "repo": "griddynamics/rosetta",
-      "name": "rosetta",
-      "description": "Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.",
-      "tags": [
-        "agent-skills",
-        "AI",
-        "ai-agents",
-        "ai-coding-agents",
-        "ai-sdlc",
-        "claude-code-plugin",
-        "claude-code-skill",
-        "codex-skills",
-        "context-engineering",
-        "cursor-plugin",
-        "cursor-rules",
-        "cursor-skills",
-        "developer-tools",
-        "engineering-governance",
-        "github-copilot",
-        "griddynamics",
-        "guardrails",
-        "plugins",
-        "prompt-engineering",
-        "windsurf"
-      ],
-      "stars_total": 385,
-      "stars_added_7d": 0,
-      "issues_opened_7d": 4,
-      "issues_closed_7d": 1,
-      "issue_comments": 0,
-      "commits_7d": 5,
-      "commits_capped": false,
-      "last_push": "2026-12-17T15:14:46Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "存在 .claude/skills/**/SKILL.md",
-        "source:GitHub topic: claude-code-skill"
       ]
     },
     {
@@ -23863,6 +23903,33 @@
       "commits_7d": 1,
       "commits_capped": false,
       "last_push": "2026-12-17T22:13:40Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ]
+    },
+    {
+      "repo": "grimesprg/paper-review-and-digest",
+      "name": "Paper-Review-And-Digest",
+      "description": "Two Claude Code skills for reading one paper: /paper-review (appraisal with deterministic GRADE and a CrossRef check) and /paper-digest (content digest)",
+      "tags": [
+        "academic-papers",
+        "claude-code",
+        "claude-skills",
+        "critical-appraisal",
+        "evidence-based-medicine",
+        "grade",
+        "pubmed"
+      ],
+      "stars_total": 73,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 1,
+      "commits_capped": false,
+      "last_push": "2026-12-15T14:11:30Z",
       "pool": "ranked",
       "quality_flags": [
         "README 提及 Claude Code Skill",
@@ -28101,6 +28168,38 @@
       ]
     },
     {
+      "repo": "playlikemen/roblox-reels-skill",
+      "name": "roblox-reels-skill",
+      "description": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
+      "tags": [
+        "agent-skills",
+        "captions",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "reels",
+        "remotion",
+        "roblox",
+        "text-to-speech",
+        "threejs",
+        "video-generation",
+        "youtube-shorts"
+      ],
+      "stars_total": 59,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "commits_capped": false,
+      "last_push": "2026-12-01T08:57:49Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ]
+    },
+    {
       "repo": "eth0izzle/security-skills",
       "name": "security-skills",
       "description": "A collection of Claude Code skills that help security teams stay secure",
@@ -28344,38 +28443,6 @@
       "pool": "watchlist",
       "quality_flags": [
         "根目录存在 SKILL.md",
-        "source:GitHub topic: claude-skills"
-      ]
-    },
-    {
-      "repo": "playlikemen/roblox-reels-skill",
-      "name": "roblox-reels-skill",
-      "description": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
-      "tags": [
-        "agent-skills",
-        "captions",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "reels",
-        "remotion",
-        "roblox",
-        "text-to-speech",
-        "threejs",
-        "video-generation",
-        "youtube-shorts"
-      ],
-      "stars_total": 53,
-      "stars_added_7d": 0,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 0,
-      "commits_capped": false,
-      "last_push": "2026-12-01T08:57:49Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
         "source:GitHub topic: claude-skills"
       ]
     },
@@ -33205,47 +33272,6 @@
       "activity_score": 11.3
     },
     {
-      "repo": "griddynamics/rosetta",
-      "name": "rosetta",
-      "description": "Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.",
-      "tags": [
-        "agent-skills",
-        "AI",
-        "ai-agents",
-        "ai-coding-agents",
-        "ai-sdlc",
-        "claude-code-plugin",
-        "claude-code-skill",
-        "codex-skills",
-        "context-engineering",
-        "cursor-plugin",
-        "cursor-rules",
-        "cursor-skills",
-        "developer-tools",
-        "engineering-governance",
-        "github-copilot",
-        "griddynamics",
-        "guardrails",
-        "plugins",
-        "prompt-engineering",
-        "windsurf"
-      ],
-      "stars_total": 385,
-      "stars_added_7d": 0,
-      "issues_opened_7d": 4,
-      "issues_closed_7d": 1,
-      "issue_comments": 0,
-      "commits_7d": 5,
-      "commits_capped": false,
-      "last_push": "2026-12-17T15:14:46Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "存在 .claude/skills/**/SKILL.md",
-        "source:GitHub topic: claude-code-skill"
-      ],
-      "activity_score": 11.3
-    },
-    {
       "repo": "alphagbm/skills",
       "name": "skills",
       "description": "Open-source AI agent skills for stock analysis, options research and financial research in Claude Code and Cursor. Explicit data, access and usage limits.",
@@ -33277,37 +33303,45 @@
       "activity_score": 11
     },
     {
-      "repo": "voltagent/awesome-openclaw-skills",
-      "name": "awesome-openclaw-skills",
-      "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
+      "repo": "griddynamics/rosetta",
+      "name": "rosetta",
+      "description": "Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.",
       "tags": [
         "agent-skills",
-        "awesome",
-        "awesome-list",
-        "awesome-lists",
-        "clawd",
-        "clawdbot",
-        "clawdbot-skill",
-        "clawdhub",
-        "moltbot",
-        "moltbot-skills",
-        "openclaw",
-        "openclaw-skills"
+        "AI",
+        "ai-agents",
+        "ai-coding-agents",
+        "ai-sdlc",
+        "claude-code-plugin",
+        "claude-code-skill",
+        "codex-skills",
+        "context-engineering",
+        "cursor-plugin",
+        "cursor-rules",
+        "cursor-skills",
+        "developer-tools",
+        "engineering-governance",
+        "github-copilot",
+        "griddynamics",
+        "guardrails",
+        "plugins",
+        "prompt-engineering",
+        "windsurf"
       ],
-      "stars_total": 54326,
-      "stars_added_7d": 122,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
+      "stars_total": 385,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 2,
+      "issues_closed_7d": 1,
       "issue_comments": 0,
-      "commits_7d": 19,
+      "commits_7d": 10,
       "commits_capped": false,
-      "last_push": "2026-12-13T04:05:48Z",
+      "last_push": "2026-12-18T18:28:38Z",
       "pool": "ranked",
       "quality_flags": [
-        "README 提及 Claude Code Skill",
-        "source:README 关键词: claude code skill"
+        "存在 .claude/skills/**/SKILL.md",
+        "source:GitHub topic: claude-code-skill"
       ],
-      "activity_score": 10.7
+      "activity_score": 10.8
     },
     {
       "repo": "deadinternetstudios/unslop-godot",
@@ -33708,6 +33742,47 @@
       "commits_7d": 15,
       "commits_capped": false,
       "last_push": "2026-12-19T03:37:50Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ],
+      "activity_score": 9.5
+    },
+    {
+      "repo": "gokalpgecekusu/artcraft-skills",
+      "name": "artcraft-skills",
+      "description": "ArtCraft Skills: 20 app skills plus an artcraft router for Claude Code, Codex, Cursor, Gemini CLI and OpenCode — drive PhotoCraft, LightCraft, VectorCraft, WordCraft, FilmCraft and 15 more ArtCraft creative apps through their CLI, MCP servers and control channels. MIT. Install: npx skills add gokalpgecekusu/artcraft-skills",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "artcraft",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "cursor",
+        "deckcraft",
+        "filmcraft",
+        "gemini-cli",
+        "mcp",
+        "model-context-protocol",
+        "opencode",
+        "pdfcraft",
+        "photocraft",
+        "skills",
+        "skills-sh",
+        "vectorcraft",
+        "wordcraft"
+      ],
+      "stars_total": 148,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 15,
+      "commits_capped": false,
+      "last_push": "2026-12-19T15:48:26Z",
       "pool": "ranked",
       "quality_flags": [
         "README 提及 Claude Code Skill",
@@ -34824,6 +34899,39 @@
         "source:GitHub topic: claude-skills"
       ],
       "activity_score": 7.9
+    },
+    {
+      "repo": "voltagent/awesome-openclaw-skills",
+      "name": "awesome-openclaw-skills",
+      "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
+      "tags": [
+        "agent-skills",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "clawd",
+        "clawdbot",
+        "clawdbot-skill",
+        "clawdhub",
+        "moltbot",
+        "moltbot-skills",
+        "openclaw",
+        "openclaw-skills"
+      ],
+      "stars_total": 54326,
+      "stars_added_7d": 122,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 19,
+      "commits_capped": false,
+      "last_push": "2026-12-13T04:05:48Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:README 关键词: claude code skill"
+      ],
+      "activity_score": 7.7
     },
     {
       "repo": "arpitg1304/robotics-agent-skills",
@@ -36396,47 +36504,6 @@
       "activity_score": 6.4
     },
     {
-      "repo": "levnikolaevich/claude-code-skills",
-      "name": "claude-code-skills",
-      "description": "Standalone skills for Claude Code and Codex to plan features, implement fixes, review code, verify deployments and investigate incidents.",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-driven-development",
-        "anthropic",
-        "claude-code",
-        "claude-code-skills",
-        "code-review",
-        "codebase-audit",
-        "codex",
-        "developer-productivity",
-        "developer-tools",
-        "DevOps",
-        "github-actions",
-        "openai",
-        "performance-optimization",
-        "plugin-marketplace",
-        "product-discovery",
-        "software-architecture",
-        "software-development-lifecycle",
-        "测试"
-      ],
-      "stars_total": 601,
-      "stars_added_7d": 1,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 1,
-      "issue_comments": 0,
-      "commits_7d": 2,
-      "commits_capped": false,
-      "last_push": "2026-12-12T12:50:18Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
-        "source:README 关键词: claude code skill"
-      ],
-      "activity_score": 6.4
-    },
-    {
       "repo": "faisalkhanzemi/insta-edits-for-claude",
       "name": "insta-edits-for-claude",
       "description": "Instagram Edits for Mac + Claude Code: plugin and MCP server that gives Claude the full 274-tool editor. Let Claude edit your Reels: beat cuts, captions, transitions, export.",
@@ -36530,47 +36597,6 @@
       "quality_flags": [
         "README 提及 Claude Code Skill",
         "source:GitHub topic: claude-code"
-      ],
-      "activity_score": 6.3
-    },
-    {
-      "repo": "sushegaad/claude-skills-governance-risk-and-compliance",
-      "name": "Claude-Skills-Governance-Risk-and-Compliance",
-      "description": "Claude Skills for Governance, Risk, & Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, India's DPDPA, CMMC 2.0, NIST AI Risk, SWIFT, CCPA/CPRA, and others. Benchmark 94% (with skills) vs 51% (without skills). Updated Monthly.",
-      "tags": [
-        "claude-ai",
-        "claude-skills",
-        "compliance",
-        "csrd",
-        "data-privacy",
-        "dpdpa-2023",
-        "eu-ai-act",
-        "fedramp",
-        "gdpr",
-        "governance",
-        "grc",
-        "hipaa",
-        "iso27001",
-        "iso27701",
-        "iso42001",
-        "nist-csf",
-        "pci-dss",
-        "risk",
-        "安全",
-        "soc2"
-      ],
-      "stars_total": 1206,
-      "stars_added_7d": 48,
-      "issues_opened_7d": 1,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 1,
-      "commits_capped": false,
-      "last_push": "2026-12-13T03:26:47Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
-        "source:GitHub topic: claude-skills"
       ],
       "activity_score": 6.3
     },
@@ -36781,37 +36807,6 @@
       "activity_score": 6.2
     },
     {
-      "repo": "imbad0202/academic-research-skills-codex",
-      "name": "academic-research-skills-codex",
-      "description": "Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows",
-      "tags": [
-        "academic-pipeline",
-        "academic-research",
-        "academic-writing",
-        "ai-research",
-        "codex",
-        "literature-review",
-        "openai-codex",
-        "peer-review",
-        "prompt-engineering",
-        "research-assistant"
-      ],
-      "stars_total": 15931,
-      "stars_added_7d": 208,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 1,
-      "issue_comments": 0,
-      "commits_7d": 1,
-      "commits_capped": false,
-      "last_push": "2026-12-13T05:12:17Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
-        "source:README 关键词: claude code skill"
-      ],
-      "activity_score": 6.1
-    },
-    {
       "repo": "matinsizen/ai-3d-animator-skill",
       "name": "ai-3d-animator-skill",
       "description": "🎬 AI Agent Skill that turns any LLM into a professional 3D artist & animator — Three.js + Blender pipelines, 14 art styles, 5 rigged example models (human, cat, jet, robot, car), film-grade animation & sound design. Live demos included.",
@@ -37003,42 +36998,6 @@
       "quality_flags": [
         "README 提及 Claude Code Skill",
         "source:README 关键词: claude code skill"
-      ],
-      "activity_score": 6
-    },
-    {
-      "repo": "smixs/creative-director-skill",
-      "name": "creative-director-skill",
-      "description": "World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Cannes Lions evaluation engine, powered by a library of 571 legendary award-winning cases.",
-      "tags": [
-        "advertising",
-        "agent-skill",
-        "ai-agent",
-        "ai-creative",
-        "brainstorming",
-        "cannes-lions",
-        "claude-code",
-        "claude-skill",
-        "creative-director",
-        "cursor",
-        "gemini-cli",
-        "ideation",
-        "marketing",
-        "prompt-engineering",
-        "triz"
-      ],
-      "stars_total": 361,
-      "stars_added_7d": 20,
-      "issues_opened_7d": 1,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 0,
-      "commits_capped": false,
-      "last_push": "2026-12-12T07:06:03Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
-        "source:data/_awesome_repos.json"
       ],
       "activity_score": 6
     },
@@ -37823,41 +37782,6 @@
       "activity_score": 5.6
     },
     {
-      "repo": "heychengc/wallstreet-explainer",
-      "name": "wallstreet-explainer",
-      "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。",
-      "tags": [
-        "agent-skills",
-        "ai-video",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "douyin",
-        "explainer-video",
-        "finance",
-        "motion-graphics",
-        "short-video",
-        "skill",
-        "text-to-video",
-        "video-editing",
-        "video-generation"
-      ],
-      "stars_total": 1580,
-      "stars_added_7d": 38,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 2,
-      "commits_capped": false,
-      "last_push": "2026-12-12T14:24:23Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "根目录存在 SKILL.md",
-        "source:GitHub topic: claude-skills"
-      ],
-      "activity_score": 5.6
-    },
-    {
       "repo": "emotixco/claude-skills-founder",
       "name": "claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
@@ -38232,45 +38156,6 @@
       "activity_score": 5.6
     },
     {
-      "repo": "weijt606/anti-vibe-writing",
-      "name": "anti-vibe-writing",
-      "description": "Make AI writing sound human, in English and 中文. A Claude Code / Codex / any-agent skill that strips templated phrasing, consultant-speak, markdown clutter, em-dashes, and copy-paste model residue while keeping the meaning.",
-      "tags": [
-        "agent-skills",
-        "ai-content",
-        "ai-writing",
-        "chinese",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "copywriting",
-        "cursor",
-        "de-ai",
-        "editing",
-        "human-in-the-loop",
-        "humanizer",
-        "llm",
-        "prompt-engineering",
-        "skills",
-        "写作"
-      ],
-      "stars_total": 141,
-      "stars_added_7d": 2,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 2,
-      "commits_capped": false,
-      "last_push": "2026-12-12T22:56:35Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
-        "source:GitHub topic: claude-skills"
-      ],
-      "activity_score": 5.6
-    },
-    {
       "repo": "byttrade/bytx-skills",
       "name": "bytx-skills",
       "description": "Crypto trading skills for AI assistants on bytx: MCP server + CLI + Claude skills. Paper by default, never without your yes.",
@@ -38500,26 +38385,6 @@
       "quality_flags": [
         "README 提及 Claude Code Skill",
         "source:GitHub topic: claude-code"
-      ],
-      "activity_score": 5.3
-    },
-    {
-      "repo": "ericosiu/ai-marketing-skills",
-      "name": "ai-marketing-skills",
-      "description": "Open-source AI marketing skills — growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation",
-      "tags": [],
-      "stars_total": 3965,
-      "stars_added_7d": 32,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 1,
-      "commits_capped": false,
-      "last_push": "2026-12-13T02:21:05Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
-        "source:README 关键词: claude code skill"
       ],
       "activity_score": 5.3
     },
@@ -38832,26 +38697,6 @@
       "activity_score": 5.3
     },
     {
-      "repo": "xiaofenggan01/aigc-reduce",
-      "name": "aigc-reduce",
-      "description": "降低学术论文 AIGC 查重率的 Claude Code Skill | A Claude Code skill for reducing AIGC detection rates in academic papers",
-      "tags": [],
-      "stars_total": 902,
-      "stars_added_7d": 59,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 1,
-      "commits_capped": false,
-      "last_push": "2026-12-12T15:51:24Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "根目录存在 SKILL.md",
-        "source:README 关键词: claude code skill"
-      ],
-      "activity_score": 5.3
-    },
-    {
       "repo": "yunshu0909/yunshu_skillshub",
       "name": "yunshu_skillshub",
       "description": "云舒精选的 Claude Code Skills 集合，提升开发和产品管理效率",
@@ -38973,39 +38818,6 @@
       "activity_score": 5.3
     },
     {
-      "repo": "talsiach/take-one",
-      "name": "take-one",
-      "description": "Claude Code skill that makes launch videos, ads and music videos from one line: idea, script, visuals, voice, music, edit and review, then a review room where your notes make the next take",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-skill",
-        "ai-video",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "launch-video",
-        "motion-design",
-        "motion-graphics",
-        "music-video",
-        "video-generation"
-      ],
-      "stars_total": 559,
-      "stars_added_7d": 10,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 1,
-      "commits_capped": false,
-      "last_push": "2026-12-12T22:42:41Z",
-      "pool": "watchlist",
-      "quality_flags": [
-        "根目录存在 SKILL.md",
-        "source:GitHub topic: claude-skills"
-      ],
-      "activity_score": 5.3
-    },
-    {
       "repo": "mxyhi/ok-skills",
       "name": "ok-skills",
       "description": "Curated AI coding agent skills and AGENTS.md playbooks for Codex, Claude Code, Cursor, OpenClaw, and other SKILL.md-compatible tools.",
@@ -39105,43 +38917,6 @@
       "commits_capped": false,
       "last_push": "2026-12-14T12:03:42Z",
       "pool": "watchlist",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
-        "source:GitHub topic: claude-skills"
-      ],
-      "activity_score": 5.3
-    },
-    {
-      "repo": "melvynx/video-agent-skills",
-      "name": "video-agent-skills",
-      "description": "Free Claude Code skills to script, edit and publish your videos: Shorts, Reels, TikTok and YouTube. Own render engine, runs on your computer.",
-      "tags": [
-        "agent-skills",
-        "ai-video",
-        "ai-video-editing",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "content-creation",
-        "ffmpeg",
-        "instagram-reels",
-        "short-form-video",
-        "shorts",
-        "tiktok",
-        "video-editing",
-        "whisper",
-        "youtube-shorts"
-      ],
-      "stars_total": 330,
-      "stars_added_7d": 43,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 1,
-      "commits_capped": false,
-      "last_push": "2026-12-13T02:27:25Z",
-      "pool": "ranked",
       "quality_flags": [
         "README 提及 Claude Code Skill",
         "source:GitHub topic: claude-skills"
@@ -39251,43 +39026,6 @@
       "activity_score": 5.3
     },
     {
-      "repo": "jianshuo/claude-skills",
-      "name": "claude-skills",
-      "description": "13 Claude Code skills for video production (transcribe / translate / dub / multicam / subtitles / reframe) + WeChat publishing. Compatible with Claude Code, OpenAI Codex CLI, Cursor, Gemini.",
-      "tags": [
-        "agent-skills",
-        "ai-agent",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "codex-skills",
-        "dubbing",
-        "ffmpeg",
-        "multicam",
-        "openclaw",
-        "skill-md",
-        "subtitles",
-        "transcription",
-        "video-production",
-        "wechat"
-      ],
-      "stars_total": 151,
-      "stars_added_7d": 1,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 1,
-      "commits_capped": false,
-      "last_push": "2026-12-12T17:08:34Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
-        "source:GitHub topic: claude-skills"
-      ],
-      "activity_score": 5.3
-    },
-    {
       "repo": "altimateai/data-engineering-skills",
       "name": "data-engineering-skills",
       "description": "Skills related to Data Engineering Work for Claude Code",
@@ -39392,33 +39130,6 @@
       "activity_score": 5.3
     },
     {
-      "repo": "wquguru/skills",
-      "name": "skills",
-      "description": "Practical Agent Skills. Install with npx skills add.",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "claude-skills",
-        "developer-tools",
-        "llm"
-      ],
-      "stars_total": 94,
-      "stars_added_7d": 0,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 1,
-      "commits_capped": false,
-      "last_push": "2026-12-12T15:55:05Z",
-      "pool": "watchlist",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
-        "source:GitHub topic: claude-skills"
-      ],
-      "activity_score": 5.3
-    },
-    {
       "repo": "vynoxgames/claude-roblox-blender-skill-uiverse",
       "name": "claude-roblox-blender-skill-uiverse",
       "description": "Free Claude skills for Roblox creators: reference image to a clean, part-split Roblox model in Blender (Hunyuan3D + Claude).",
@@ -39471,6 +39182,34 @@
       "commits_7d": 1,
       "commits_capped": false,
       "last_push": "2026-12-17T22:13:40Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ],
+      "activity_score": 5.3
+    },
+    {
+      "repo": "grimesprg/paper-review-and-digest",
+      "name": "Paper-Review-And-Digest",
+      "description": "Two Claude Code skills for reading one paper: /paper-review (appraisal with deterministic GRADE and a CrossRef check) and /paper-digest (content digest)",
+      "tags": [
+        "academic-papers",
+        "claude-code",
+        "claude-skills",
+        "critical-appraisal",
+        "evidence-based-medicine",
+        "grade",
+        "pubmed"
+      ],
+      "stars_total": 73,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 1,
+      "commits_capped": false,
+      "last_push": "2026-12-15T14:11:30Z",
       "pool": "ranked",
       "quality_flags": [
         "README 提及 Claude Code Skill",
@@ -40173,31 +39912,6 @@
       "activity_score": 5
     },
     {
-      "repo": "infranodus/skills",
-      "name": "skills",
-      "description": "Skills to augment LLM thinking process, integrated with InfraNodus insight generation tool",
-      "tags": [
-        "claude",
-        "claude-skills",
-        "infranodus",
-        "shopping"
-      ],
-      "stars_total": 129,
-      "stars_added_7d": 0,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 0,
-      "commits_capped": false,
-      "last_push": "2026-12-12T14:05:42Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
-        "source:GitHub topic: claude-skills"
-      ],
-      "activity_score": 5
-    },
-    {
       "repo": "kevin7qi/codex-collab",
       "name": "codex-collab",
       "description": "Collaborate with Codex from Claude Code",
@@ -40439,38 +40153,117 @@
       "activity_score": 4
     },
     {
-      "repo": "ericjujianzou/rederive",
-      "name": "rederive",
-      "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.",
+      "repo": "levnikolaevich/claude-code-skills",
+      "name": "claude-code-skills",
+      "description": "Standalone skills for Claude Code and Codex to plan features, implement fixes, review code, verify deployments and investigate incidents.",
       "tags": [
         "agent-skills",
-        "ai-generated-code",
+        "ai-agents",
+        "ai-driven-development",
+        "anthropic",
         "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "code-comprehension",
-        "interview-prep",
-        "learning",
-        "onboarding",
-        "socratic-method",
-        "system-design",
-        "technical-interview",
-        "vibe-coding"
+        "claude-code-skills",
+        "code-review",
+        "codebase-audit",
+        "codex",
+        "developer-productivity",
+        "developer-tools",
+        "DevOps",
+        "github-actions",
+        "openai",
+        "performance-optimization",
+        "plugin-marketplace",
+        "product-discovery",
+        "software-architecture",
+        "software-development-lifecycle",
+        "测试"
       ],
-      "stars_total": 2641,
-      "stars_added_7d": 131,
-      "issues_opened_7d": 1,
+      "stars_total": 601,
+      "stars_added_7d": 1,
+      "issues_opened_7d": 0,
       "issues_closed_7d": 1,
       "issue_comments": 0,
-      "commits_7d": 0,
+      "commits_7d": 2,
       "commits_capped": false,
-      "last_push": "2026-11-19T16:36:37Z",
-      "pool": "watchlist",
+      "last_push": "2026-12-12T12:50:18Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:README 关键词: claude code skill"
+      ],
+      "activity_score": 3.4
+    },
+    {
+      "repo": "sushegaad/claude-skills-governance-risk-and-compliance",
+      "name": "Claude-Skills-Governance-Risk-and-Compliance",
+      "description": "Claude Skills for Governance, Risk, & Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, India's DPDPA, CMMC 2.0, NIST AI Risk, SWIFT, CCPA/CPRA, and others. Benchmark 94% (with skills) vs 51% (without skills). Updated Monthly.",
+      "tags": [
+        "claude-ai",
+        "claude-skills",
+        "compliance",
+        "csrd",
+        "data-privacy",
+        "dpdpa-2023",
+        "eu-ai-act",
+        "fedramp",
+        "gdpr",
+        "governance",
+        "grc",
+        "hipaa",
+        "iso27001",
+        "iso27701",
+        "iso42001",
+        "nist-csf",
+        "pci-dss",
+        "risk",
+        "安全",
+        "soc2"
+      ],
+      "stars_total": 1206,
+      "stars_added_7d": 48,
+      "issues_opened_7d": 1,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 1,
+      "commits_capped": false,
+      "last_push": "2026-12-13T03:26:47Z",
+      "pool": "ranked",
       "quality_flags": [
         "README 提及 Claude Code Skill",
         "source:GitHub topic: claude-skills"
       ],
-      "activity_score": 3.8
+      "activity_score": 3.3
+    },
+    {
+      "repo": "imbad0202/academic-research-skills-codex",
+      "name": "academic-research-skills-codex",
+      "description": "Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows",
+      "tags": [
+        "academic-pipeline",
+        "academic-research",
+        "academic-writing",
+        "ai-research",
+        "codex",
+        "literature-review",
+        "openai-codex",
+        "peer-review",
+        "prompt-engineering",
+        "research-assistant"
+      ],
+      "stars_total": 15931,
+      "stars_added_7d": 208,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 1,
+      "issue_comments": 0,
+      "commits_7d": 1,
+      "commits_capped": false,
+      "last_push": "2026-12-13T05:12:17Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:README 关键词: claude code skill"
+      ],
+      "activity_score": 3.1
     },
     {
       "repo": "iofficeai/aionui",
@@ -40914,6 +40707,42 @@
       "activity_score": 3
     },
     {
+      "repo": "smixs/creative-director-skill",
+      "name": "creative-director-skill",
+      "description": "World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Cannes Lions evaluation engine, powered by a library of 571 legendary award-winning cases.",
+      "tags": [
+        "advertising",
+        "agent-skill",
+        "ai-agent",
+        "ai-creative",
+        "brainstorming",
+        "cannes-lions",
+        "claude-code",
+        "claude-skill",
+        "creative-director",
+        "cursor",
+        "gemini-cli",
+        "ideation",
+        "marketing",
+        "prompt-engineering",
+        "triz"
+      ],
+      "stars_total": 361,
+      "stars_added_7d": 20,
+      "issues_opened_7d": 1,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "commits_capped": false,
+      "last_push": "2026-12-12T07:06:03Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:data/_awesome_repos.json"
+      ],
+      "activity_score": 3
+    },
+    {
       "repo": "alexgreensh/repo-forensics",
       "name": "repo-forensics",
       "description": "Offline security scanner for AI-agent repos, skills, plugins, and MCP servers.",
@@ -41080,6 +40909,254 @@
         "source:GitHub topic: claude-code"
       ],
       "activity_score": 2.6
+    },
+    {
+      "repo": "heychengc/wallstreet-explainer",
+      "name": "wallstreet-explainer",
+      "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。",
+      "tags": [
+        "agent-skills",
+        "ai-video",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "douyin",
+        "explainer-video",
+        "finance",
+        "motion-graphics",
+        "short-video",
+        "skill",
+        "text-to-video",
+        "video-editing",
+        "video-generation"
+      ],
+      "stars_total": 1580,
+      "stars_added_7d": 38,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 2,
+      "commits_capped": false,
+      "last_push": "2026-12-12T14:24:23Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "根目录存在 SKILL.md",
+        "source:GitHub topic: claude-skills"
+      ],
+      "activity_score": 2.6
+    },
+    {
+      "repo": "weijt606/anti-vibe-writing",
+      "name": "anti-vibe-writing",
+      "description": "Make AI writing sound human, in English and 中文. A Claude Code / Codex / any-agent skill that strips templated phrasing, consultant-speak, markdown clutter, em-dashes, and copy-paste model residue while keeping the meaning.",
+      "tags": [
+        "agent-skills",
+        "ai-content",
+        "ai-writing",
+        "chinese",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "copywriting",
+        "cursor",
+        "de-ai",
+        "editing",
+        "human-in-the-loop",
+        "humanizer",
+        "llm",
+        "prompt-engineering",
+        "skills",
+        "写作"
+      ],
+      "stars_total": 141,
+      "stars_added_7d": 2,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 2,
+      "commits_capped": false,
+      "last_push": "2026-12-12T22:56:35Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ],
+      "activity_score": 2.6
+    },
+    {
+      "repo": "ericosiu/ai-marketing-skills",
+      "name": "ai-marketing-skills",
+      "description": "Open-source AI marketing skills — growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation",
+      "tags": [],
+      "stars_total": 3965,
+      "stars_added_7d": 32,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 1,
+      "commits_capped": false,
+      "last_push": "2026-12-13T02:21:05Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:README 关键词: claude code skill"
+      ],
+      "activity_score": 2.3
+    },
+    {
+      "repo": "xiaofenggan01/aigc-reduce",
+      "name": "aigc-reduce",
+      "description": "降低学术论文 AIGC 查重率的 Claude Code Skill | A Claude Code skill for reducing AIGC detection rates in academic papers",
+      "tags": [],
+      "stars_total": 902,
+      "stars_added_7d": 59,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 1,
+      "commits_capped": false,
+      "last_push": "2026-12-12T15:51:24Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "根目录存在 SKILL.md",
+        "source:README 关键词: claude code skill"
+      ],
+      "activity_score": 2.3
+    },
+    {
+      "repo": "talsiach/take-one",
+      "name": "take-one",
+      "description": "Claude Code skill that makes launch videos, ads and music videos from one line: idea, script, visuals, voice, music, edit and review, then a review room where your notes make the next take",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-skill",
+        "ai-video",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "motion-graphics",
+        "music-video",
+        "video-generation"
+      ],
+      "stars_total": 559,
+      "stars_added_7d": 10,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 1,
+      "commits_capped": false,
+      "last_push": "2026-12-12T22:42:41Z",
+      "pool": "watchlist",
+      "quality_flags": [
+        "根目录存在 SKILL.md",
+        "source:GitHub topic: claude-skills"
+      ],
+      "activity_score": 2.3
+    },
+    {
+      "repo": "melvynx/video-agent-skills",
+      "name": "video-agent-skills",
+      "description": "Free Claude Code skills to script, edit and publish your videos: Shorts, Reels, TikTok and YouTube. Own render engine, runs on your computer.",
+      "tags": [
+        "agent-skills",
+        "ai-video",
+        "ai-video-editing",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "content-creation",
+        "ffmpeg",
+        "instagram-reels",
+        "short-form-video",
+        "shorts",
+        "tiktok",
+        "video-editing",
+        "whisper",
+        "youtube-shorts"
+      ],
+      "stars_total": 330,
+      "stars_added_7d": 43,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 1,
+      "commits_capped": false,
+      "last_push": "2026-12-13T02:27:25Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ],
+      "activity_score": 2.3
+    },
+    {
+      "repo": "jianshuo/claude-skills",
+      "name": "claude-skills",
+      "description": "13 Claude Code skills for video production (transcribe / translate / dub / multicam / subtitles / reframe) + WeChat publishing. Compatible with Claude Code, OpenAI Codex CLI, Cursor, Gemini.",
+      "tags": [
+        "agent-skills",
+        "ai-agent",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "codex-skills",
+        "dubbing",
+        "ffmpeg",
+        "multicam",
+        "openclaw",
+        "skill-md",
+        "subtitles",
+        "transcription",
+        "video-production",
+        "wechat"
+      ],
+      "stars_total": 151,
+      "stars_added_7d": 1,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 1,
+      "commits_capped": false,
+      "last_push": "2026-12-12T17:08:34Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ],
+      "activity_score": 2.3
+    },
+    {
+      "repo": "wquguru/skills",
+      "name": "skills",
+      "description": "Practical Agent Skills. Install with npx skills add.",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-skills",
+        "developer-tools",
+        "llm"
+      ],
+      "stars_total": 94,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 1,
+      "commits_capped": false,
+      "last_push": "2026-12-12T15:55:05Z",
+      "pool": "watchlist",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ],
+      "activity_score": 2.3
     },
     {
       "repo": "alchaincyf/nuwa-skill",
@@ -41973,37 +42050,6 @@
       "activity_score": 2
     },
     {
-      "repo": "antonbabenko/terraform-skill",
-      "name": "terraform-skill",
-      "description": "Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns",
-      "tags": [
-        "agent-skills",
-        "best-practices",
-        "claude-code",
-        "claude-skills",
-        "DevOps",
-        "infrastructure-as-code",
-        "modules",
-        "opentofu",
-        "terraform",
-        "测试"
-      ],
-      "stars_total": 2542,
-      "stars_added_7d": 10,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 0,
-      "commits_capped": false,
-      "last_push": "2026-11-19T12:30:08Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
-        "source:GitHub topic: claude-skills"
-      ],
-      "activity_score": 2
-    },
-    {
       "repo": "eronred/aso-skills",
       "name": "aso-skills",
       "description": "AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie developers, app marketers, and growth teams who want Cursor, Claude Code, or any Agent Skills-compatible AI assistant to help with keyword research, metadata optimization, competitor analysis, and app growth.",
@@ -42769,26 +42815,6 @@
       "commits_7d": 0,
       "commits_capped": false,
       "last_push": "2026-12-06T06:28:31Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
-        "source:README 关键词: claude code skill"
-      ],
-      "activity_score": 2
-    },
-    {
-      "repo": "brownfinesecurity/iothackbot",
-      "name": "iothackbot",
-      "description": "IoT HackBot: A collection of Claude Skills and custom tooling for hybrid IoT pentesting",
-      "tags": [],
-      "stars_total": 905,
-      "stars_added_7d": 3,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 0,
-      "commits_capped": false,
-      "last_push": "2026-11-19T15:55:27Z",
       "pool": "ranked",
       "quality_flags": [
         "README 提及 Claude Code Skill",
@@ -45216,6 +45242,31 @@
       "activity_score": 2
     },
     {
+      "repo": "infranodus/skills",
+      "name": "skills",
+      "description": "Skills to augment LLM thinking process, integrated with InfraNodus insight generation tool",
+      "tags": [
+        "claude",
+        "claude-skills",
+        "infranodus",
+        "shopping"
+      ],
+      "stars_total": 129,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "commits_capped": false,
+      "last_push": "2026-12-12T14:05:42Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ],
+      "activity_score": 2
+    },
+    {
       "repo": "pcx-wave/vibe-skill",
       "name": "vibe-skill",
       "description": "Claude Code skill — delegate coding tasks to Mistral Vibe, supervise via git diff & save 50-90% Claude token usage",
@@ -45668,33 +45719,6 @@
       "commits_capped": false,
       "last_push": "2026-12-02T16:08:17Z",
       "pool": "ranked",
-      "quality_flags": [
-        "根目录存在 SKILL.md",
-        "source:GitHub topic: claude-skills"
-      ],
-      "activity_score": 2
-    },
-    {
-      "repo": "lowdevco/clip-forge",
-      "name": "Clip-Forge",
-      "description": "ClipForge is a skill for Claude. You give it a YouTube link or a video file. It finds the best moments, shows you a scored shortlist, and turns the ones you choose into finished vertical clips for YouTube Shorts, Instagram Reels and TikTok",
-      "tags": [
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "editor",
-        "tiktok",
-        "youtube-shorts"
-      ],
-      "stars_total": 102,
-      "stars_added_7d": 1,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 0,
-      "commits_capped": false,
-      "last_push": "2026-11-19T07:17:15Z",
-      "pool": "watchlist",
       "quality_flags": [
         "根目录存在 SKILL.md",
         "source:GitHub topic: claude-skills"
@@ -46593,35 +46617,6 @@
       "activity_score": 2
     },
     {
-      "repo": "masterball-w/a-writer-should-do",
-      "name": "A-writer-should-do",
-      "description": "一个框架化蒸馏作家的skill",
-      "tags": [
-        "agent-skills",
-        "ai-writing",
-        "claude-code",
-        "claude-skills",
-        "cursor",
-        "skill",
-        "写作",
-        "writing-assistant"
-      ],
-      "stars_total": 62,
-      "stars_added_7d": 3,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 0,
-      "commits_capped": false,
-      "last_push": "2026-11-19T08:40:59Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "根目录存在 SKILL.md",
-        "source:GitHub topic: claude-skills"
-      ],
-      "activity_score": 2
-    },
-    {
       "repo": "rtur2003/claude-code-promts-skills",
       "name": "Claude-Code-Promts-Skills",
       "description": "Production-ready prompt library for Claude coding agents. APEI methodology, ~35 specialist prompts, current Claude Code coverage, plus a /find-prompt skill that routes any task to the right prompt.",
@@ -46796,6 +46791,39 @@
       "quality_flags": [
         "存在 .claude/skills/**/SKILL.md",
         "source:GitHub topic: claude-code-skill"
+      ],
+      "activity_score": 2
+    },
+    {
+      "repo": "playlikemen/roblox-reels-skill",
+      "name": "roblox-reels-skill",
+      "description": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
+      "tags": [
+        "agent-skills",
+        "captions",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "reels",
+        "remotion",
+        "roblox",
+        "text-to-speech",
+        "threejs",
+        "video-generation",
+        "youtube-shorts"
+      ],
+      "stars_total": 59,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "commits_capped": false,
+      "last_push": "2026-12-01T08:57:49Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
       ],
       "activity_score": 2
     },
@@ -46986,39 +47014,6 @@
       "pool": "watchlist",
       "quality_flags": [
         "根目录存在 SKILL.md",
-        "source:GitHub topic: claude-skills"
-      ],
-      "activity_score": 2
-    },
-    {
-      "repo": "playlikemen/roblox-reels-skill",
-      "name": "roblox-reels-skill",
-      "description": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
-      "tags": [
-        "agent-skills",
-        "captions",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "reels",
-        "remotion",
-        "roblox",
-        "text-to-speech",
-        "threejs",
-        "video-generation",
-        "youtube-shorts"
-      ],
-      "stars_total": 53,
-      "stars_added_7d": 0,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 0,
-      "commits_capped": false,
-      "last_push": "2026-12-01T08:57:49Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
         "source:GitHub topic: claude-skills"
       ],
       "activity_score": 2
@@ -47287,6 +47282,40 @@
       "quality_flags": [
         "README 提及 Claude Code Skill",
         "source:GitHub topic: claude-code"
+      ],
+      "activity_score": 1.8
+    },
+    {
+      "repo": "ericjujianzou/rederive",
+      "name": "rederive",
+      "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.",
+      "tags": [
+        "agent-skills",
+        "ai-generated-code",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "code-comprehension",
+        "interview-prep",
+        "learning",
+        "onboarding",
+        "socratic-method",
+        "system-design",
+        "technical-interview",
+        "vibe-coding"
+      ],
+      "stars_total": 2641,
+      "stars_added_7d": 131,
+      "issues_opened_7d": 1,
+      "issues_closed_7d": 1,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "commits_capped": false,
+      "last_push": "2026-11-19T16:36:37Z",
+      "pool": "watchlist",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
       ],
       "activity_score": 1.8
     },
@@ -49059,6 +49088,37 @@
       "quality_flags": [
         "README 提及 Claude Code Skill",
         "source:GitHub topic: claude-code"
+      ],
+      "activity_score": 0
+    },
+    {
+      "repo": "antonbabenko/terraform-skill",
+      "name": "terraform-skill",
+      "description": "Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns",
+      "tags": [
+        "agent-skills",
+        "best-practices",
+        "claude-code",
+        "claude-skills",
+        "DevOps",
+        "infrastructure-as-code",
+        "modules",
+        "opentofu",
+        "terraform",
+        "测试"
+      ],
+      "stars_total": 2542,
+      "stars_added_7d": 10,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "commits_capped": false,
+      "last_push": "2026-11-19T12:30:08Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
       ],
       "activity_score": 0
     },
@@ -50930,6 +50990,26 @@
       "quality_flags": [
         "README 提及 Claude Code Skill",
         "source:GitHub topic: claude-code"
+      ],
+      "activity_score": 0
+    },
+    {
+      "repo": "brownfinesecurity/iothackbot",
+      "name": "iothackbot",
+      "description": "IoT HackBot: A collection of Claude Skills and custom tooling for hybrid IoT pentesting",
+      "tags": [],
+      "stars_total": 905,
+      "stars_added_7d": 3,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "commits_capped": false,
+      "last_push": "2026-11-19T15:55:27Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:README 关键词: claude code skill"
       ],
       "activity_score": 0
     },
@@ -56846,6 +56926,33 @@
       "activity_score": 0
     },
     {
+      "repo": "lowdevco/clip-forge",
+      "name": "Clip-Forge",
+      "description": "ClipForge is a skill for Claude. You give it a YouTube link or a video file. It finds the best moments, shows you a scored shortlist, and turns the ones you choose into finished vertical clips for YouTube Shorts, Instagram Reels and TikTok",
+      "tags": [
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "editor",
+        "tiktok",
+        "youtube-shorts"
+      ],
+      "stars_total": 102,
+      "stars_added_7d": 1,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "commits_capped": false,
+      "last_push": "2026-11-19T07:17:15Z",
+      "pool": "watchlist",
+      "quality_flags": [
+        "根目录存在 SKILL.md",
+        "source:GitHub topic: claude-skills"
+      ],
+      "activity_score": 0
+    },
+    {
       "repo": "chengzhongwei/prompt-sensei",
       "name": "Prompt-sensei",
       "description": "Local-first prompt coach for Claude Code and Codex that improves prompts, observes prompting habits, and analyzes local history with explicit consent.",
@@ -57940,6 +58047,35 @@
       "pool": "ranked",
       "quality_flags": [
         "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ],
+      "activity_score": 0
+    },
+    {
+      "repo": "masterball-w/a-writer-should-do",
+      "name": "A-writer-should-do",
+      "description": "一个框架化蒸馏作家的skill",
+      "tags": [
+        "agent-skills",
+        "ai-writing",
+        "claude-code",
+        "claude-skills",
+        "cursor",
+        "skill",
+        "写作",
+        "writing-assistant"
+      ],
+      "stars_total": 62,
+      "stars_added_7d": 3,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "commits_capped": false,
+      "last_push": "2026-11-19T08:40:59Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "根目录存在 SKILL.md",
         "source:GitHub topic: claude-skills"
       ],
       "activity_score": 0
@@ -75325,12 +75461,12 @@
       ],
       "stars_total": 385,
       "stars_added_7d": 0,
-      "issues_opened_7d": 4,
+      "issues_opened_7d": 2,
       "issues_closed_7d": 1,
       "issue_comments": 0,
-      "commits_7d": 5,
+      "commits_7d": 10,
       "commits_capped": false,
-      "last_push": "2026-12-17T15:14:46Z",
+      "last_push": "2026-12-18T18:28:38Z",
       "pool": "ranked",
       "quality_flags": [
         "存在 .claude/skills/**/SKILL.md",
@@ -80490,6 +80626,46 @@
       ]
     },
     {
+      "repo": "gokalpgecekusu/artcraft-skills",
+      "name": "artcraft-skills",
+      "description": "ArtCraft Skills: 20 app skills plus an artcraft router for Claude Code, Codex, Cursor, Gemini CLI and OpenCode — drive PhotoCraft, LightCraft, VectorCraft, WordCraft, FilmCraft and 15 more ArtCraft creative apps through their CLI, MCP servers and control channels. MIT. Install: npx skills add gokalpgecekusu/artcraft-skills",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "artcraft",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "cursor",
+        "deckcraft",
+        "filmcraft",
+        "gemini-cli",
+        "mcp",
+        "model-context-protocol",
+        "opencode",
+        "pdfcraft",
+        "photocraft",
+        "skills",
+        "skills-sh",
+        "vectorcraft",
+        "wordcraft"
+      ],
+      "stars_total": 148,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 15,
+      "commits_capped": false,
+      "last_push": "2026-12-19T15:48:26Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ]
+    },
+    {
       "repo": "wpgaurav/bricks-skills",
       "name": "bricks-skills",
       "description": "Agent skill for Bricks Builder: paste-ready JSON for layouts, templates, query loops, popups, ACF and WooCommerce, verified against the Bricks source. Works with Claude Code, Codex, Cursor and Copilot.",
@@ -84862,6 +85038,33 @@
       ]
     },
     {
+      "repo": "grimesprg/paper-review-and-digest",
+      "name": "Paper-Review-And-Digest",
+      "description": "Two Claude Code skills for reading one paper: /paper-review (appraisal with deterministic GRADE and a CrossRef check) and /paper-digest (content digest)",
+      "tags": [
+        "academic-papers",
+        "claude-code",
+        "claude-skills",
+        "critical-appraisal",
+        "evidence-based-medicine",
+        "grade",
+        "pubmed"
+      ],
+      "stars_total": 73,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 1,
+      "commits_capped": false,
+      "last_push": "2026-12-15T14:11:30Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ]
+    },
+    {
       "repo": "kromahlusenii-ops/ham",
       "name": "ham",
       "description": "(HAM) Memory system for AI coding agents. Cut token usage by 80% by scoping context to directories.",
@@ -86016,6 +86219,38 @@
       ]
     },
     {
+      "repo": "playlikemen/roblox-reels-skill",
+      "name": "roblox-reels-skill",
+      "description": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
+      "tags": [
+        "agent-skills",
+        "captions",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "reels",
+        "remotion",
+        "roblox",
+        "text-to-speech",
+        "threejs",
+        "video-generation",
+        "youtube-shorts"
+      ],
+      "stars_total": 59,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "commits_capped": false,
+      "last_push": "2026-12-01T08:57:49Z",
+      "pool": "ranked",
+      "quality_flags": [
+        "README 提及 Claude Code Skill",
+        "source:GitHub topic: claude-skills"
+      ]
+    },
+    {
       "repo": "rewrite-rs/skills",
       "name": "skills",
       "description": "The most comprehensive Rust agent skills for writing real, idiomatic Rust and porting code from other languages.",
@@ -86727,38 +86962,6 @@
       "pool": "watchlist",
       "quality_flags": [
         "根目录存在 SKILL.md",
-        "source:GitHub topic: claude-skills"
-      ]
-    },
-    {
-      "repo": "playlikemen/roblox-reels-skill",
-      "name": "roblox-reels-skill",
-      "description": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
-      "tags": [
-        "agent-skills",
-        "captions",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "reels",
-        "remotion",
-        "roblox",
-        "text-to-speech",
-        "threejs",
-        "video-generation",
-        "youtube-shorts"
-      ],
-      "stars_total": 53,
-      "stars_added_7d": 0,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 0,
-      "commits_capped": false,
-      "last_push": "2026-12-01T08:57:49Z",
-      "pool": "ranked",
-      "quality_flags": [
-        "README 提及 Claude Code Skill",
         "source:GitHub topic: claude-skills"
       ]
     },
