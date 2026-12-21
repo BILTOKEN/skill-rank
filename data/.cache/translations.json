@@ -3185,11 +3185,11 @@
     "backTranslationDiff": 0.375
   },
   "aklofas/kicad-happy": {
-    "sourceHash": "204e5f96fdfd460a",
-    "chineseDescription": "AI 编程代理技能，用于 KiCad 电子设计。兼容 Claude Code 和 OpenAI Codex。可以分析原理图、审查 PCB 布局、EMC 预合规检查、SPICE 仿真、下载数据手册、元器件选型，以及准备电路板制造文件。【使用场景】适合使用 Claude Code 进行 KiCad 电子设计自动化辅助的工程师。",
-    "prompt": "请从 https://github.com/aklofas/kicad-happy 克隆或下载仓库，并将所有文件保存到 .claude/skills/kicad-happy/ 目录下，完成 kicad-happy skill 的安装。",
-    "translatedAt": "2026-05-24T13:10:12.936Z",
-    "backTranslationDiff": 0.3846153846153846
+    "sourceHash": "01555a0ae7c4233e",
+    "chineseDescription": "给 AI agent 用的 KiCad 设计审查工具：原理图、PCB 布局、Gerber 文件、EMC（电磁兼容）、SPICE（电路仿真）、元器件采购和打样准备。",
+    "prompt": "请帮我安装 kicad-happy 这个 Claude Code Skill。仓库地址是 https://github.com/aklofas/kicad-happy 。请你自己去这个仓库下载文件，保存到 .claude/skills/kicad-happy/ 目录下完成安装，不要假设我已经装好了。安装完成后告诉我装好了，并简单说明这个 Skill 能做什么。",
+    "translatedAt": "2026-12-21T06:19:22.918Z",
+    "backTranslationDiff": 0.9166666666666666
   },
   "makenotion/claude-code-notion-plugin": {
     "sourceHash": "e2e2e32044ced9e5",
@@ -3381,11 +3381,11 @@
     "backTranslationDiff": 0.09090909090909094
   },
   "xquik-dev/x-twitter-scraper": {
-    "sourceHash": "98f222ff39dc0ee7",
-    "chineseDescription": "X（Twitter）数据抓取工具，提供 API、MCP server（模型上下文协议服务器）和 Claude skill（技能），可以抓取推文和粉丝数据。与 X Corp. 无关联。",
-    "prompt": "帮我安装 x-twitter-scraper 这个 Claude Code skill。请从 GitHub 仓库 https://github.com/xquik-dev/x-twitter-scraper 下载全部文件，保存到 .claude/skills/x-twitter-scraper/ 目录下，完成安装。安装好后告诉我怎么用。",
-    "translatedAt": "2026-11-12T07:44:16.033Z",
-    "backTranslationDiff": 0.5
+    "sourceHash": "0679845ddf9d97a9",
+    "chineseDescription": "X（Twitter）爬虫 API、MCP server 和 Claude skill。可以搜索推文、导出粉丝列表。与 X Corp. 没有关联。",
+    "prompt": "请帮我安装 x-twitter-scraper 这个 Claude Code skill。去 GitHub 仓库 https://github.com/xquik-dev/x-twitter-scraper 下载相关文件，保存到 .claude/skills/x-twitter-scraper/ 目录下完成安装。安装完成后告诉我怎么用。",
+    "translatedAt": "2026-12-21T06:19:49.549Z",
+    "backTranslationDiff": 0.7692307692307692
   },
   "talkstream/ru-text": {
     "sourceHash": "7e2fccd6e99cec28",
@@ -4424,18 +4424,18 @@
     "backTranslationDiff": 0.8695652173913043
   },
   "maxritter/pilot-shell": {
-    "sourceHash": "7bbd6ebef16e5dfc",
-    "chineseDescription": "用你喜欢的编码智能体（coding agent）来规划、实现和验证软件。可以在 App 或浏览器里干活，也可以在你自己的终端（terminal）、IDE 或智能体应用（agent app）里操作。",
-    "prompt": "请帮我安装 pilot-shell 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/maxritter/pilot-shell 下载全部文件（可以用 git clone https://github.com/maxritter/pilot-shell 或直接下载压缩包）；2) 在项目里创建目录 .claude/skills/pilot-shell/；3) 把下载到的文件复制到该目录下，确保 SKILL.md 等文件结构完整；4) 安装完成后告诉我文件清单和怎么用。",
-    "translatedAt": "2026-11-14T06:58:00.225Z",
-    "backTranslationDiff": 0.4285714285714286
+    "sourceHash": "0959d70c8ca20957",
+    "chineseDescription": "本地优先（local-first）的软件工厂即代码（Software Factory as Code，Open Factory Spec v0.2.0），适用于 Claude Code、Codex 和 Antigravity。它提供可视化计划（visual Plans）、可组合的检查（composable checks）、项目记忆（Project Memory），以及人工介入的验证（human-in-the-loop Verify）。",
+    "prompt": "请从 GitHub 仓库 https://github.com/maxritter/pilot-shell 下载这个 skill 的全部文件，并保存到当前项目的 .claude/skills/pilot-shell/ 目录下完成安装。具体步骤：1）用 git clone https://github.com/maxritter/pilot-shell 克隆到临时目录，或者用 curl 下载仓库压缩包并解压；2）把仓库内容复制到 .claude/skills/pilot-shell/（如果该目录已存在，先备份或覆盖）；3）确认 .claude/skills/pilot-shell/ 下能看到 SKILL.md 等 skill 文件；4）安装完成后告诉我安装路径和文件列表。不要假设我已经装过任何依赖，需要的话请自行处理。",
+    "translatedAt": "2026-12-21T06:19:45.935Z",
+    "backTranslationDiff": 0.1578947368421053
   },
   "elementalsouls/claude-bughunter": {
-    "sourceHash": "2cbe012844843282",
-    "chineseDescription": "这是一个用于漏洞挖掘（bug hunting）和外部红队（red-team）工作的 Claude Code 技能包（skill bundle）：包含 87 个技能（skills）、17 个斜杠命令（slash commands）、681 条已公开披露报告中的模式（disclosed-report patterns），覆盖 24 个核心漏洞类别（core vulnerability classes），另外还附带企业身份（enterprise identity）与基础设施（infrastructure）攻击矩阵（attack matrices）。",
-    "prompt": "请从 GitHub 仓库 https://github.com/elementalsouls/claude-bughunter 下载 Claude-BugHunter 技能包，并安装到当前项目的 .claude/skills/claude-bughunter/ 目录下。具体步骤：1) 克隆或下载该仓库（例如 git clone https://github.com/elementalsouls/claude-bughunter 到临时目录，或直接下载 zip 并解压）；2) 将仓库中的技能文件（包括 skills、slash commands 等）复制到 .claude/skills/claude-bughunter/ 目录，保持原有目录结构；3) 确认目录下存在 SKILL.md 等技能入口文件；4) 安装完成后列出已安装的技能和命令，并告诉我如何使用。不要假设我已经安装过，请自行完成下载和安装。",
-    "translatedAt": "2026-12-17T06:28:43.160Z",
-    "backTranslationDiff": 0.875
+    "sourceHash": "d48fa705013d8628",
+    "chineseDescription": "这是一个用于漏洞挖掘（bug hunting）和外部红队（red-team）工作的 Claude Code 技能包（skill bundle）：包含 88 个技能（skills）、17 个斜杠命令（slash commands）、681 条已公开披露报告（disclosed-report）的模式，覆盖 24 个核心漏洞类别（vulnerability classes），另外还附带企业身份（enterprise identity）和基础设施（infrastructure）攻击矩阵（attack matrices）。",
+    "prompt": "请从 GitHub 仓库 https://github.com/elementalsouls/claude-bughunter 下载这个 Claude Code 技能包（skill bundle），并安装到当前项目的 .claude/skills/claude-bughunter/ 目录。具体步骤：1) 用 git clone https://github.com/elementalsouls/claude-bughunter 克隆到临时目录（或直接下载仓库压缩包并解压）；2) 把仓库里的技能文件（skills、slash commands、patterns 等）复制到 .claude/skills/claude-bughunter/ 下，保持原有目录结构；3) 确认 .claude/skills/claude-bughunter/ 目录存在且内容完整；4) 告诉我安装结果和可用的技能/命令清单。不要假设我已经装过任何东西，请自行完成下载和安装。",
+    "translatedAt": "2026-12-21T06:19:15.725Z",
+    "backTranslationDiff": 0.9166666666666666
   },
   "othmanadi/planning-with-files": {
     "sourceHash": "765127a5a5599845",
@@ -5971,11 +5971,11 @@
     "backTranslationDiff": 0.19999999999999996
   },
   "xvirobotics/metabot": {
-    "sourceHash": "5f0b001ac08f6ab1",
-    "chineseDescription": "构建受监督的、自我进化的 Agent 组织的基础设施。飞书/Telegram 手机端运行 Claude Code 或 Kimi Code（双引擎，两家原生订阅直接用），共享记忆、Agent 工厂、定时任务、通信总线。",
-    "prompt": "请安装 metabot skill。从 https://github.com/xvirobotics/metabot 下载仓库内容，并将所有文件保存到 .claude/skills/metabot/ 目录下。完成后确认安装成功。",
-    "translatedAt": "2026-05-31T16:30:33.027Z",
-    "backTranslationDiff": 0.5714285714285714
+    "sourceHash": "8b629a9cea9afd27",
+    "chineseDescription": "自托管的个人 AI Agent 工作区与核心控制台（Core Console），集成了聊天（Chat）、项目管理（PM）、记忆（Memory）、技能（Skills）和团队（Teams）功能。支持 Codex（GPT-6.3 Astra）、最新版 Kimi Code 和 Gemini Antigravity，完全不含 Claude 组件，采用 MITNC-1.0 协议。",
+    "prompt": "请帮我安装 metabot 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/xvirobotics/metabot 下载全部文件，保存到 .claude/skills/metabot/ 目录下完成安装。如果目录不存在请先创建，下载完成后确认文件结构完整。",
+    "translatedAt": "2026-12-21T06:19:42.570Z",
+    "backTranslationDiff": 0.31818181818181823
   },
   "microsoftdocs/agent-skills": {
     "sourceHash": "4ca645f6cb522614",
@@ -6426,11 +6426,11 @@
     "backTranslationDiff": 0.2222222222222222
   },
   "rohitg00/awesome-claude-code-toolkit": {
-    "sourceHash": "143a9e91e220a1ac",
-    "chineseDescription": "Claude Code 最全面的工具包——包含 135 个 agent、35 个精选 skill、42 个命令、176+ 个插件、20 个 hook、15 条规则、7 个模板、14 个 MCP 配置、26 个配套应用、52 个生态条目，以及更多内容。",
-    "prompt": "请从 https://github.com/rohitg00/awesome-claude-code-toolkit 下载整个仓库，并将其内容保存到 .claude/skills/awesome-claude-code-toolkit/ 目录下，完成安装。",
-    "translatedAt": "2026-06-01T19:47:46.888Z",
-    "backTranslationDiff": 0.050000000000000044
+    "sourceHash": "d1e3c81f27b9c374",
+    "chineseDescription": "这是一个 Claude Code 的工具箱和精选目录：包含 317 个插件（plugin）、136 个 agent、42 个精选技能（skill）+ 156 个社区技能、42 个命令（command）、20 个钩子（hook）、15 条规则（rule）、7 个模板（template）、17 个 MCP 配置、122 个配套应用，以及 166 个生态工具。",
+    "prompt": "请帮我安装 awesome-claude-code-toolkit 这个 Claude Code 技能。请你自己去 GitHub 仓库 https://github.com/rohitg00/awesome-claude-code-toolkit 下载文件（可以用 git clone 或者直接下载仓库压缩包），然后把内容保存到 .claude/skills/awesome-claude-code-toolkit/ 目录下完成安装。安装完成后，请确认目录结构和关键文件（比如 SKILL.md）是否就位，并告诉我装好了。",
+    "translatedAt": "2026-12-21T06:19:32.486Z",
+    "backTranslationDiff": 0.16666666666666663
   },
   "zubair-trabzada/ai-marketing-claude": {
     "sourceHash": "9f5f0eaf0959700b",
@@ -9863,11 +9863,11 @@
     "backTranslationDiff": 0.15384615384615385
   },
   "epoko77-ai/design-diversity": {
-    "sourceHash": "8f35e0b5be8e389e",
-    "chineseDescription": "解决 AI 生成的 PPT、网站、演示文稿看起来都差不多的设计素材包，共 100 种设计风格 —— PPT 60 套（可编辑的原生 .pptx 文件）+ 网页 30 套（单文件 HTML 单页）+ HTML 演示 10 套（在浏览器里直接放映的动态幻灯片）。内含 Claude Code 的 design-pick 技能 · v5 版本，由 Opus 5.5 驱动。",
-    "prompt": "请帮我安装 design-diversity 技能：从 GitHub 仓库 https://github.com/epoko77-ai/design-diversity 下载全部文件，保存到 .claude/skills/design-diversity/ 目录下完成安装。如果该目录不存在就先创建，安装完成后告诉我怎么用。",
-    "translatedAt": "2026-11-29T07:57:01.290Z",
-    "backTranslationDiff": 0.625
+    "sourceHash": "5b2d9842d40807c9",
+    "chineseDescription": "现在连做演示文稿都用 HTML 了——这个设计包共 122 种设计，其中包含 32 种可直接在浏览器打开的动态 HTML 演示文稿。具体包括：32 种 HTML 演示文稿（单文件、带动效的演示文稿）、60 种 PPT（可编辑的原生 .pptx 文件）、30 种网页（单文件 HTML 单页）。它是一套设计目录，用来解决 AI 生成的演示文稿和网页看起来都差不多的问题；其中包含 Claude Code 的 design-pick 技能（skill），由 Opus 5.5 × GPT-6.3 Astra 驱动。",
+    "prompt": "请帮我安装 design-diversity 这个 Claude Code skill。请你自己去 GitHub 仓库 https://github.com/epoko77-ai/design-diversity 下载文件，并保存到 .claude/skills/design-diversity/ 目录下完成安装。不要假设我已经装好了，请直接克隆或下载仓库内容到该目录，确认 SKILL.md 等文件就位后告诉我安装结果。",
+    "translatedAt": "2026-12-21T06:19:19.499Z",
+    "backTranslationDiff": 0.6666666666666667
   },
   "linklyai/linkly-ai-skills": {
     "sourceHash": "85afdf755486b2d5",
@@ -10451,11 +10451,11 @@
     "backTranslationDiff": 0.24
   },
   "mcncarl/yichen-skills": {
-    "sourceHash": "4497f7f277019821",
-    "chineseDescription": "这是一套实用的 Agent Skills（智能体技能包），适用于 Claude Code、Codex 和 Antigravity，涵盖网页调研、X（推特）和微信工作流、本地数据保险库（data vault）、ASR（语音识别）以及 3D 内容生产。",
-    "prompt": "请帮我安装 yichen-skills 技能包：从 GitHub 仓库 https://github.com/mcncarl/yichen-skills 下载全部文件，保存到当前项目的 .claude/skills/yichen-skills/ 目录下（没有该目录就创建），完成后告诉我安装了哪些技能、各自怎么用。",
-    "translatedAt": "2026-12-11T15:48:52.003Z",
-    "backTranslationDiff": 0.375
+    "sourceHash": "ed9e9bdfca8bedeb",
+    "chineseDescription": "这套 yichen-skills 包含 14 个 skill（技能）和一个 Codex plugin（插件），覆盖研究、微信公众号文章、本地数据、转录和发布等场景。适用于 Claude Code、Codex 以及兼容的 agent（智能体）。仅供个人非商业使用。",
+    "prompt": "请帮我安装 yichen-skills：从 GitHub 仓库 https://github.com/mcncarl/yichen-skills 下载全部文件，保存到当前项目的 .claude/skills/yichen-skills/ 目录下（如果目录不存在就新建）。下载完成后，确认目录结构完整，并列出已安装的 skill 清单。",
+    "translatedAt": "2026-12-21T06:19:26.837Z",
+    "backTranslationDiff": 0.8235294117647058
   },
   "syphodev-yt/roblox-ai-skills": {
     "sourceHash": "8411667239c35c6a",
@@ -10521,10 +10521,10 @@
     "backTranslationDiff": 0.3529411764705882
   },
   "liyupi/vibefather": {
-    "sourceHash": "6a26440d631953fd",
-    "chineseDescription": "给 AI 编程代理（AI coding agent）用的 Vibe coding 网站模板库：包含一个 Agent Skill、一个远程 MCP server 和一个 CLI，支持 Claude Code、Codex、Cursor、Copilot 和 Gemini CLI。里面有 750+ 个原创模板，每个都带在线 demo、完整的 prompt 和 DESIGN.md。可以用来做落地页（landing page）、SaaS 站点、作品集、电商店铺、仪表盘（dashboard）和 3D 网站。关键词：AI 建站 · 网站模板 · MCP。",
-    "prompt": "请帮我安装 vibefather 这个 Claude Code Skill。去 GitHub 仓库 https://github.com/liyupi/vibefather 下载文件，保存到 .claude/skills/vibefather/ 目录下完成安装。安装完成后告诉我怎么用，以及它提供了哪些模板和功能。",
-    "translatedAt": "2026-12-17T06:29:25.640Z",
+    "sourceHash": "09bd524c49d6c3aa",
+    "chineseDescription": "给 AI 编程助手（AI coding agent）用的 Vibe coding 网站模板库：包含一个 Agent Skill、一个远程 MCP server（MCP 服务器）和一个 CLI（命令行工具），支持 Claude Code、Codex、Cursor、Copilot 和 Gemini CLI。内置 790+ 个原创模板，每个模板都带在线 demo（演示）、原始 prompt 和 DESIGN.md。可用来做落地页、SaaS 站点、作品集、电商店铺、数据看板和 3D 网站。AI 建站 · 网站模板 · MCP。",
+    "prompt": "请帮我安装 vibefather 这个 Claude Code Skill。仓库地址是 https://github.com/liyupi/vibefather 。请你自己去这个 GitHub 仓库把文件下载下来（用 git clone 或者直接下载仓库内容都行），然后保存到当前项目的 .claude/skills/vibefather/ 目录下，确保 SKILL.md 等文件都在正确位置。装完后告诉我装好了，并简单说明这个 skill 能干什么。",
+    "translatedAt": "2026-12-21T06:19:38.578Z",
     "backTranslationDiff": 0.7352941176470589
   },
   "priyanshu-byte-coder/contributor-magnet": {
@@ -10668,10 +10668,10 @@
     "backTranslationDiff": 0.30000000000000004
   },
   "midasmatterhorn/artcraft-skills": {
-    "sourceHash": "ca862dc5f6a72fae",
-    "chineseDescription": "ArtCraft Skills：包含 20 个应用技能（app skills）和一个 artcraft 路由（router），支持 Claude Code、Codex、Cursor、Gemini CLI 和 OpenCode。它通过 CLI、MCP 服务器（MCP servers）和控制通道（control channels），驱动 PhotoCraft、LightCraft、VectorCraft、WordCraft、FilmCraft 等 15 个以上的 ArtCraft 创意应用。采用 MIT 许可证。安装命令：npx skills add midasmatterhorn/artcraft-skills。",
-    "prompt": "请帮我安装 ArtCraft Skills。请从 GitHub 仓库 https://github.com/midasmatterhorn/artcraft-skills 下载该技能的全部文件，并保存到当前项目的 .claude/skills/artcraft-skills/ 目录下（如果目录不存在就创建）。你可以直接用 git clone 或下载仓库压缩包的方式获取文件，不要假设我已经装过任何东西。安装完成后，请确认 .claude/skills/artcraft-skills/ 目录里包含 SKILL.md 等技能文件，并告诉我安装结果。",
-    "translatedAt": "2026-12-15T20:07:29.484Z",
+    "sourceHash": "360370bf09807ac9",
+    "chineseDescription": "ArtCraft Skills：包含 20 个应用技能（app skills）和一个 Artcraft 路由器（router），支持 Claude Code、Codex、Cursor、Gemini CLI 和 OpenCode。你可以通过它们的 CLI、MCP 服务器（MCP servers）和控制通道（control channels）来操作 PhotoCraft、LightCraft、VectorCraft、WordCraft、FilmCraft 等 15 个以上的 ArtCraft 创意应用。采用 MIT 许可证。安装命令：npx skills add gokalpgecekusu/artcraft-skills",
+    "prompt": "请从 GitHub 仓库 https://github.com/midasmatterhorn/artcraft-skills 下载 artcraft-skills 技能文件，并保存到当前项目的 .claude/skills/artcraft-skills/ 目录中，完成安装。请自行克隆或下载该仓库内容（包括 SKILL.md 及相关文件），不要假设我本地已经安装。安装完成后，请告诉我安装了哪些文件，以及如何使用这些技能。",
+    "translatedAt": "2026-12-21T06:20:13.004Z",
     "backTranslationDiff": 0.896551724137931
   },
   "dgtldept/claude-marketing": {
@@ -10731,10 +10731,10 @@
     "backTranslationDiff": 1
   },
   "gokalpgecekusu/artcraft-skills": {
-    "sourceHash": "8280fc843fea287f",
-    "chineseDescription": "ArtCraft Skills：为 Claude Code、Codex、Cursor、Gemini CLI 和 OpenCode 提供 20 个应用技能（skill），外加一个 artcraft 路由器（router）——通过它们的 CLI、MCP 服务器（MCP server）和控制通道（control channel），驱动 PhotoCraft、LightCraft、VectorCraft、WordCraft、FilmCraft 以及另外 15 个 ArtCraft 创意应用。MIT 许可。安装：npx skills add gokalpgecekusu/artcraft-skills",
-    "prompt": "请帮我安装 artcraft-skills 这个 Claude Code 技能包。请从 GitHub 仓库 https://github.com/gokalpgecekusu/artcraft-skills 下载所有文件，并保存到 .claude/skills/artcraft-skills/ 目录下完成安装。如果该目录不存在，请先创建它。安装完成后，请确认技能文件已正确放置，并告诉我安装结果。",
-    "translatedAt": "2026-12-20T05:23:41.159Z",
+    "sourceHash": "360370bf09807ac9",
+    "chineseDescription": "ArtCraft Skills：为 Claude Code、Codex、Cursor、Gemini CLI 和 OpenCode 提供 20 个应用技能（skill），外加一个 Artcraft 路由器（router）——通过它们的 CLI、MCP 服务器（MCP server）和控制通道（control channel），驱动 PhotoCraft、LightCraft、VectorCraft、WordCraft、FilmCraft 以及另外 15 个 ArtCraft 创意应用。MIT 协议。安装：npx skills add gokalpgecekusu/artcraft-skills",
+    "prompt": "请从 GitHub 仓库 https://github.com/gokalpgecekusu/artcraft-skills 下载全部文件，并保存到当前项目的 .claude/skills/artcraft-skills/ 目录下，完成 artcraft-skills 技能的安装。下载完成后，请确认目录结构和 SKILL.md 文件存在，并简要告诉我安装结果。",
+    "translatedAt": "2026-12-21T06:20:08.496Z",
     "backTranslationDiff": 0.8620689655172413
   },
   "grimesprg/paper-review-and-digest": {
@@ -10743,5 +10743,40 @@
     "prompt": "请帮我安装这个 Claude Code skill：https://github.com/grimesprg/paper-review-and-digest 。你自己去这个 GitHub 仓库下载文件，保存到 .claude/skills/paper-review-and-digest/ 目录，完成安装。装好后告诉我怎么用 /paper-review 和 /paper-digest。",
     "translatedAt": "2026-12-20T05:23:44.163Z",
     "backTranslationDiff": 0.6666666666666667
+  },
+  "evermind-ai/everos": {
+    "sourceHash": "fa588c0b2a3f90e6",
+    "chineseDescription": "EverOS 是一个共享的、本地优先（local-first）的 Markdown 记忆系统，适用于所有 AI agent（智能体）——包括 Claude Code、Codex、Cursor、OpenClaw 等 30 多个工具。简单说，就是让不同 AI 工具共用同一份本地 Markdown 记忆，数据存在自己机器上，不依赖云端。【使用场景】当你同时用 Claude Code、Cursor 等多个 AI 工具，希望它们共享同一份本地记忆（比如项目背景、偏好、笔记）时使用。",
+    "prompt": "请帮我安装 EverOS skill。步骤：1) 访问 GitHub 仓库 https://github.com/evermind-ai/everos ，下载其中的 skill 文件（包括 SKILL.md 及相关脚本/资源）；2) 在项目根目录创建 .claude/skills/everos/ 目录；3) 把下载的文件保存到该目录下，保持原有目录结构；4) 确认 SKILL.md 位于 .claude/skills/everos/SKILL.md；5) 完成后告诉我安装了哪些文件以及如何使用。如果仓库结构不明确，先查看仓库根目录和 README 确认 skill 文件位置再下载。",
+    "translatedAt": "2026-12-21T06:19:54.337Z",
+    "backTranslationDiff": 0.8333333333333334
+  },
+  "leahycc/claude-skills": {
+    "sourceHash": "0d185c63450c1b4c",
+    "chineseDescription": "给 coding agent（编码智能体）用的 Skills（技能包），每条说法都对照源码核实过，标注了日期，示例都在 CI（持续集成）里跑过。\n\n【使用场景】想给 Claude Code 装一套靠谱、经过验证的编码技能包时用。",
+    "prompt": "请帮我安装 claude-skills 这个 Skill。\n\n1. 从 GitHub 仓库 https://github.com/leahycc/claude-skills 下载全部文件（可以用 git clone 或直接下载压缩包）。\n2. 把下载下来的内容保存到当前项目的 .claude/skills/claude-skills/ 目录下（如果目录不存在就创建）。\n3. 确认 SKILL.md 等文件都在 .claude/skills/claude-skills/ 里，然后告诉我装好了，并简单说明这个 Skill 是干什么的。\n\n注意：不要假设我已经装过，请自己去 https://github.com/leahycc/claude-skills 下载。",
+    "translatedAt": "2026-12-21T06:19:57.883Z",
+    "backTranslationDiff": 0.30000000000000004
+  },
+  "voygr-tech/placecall": {
+    "sourceHash": "4d0eed81d88f3cd5",
+    "chineseDescription": "电话是你最后的 API（API）。给你的 agent 一副嗓子，让它能打给任何美国商家——订位、咨询、询价。结果经过验证（verified outcome），并附通话记录（transcript）。前几通电话我们请客。",
+    "prompt": "请帮我安装 placecall 这个 Claude Code Skill。仓库地址：https://github.com/voygr-tech/placecall 。请你自己去这个 GitHub 仓库下载文件（比如用 git clone 或直接拉取仓库内容），然后把 Skill 文件保存到 .claude/skills/placecall/ 目录下，确保目录结构正确、SKILL.md 就位。装完后告诉我怎么用，以及需要配置哪些环境变量或 API key（API key）。不要假设我已经装过任何东西，全程你自己搞定。",
+    "translatedAt": "2026-12-21T06:20:03.703Z",
+    "backTranslationDiff": 0.9411764705882353
+  },
+  "linklyai/awesome-ai-design-skills": {
+    "sourceHash": "5e47e646a4bc8eb7",
+    "chineseDescription": "为 Claude Code、Codex 和 Cursor 找设计类 Skill（技能）。安装前可以先试在线 demo（演示）。共 11 个分类，每周更新。",
+    "prompt": "请帮我安装一个 Claude Code Skill（技能）：awesome-ai-design-skills。\n\n步骤：\n1. 从 GitHub 仓库 https://github.com/linklyai/awesome-ai-design-skills 下载这个仓库的文件（可以用 git clone，或者直接下载 zip 解压）。\n2. 把下载下来的内容保存到当前项目的 .claude/skills/awesome-ai-design-skills/ 目录下（如果目录不存在就创建）。\n3. 确认 SKILL.md 等文件都在这个目录里，然后告诉我安装完成，并简单说明这个 Skill 能干什么。\n\n注意：不要假设我已经装过任何东西，请你自己去下载安装。",
+    "translatedAt": "2026-12-21T06:20:17.082Z",
+    "backTranslationDiff": 0.8571428571428572
+  },
+  "pkid9212/pixelbanana-skills": {
+    "sourceHash": "625d9a8ff5c57316",
+    "chineseDescription": "这是一套 Claude Code 技能（skill），配合 Nano Banana（Gemini）使用，能生成尺寸精确的像素画（pixel art）和精灵图集（sprite sheet）。简单说，就是让 AI 帮你画像素风素材，而且尺寸能卡准，不会画歪或大小不对。\n\n【使用场景】做游戏或小项目需要像素风角色、道具、动画帧时，用这套技能让 Claude Code 直接出图，省得自己一格格抠像素。",
+    "prompt": "请帮我安装一个 Claude Code 技能。仓库地址是 https://github.com/pkid9212/pixelbanana-skills 。请你自己去这个 GitHub 仓库下载全部文件，保存到当前项目的 .claude/skills/pixelbanana-skills/ 目录下（如果目录不存在就创建）。下载完成后，确认 SKILL.md 等文件都在正确位置，并告诉我安装结果。不要假设我已经提前装好了任何东西，全部由你完成。",
+    "translatedAt": "2026-12-21T06:20:21.600Z",
+    "backTranslationDiff": 0.09090909090909094
   }
 }
