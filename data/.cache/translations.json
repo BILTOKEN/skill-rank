@@ -4424,11 +4424,11 @@
     "backTranslationDiff": 0.8695652173913043
   },
   "maxritter/pilot-shell": {
-    "sourceHash": "0959d70c8ca20957",
-    "chineseDescription": "本地优先（local-first）的软件工厂即代码（Software Factory as Code，Open Factory Spec v0.2.0），适用于 Claude Code、Codex 和 Antigravity。它提供可视化计划（visual Plans）、可组合的检查（composable checks）、项目记忆（Project Memory），以及人工介入的验证（human-in-the-loop Verify）。",
-    "prompt": "请从 GitHub 仓库 https://github.com/maxritter/pilot-shell 下载这个 skill 的全部文件，并保存到当前项目的 .claude/skills/pilot-shell/ 目录下完成安装。具体步骤：1）用 git clone https://github.com/maxritter/pilot-shell 克隆到临时目录，或者用 curl 下载仓库压缩包并解压；2）把仓库内容复制到 .claude/skills/pilot-shell/（如果该目录已存在，先备份或覆盖）；3）确认 .claude/skills/pilot-shell/ 下能看到 SKILL.md 等 skill 文件；4）安装完成后告诉我安装路径和文件列表。不要假设我已经装过任何依赖，需要的话请自行处理。",
-    "translatedAt": "2026-12-21T06:19:45.935Z",
-    "backTranslationDiff": 0.1578947368421053
+    "sourceHash": "37ee60a98a988051",
+    "chineseDescription": "本地优先（local-first）的软件工厂，你全程参与其中。用你自己的编码智能体（coding agents）来规划、实现并验证软件。",
+    "prompt": "请帮我安装 qualitylayer 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/maxritter/pilot-shell 下载该 Skill 的全部文件，并保存到 .claude/skills/pilot-shell/ 目录下完成安装。安装完成后，请确认目录结构和文件是否完整，并告诉我如何使用它。",
+    "translatedAt": "2026-12-22T07:19:36.367Z",
+    "backTranslationDiff": 1
   },
   "elementalsouls/claude-bughunter": {
     "sourceHash": "d48fa705013d8628",
@@ -5684,11 +5684,11 @@
     "backTranslationDiff": 0
   },
   "sickn33/antigravity-awesome-skills": {
-    "sourceHash": "7a68b045be5f69bb",
-    "chineseDescription": "3,823+ 个可复用的 AI agent 技能（skills），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件。",
-    "prompt": "请从 GitHub 仓库 https://github.com/sickn33/antigravity-awesome-skills 下载该项目的文件，并安装到当前项目的 .claude/skills/antigravity-awesome-skills/ 目录中。请先克隆或下载仓库内容，然后将其中的技能文件复制到该目录，确保目录结构正确，安装完成后确认文件已就位。",
-    "translatedAt": "2026-12-17T06:29:03.446Z",
-    "backTranslationDiff": 0.8095238095238095
+    "sourceHash": "48b3dfcce9e50302",
+    "chineseDescription": "3,899+ 个可复用的 AI agent skills（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件。",
+    "prompt": "请帮我安装 agentic-awesome-skills 这个 skill。请你自己去 GitHub 仓库 https://github.com/sickn33/antigravity-awesome-skills 下载相关文件，并保存到 .claude/skills/antigravity-awesome-skills/ 目录下完成安装。不要假设我已经装好了，请直接执行下载和安装步骤。",
+    "translatedAt": "2026-12-22T07:19:14.315Z",
+    "backTranslationDiff": 0.7619047619047619
   },
   "iofficeai/aionui": {
     "sourceHash": "ad22f3d935f09b0d",
@@ -5929,11 +5929,11 @@
     "backTranslationDiff": 0
   },
   "voltagent/awesome-openclaw-skills": {
-    "sourceHash": "275970af81f76eb4",
-    "chineseDescription": "这是 OpenClaw skills 的精选合集。从官方 OpenClaw Skills Registry 中筛选并分类了 5400+ 个 skill。🦞【使用场景】当你需要快速获取大量经过筛选和分类的 OpenClaw skill 时，可以直接安装这个合集。",
-    "prompt": "请从 https://github.com/voltagent/awesome-openclaw-skills 下载整个仓库，并将所有文件保存到 .claude/skills/awesome-openclaw-skills/ 目录下，完成安装。",
-    "translatedAt": "2026-05-31T16:28:56.974Z",
-    "backTranslationDiff": 0.2727272727272727
+    "sourceHash": "d39cb04c6b08bd24",
+    "chineseDescription": "这个仓库从 ClawHub（OpenClaw 官方 skills 注册表）的 6,000 多个条目里精选出一批 OpenClaw skills，并按类别整理好了。🦞",
+    "prompt": "请帮我安装 awesome-openclaw-skills 这个 skill：从 GitHub 仓库 https://github.com/voltagent/awesome-openclaw-skills 下载全部文件，保存到当前项目的 .claude/skills/awesome-openclaw-skills/ 目录下。如果目录不存在就先创建，下载完成后确认文件结构完整。",
+    "translatedAt": "2026-12-22T07:19:22.017Z",
+    "backTranslationDiff": 0.8333333333333334
   },
   "op7418/guizang-ppt-skill": {
     "sourceHash": "15d752cb3f8839c1",
@@ -6790,10 +6790,10 @@
     "backTranslationDiff": 0.5
   },
   "huytieu/cog-second-brain": {
-    "sourceHash": "c5f0343cb773d4f7",
-    "chineseDescription": "自进化的第二大脑（second brain），包含 35 个 AI 技能（skills）、10 个智能体（agents）和一套人脉 CRM。采用闭环执行框架（closed-loop harness）：基于 V 模型（V-model）的验证生命周期，干活的人永远不能给自己的作业打分。另外还配了一对反垃圾（anti-slop）设计技能，分别用于营销和产品 UI。支持 Claude Code、Cursor、Kiro、Gemini CLI、Codex。",
-    "prompt": "请帮我安装 COG-second-brain 这个 Claude Code 技能包。请你自己去 GitHub 仓库 https://github.com/huytieu/cog-second-brain 下载所有文件，并保存到 .claude/skills/cog-second-brain/ 目录下完成安装。安装完成后，请告诉我这个技能包包含哪些技能（skills）和智能体（agents），以及怎么使用。",
-    "translatedAt": "2026-09-21T05:21:58.566Z",
+    "sourceHash": "bd95c34f9dc43384",
+    "chineseDescription": "一个能自我进化的第二大脑（second brain），内置 49 个 AI 技能（skills）、10 个智能体（agents）和一套人员 CRM（people CRM）。它采用闭环框架（closed-loop harness）：一套 V 模型（V-model）验证生命周期，确保执行者（worker）不能自己给自己的成果打分。此外还附带成对的防注水（anti-slop）设计技能，适用于营销和产品 UI。支持 Claude Code、Cursor、Kiro、Gemini CLI、Codex。",
+    "prompt": "请帮我安装 COG-second-brain 这个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/huytieu/cog-second-brain 下载全部文件，并保存到 .claude/skills/cog-second-brain/ 目录下完成安装。不要假设我已经提前下载好了，请直接克隆或拉取该仓库内容到目标目录，安装完成后告诉我结果。",
+    "translatedAt": "2026-12-22T07:19:32.965Z",
     "backTranslationDiff": 0.9696969696969697
   },
   "xiaohuailabs/xiaohu-wechat-format": {
@@ -7854,10 +7854,10 @@
     "backTranslationDiff": 0.2222222222222222
   },
   "sickn33/agentic-awesome-skills": {
-    "sourceHash": "7a68b045be5f69bb",
-    "chineseDescription": "3,823+ 个可复用的 AI agent skills（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件。",
-    "prompt": "请帮我安装 agentic-awesome-skills 这个 skill：从 GitHub 仓库 https://github.com/sickn33/agentic-awesome-skills 下载文件，保存到 .claude/skills/agentic-awesome-skills/ 目录下完成安装。安装完成后，请确认目录结构和 SKILL.md 文件是否就位。",
-    "translatedAt": "2026-12-17T06:28:58.418Z",
+    "sourceHash": "48b3dfcce9e50302",
+    "chineseDescription": "这个 Skill 叫 agentic-awesome-skills，里面打包了 3,899+ 个可复用的 AI agent skill（技能），Claude Code、Codex、Cursor 和 Gemini CLI 都能用。AAS Core 还额外提供了本地目录发现、由 agent 自己挑选技能、以及计划预览（plan preview）这几项能力。安装方式支持 CLI、MCP 和插件三种。",
+    "prompt": "请帮我安装 agentic-awesome-skills 这个 Skill。步骤：1) 用 git clone 或直接下载的方式，从 https://github.com/sickn33/agentic-awesome-skills 获取仓库内容；2) 把下载到的文件保存到当前项目的 .claude/skills/agentic-awesome-skills/ 目录下（如果目录不存在就创建）；3) 确认该目录里有 SKILL.md 等必要文件，安装完成后告诉我装好了，并简单说明怎么用。注意：不要假设我已经装过，请你自己去下载。",
+    "translatedAt": "2026-12-22T07:19:10.972Z",
     "backTranslationDiff": 0.7619047619047619
   },
   "nulightjens/humanizer-stack": {
@@ -8225,11 +8225,11 @@
     "backTranslationDiff": 0.375
   },
   "ilyautov/humanizer-ru": {
-    "sourceHash": "7800f7b0efe3680c",
-    "chineseDescription": "humanizer-ru：给 AI agent（智能体）用的俄语文本润色工具。专门清理公文腔和套话模板，同时核对语义和事实。内置 67 项特征检测、21 条硬性禁令、扫描器、CLI（命令行工具）、MCP（模型上下文协议）以及 Chrome 浏览器扩展。",
-    "prompt": "请帮我安装 humanizer-ru 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/ilyautov/humanizer-ru 下载全部文件；2) 在项目根目录创建 .claude/skills/humanizer-ru/ 目录；3) 把下载的文件放进该目录；4) 确认 SKILL.md 等配置文件就位后告诉我安装完成。仓库地址：https://github.com/ilyautov/humanizer-ru",
-    "translatedAt": "2026-09-28T05:50:42.050Z",
-    "backTranslationDiff": 0.896551724137931
+    "sourceHash": "2f9bdf4d71892c0f",
+    "chineseDescription": "这个 Skill 用来把俄语文本去 AI 味，让 ChatGPT、Claude 等神经网络生成的俄语内容更像人写的。它会去掉那种一眼就能看出来的 AI 腔（нейрослоп），同时保留原意和作者自己的语气。它面向 AI 智能体（AI-agent），另外还提供 Chrome 编辑器、在线检查、命令行（CLI）和 MCP 这几种用法。一句话：把俄语文本写得更自然，去掉 AI 味。",
+    "prompt": "请帮我安装 humanizer-ru 这个 Claude Code Skill。仓库地址是 https://github.com/ilyautov/humanizer-ru 。请你自己去这个 GitHub 仓库下载所需文件，保存到 .claude/skills/humanizer-ru/ 目录下完成安装，不要假设我已经装好了。装完后告诉我怎么用。",
+    "translatedAt": "2026-12-22T07:19:29.152Z",
+    "backTranslationDiff": 1
   },
   "vincentwei1021/anything2explainer": {
     "sourceHash": "6ed36c9b01542b77",
@@ -8960,11 +8960,11 @@
     "backTranslationDiff": 0.2941176470588235
   },
   "kurbaitaev/ghost-editor": {
-    "sourceHash": "f4f4ee97077954b4",
-    "chineseDescription": "开源 AI 视频编辑器（video editor），专为 Claude Code 打造。把原始的口播素材（talking-head take）丢进去，直接输出成片（reel）。内置 21 种风格。",
-    "prompt": "请帮我安装 ghost-editor 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/kurbaitaev/ghost-editor 下载全部文件，保存到 .claude/skills/ghost-editor/ 目录下，并确认 SKILL.md 等文件已就位，安装完成后告诉我怎么用。【使用场景】当你想用 Claude Code 自动剪辑口播视频、快速生成成片时使用。",
-    "translatedAt": "2026-12-15T20:07:19.880Z",
-    "backTranslationDiff": 0.9090909090909091
+    "sourceHash": "ca18add455cb5d17",
+    "chineseDescription": "ghost-editor 是一个免费开源的 Claude Code 视频剪辑 skill（技能），采用 MIT 许可证，同时也能在 Codex 里用。",
+    "prompt": "请帮我安装 ghost-editor 这个 Claude Code skill。去 GitHub 仓库 https://github.com/kurbaitaev/ghost-editor 下载它的文件，保存到 .claude/skills/ghost-editor/ 目录下，完成安装。装好后告诉我怎么用。",
+    "translatedAt": "2026-12-22T07:19:25.215Z",
+    "backTranslationDiff": 0.8
   },
   "mvschwarz/openrig": {
     "sourceHash": "30f7b25efffde6b8",
@@ -9429,11 +9429,11 @@
     "backTranslationDiff": 0.36
   },
   "serejaris/telegram-skills": {
-    "sourceHash": "d8d09e18f4f2023b",
-    "chineseDescription": "这是一个给 Claude Code 和 Codex 用的 Telegram Bot API 10.5 技能包（skills）。专门做 Telegram 机器人相关的东西：小组件（widgets）、富文本消息（rich messages）、投票（polls）、小程序（Mini Apps）、Stars 支付。仓库里还带了俄语说明（Скиллы для Telegram-ботов 就是「Telegram 机器人技能」的意思）。",
-    "prompt": "帮我安装 telegram-skills 这个技能包。请你自己去 GitHub 仓库 https://github.com/serejaris/telegram-skills 下载全部文件，保存到 .claude/skills/telegram-skills/ 目录下，完成安装。装好后告诉我这个技能包能干什么、怎么用。",
-    "translatedAt": "2026-12-11T15:49:09.859Z",
-    "backTranslationDiff": 0.3571428571428571
+    "sourceHash": "520646eb3e85b535",
+    "chineseDescription": "Telegram Bot API 10.5 的 Claude Code 和 Codex 技能包。用于 Telegram 机器人的技能：widgets（小组件）、rich-messages（富文本消息）、кружки（圆形视频消息）、polls（投票）、Mini Apps（小程序）、Stars（Stars 支付）。",
+    "prompt": "请帮我安装 telegram-skills 技能包。请从 GitHub 仓库 https://github.com/serejaris/telegram-skills 下载所有文件，并保存到 .claude/skills/telegram-skills/ 目录下完成安装。不要假设我已经装过，请自己去下载。",
+    "translatedAt": "2026-12-22T07:19:39.636Z",
+    "backTranslationDiff": 0.4666666666666667
   },
   "lowdevco/claude-seo": {
     "sourceHash": "5b20da52f2e62a38",
@@ -9772,11 +9772,11 @@
     "backTranslationDiff": 0.3076923076923077
   },
   "fahniazz/claude-shorts-skills": {
-    "sourceHash": "74397f49ff0dfa2f",
-    "chineseDescription": "这套 Claude Code 技能（skills）能把你的电脑变成动画工作室：3D 卡通故事短视频（Shorts，用 three.js + Remotion 实现）、逐词同步的绿幕字幕（green-screen captions）、Minecraft 短视频脚本，以及多智能体（multi-agent）协作的 Minecraft 剧情视频。不需要 AI 视频生成器。",
-    "prompt": "请帮我安装 claude-shorts-skills 技能。步骤：1) 从 GitHub 仓库 https://github.com/fahniazz/claude-shorts-skills 下载全部文件（可用 git clone https://github.com/fahniazz/claude-shorts-skills.git 或直接下载 zip 解压）；2) 在当前项目的 .claude/skills/claude-shorts-skills/ 目录下创建并保存这些文件（如果目录不存在就先创建）；3) 安装完成后列出已保存的文件清单，并告诉我怎么开始使用。",
-    "translatedAt": "2026-11-26T08:55:06.124Z",
-    "backTranslationDiff": 0.29166666666666663
+    "sourceHash": "5abca633d968d22d",
+    "chineseDescription": "这是一套给 Claude Code、Codex 和 Gemini CLI 用的 Agent Skills（技能包），能帮你制作竖屏短视频（vertical shorts），支持 3D 动画、Minecraft 风格故事，以及逐词同步字幕（word-synced captions），底层用 Remotion 和 three.js 实现。",
+    "prompt": "请帮我安装一个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/fahniazz/claude-shorts-skills 下载这个仓库的文件，并保存到当前项目的 .claude/skills/claude-shorts-skills/ 目录下完成安装。如果目录不存在请先创建。安装完成后，请确认目录里有 SKILL.md 等技能文件，并告诉我安装结果。不要假设我已经提前下载好了，你需要自己用 git clone 或下载压缩包的方式获取。",
+    "translatedAt": "2026-12-22T07:19:18.155Z",
+    "backTranslationDiff": 0.7222222222222222
   },
   "op7418/guizang-magi2-skill": {
     "sourceHash": "4baddbc08598aad4",
@@ -10778,5 +10778,19 @@
     "prompt": "请帮我安装一个 Claude Code 技能。仓库地址是 https://github.com/pkid9212/pixelbanana-skills 。请你自己去这个 GitHub 仓库下载全部文件，保存到当前项目的 .claude/skills/pixelbanana-skills/ 目录下（如果目录不存在就创建）。下载完成后，确认 SKILL.md 等文件都在正确位置，并告诉我安装结果。不要假设我已经提前装好了任何东西，全部由你完成。",
     "translatedAt": "2026-12-21T06:20:21.600Z",
     "backTranslationDiff": 0.09090909090909094
+  },
+  "saksham10arora-dotcom/ecx": {
+    "sourceHash": "7295e065a5addb28",
+    "chineseDescription": "一个记忆库，供你用的所有编码 agent（coding agent）共用：Claude Code、Codex、Cursor、Antigravity、OpenCode。另外还有危险操作防护（danger guard）、笔记搜索（notes search），以及笔记本合盖后也能用手机访问。",
+    "prompt": "请帮我安装 ecx 这个 Claude Code Skill。仓库地址是 https://github.com/saksham10arora-dotcom/ecx 。请你自己去这个 GitHub 仓库下载文件，保存到 .claude/skills/ecx/ 目录下完成安装，不要假设我已经装好了。安装完成后告诉我怎么用。",
+    "translatedAt": "2026-12-22T07:19:43.087Z",
+    "backTranslationDiff": 0.9545454545454546
+  },
+  "fahniazz/shorts-studio-skills": {
+    "sourceHash": "5abca633d968d22d",
+    "chineseDescription": "这是一套给 Claude Code、Codex 和 Gemini CLI 用的 Agent Skills（智能体技能），能帮你做竖屏短视频（vertical shorts）：用 3D 动画、Minecraft 风格故事，还有跟语音同步的字幕（word-synced captions），底层用的是 Remotion 和 three.js。",
+    "prompt": "请帮我安装一个 Claude Code Skill。GitHub 仓库地址是：https://github.com/fahniazz/shorts-studio-skills 。请你自己去这个仓库下载文件，保存到 .claude/skills/shorts-studio-skills/ 目录下，完成安装。安装完成后告诉我装好了，并简单说明这个 skill 能做什么。",
+    "translatedAt": "2026-12-22T07:19:46.461Z",
+    "backTranslationDiff": 0.7777777777777778
   }
 }
