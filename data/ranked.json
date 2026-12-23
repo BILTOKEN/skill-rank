@@ -1703,6 +1703,39 @@
     "checkedAt": "2026-05-26T14:13:16.996Z"
   },
   {
+    "repo": "xingkongliang/skills-manager",
+    "name": "skills-manager",
+    "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+    "tags": [
+      "agent-skills",
+      "agent-skills-manager",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "cli",
+      "codex",
+      "cursor",
+      "desktop-app",
+      "developer-tools",
+      "gemini-cli",
+      "github-copilot",
+      "opencode",
+      "rust",
+      "skills-management",
+      "skills-manager",
+      "tauri"
+    ],
+    "stars": 8216,
+    "lastPush": "2026-12-23T03:59:12Z",
+    "pool": "ranked",
+    "readmeLength": 2602,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-skills",
+    "checkedAt": "2026-12-23T06:09:32.266Z"
+  },
+  {
     "repo": "automazeio/ccpm",
     "name": "ccpm",
     "description": "Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution.",
@@ -10990,6 +11023,26 @@
     "checkedAt": "2026-11-18T07:37:52.877Z"
   },
   {
+    "repo": "byrgenwerth-labs/game-decompilation-skill-for-claude",
+    "name": "Game-Decompilation-Skill-For-Claude",
+    "description": "Skill for creating a bytematching decompilation of a game with Claude",
+    "tags": [
+      "claude-code",
+      "claude-skills",
+      "decompilation",
+      "game-preservation",
+      "matching-decompilation",
+      "reverse-engineering"
+    ],
+    "stars": 275,
+    "lastPush": "2026-12-22T22:50:12Z",
+    "pool": "ranked",
+    "readmeLength": 1762,
+    "skillEvidence": "存在 .claude/skills/**/SKILL.md",
+    "source": "GitHub topic: claude-skills",
+    "checkedAt": "2026-12-23T06:09:32.266Z"
+  },
+  {
     "repo": "lingyichen-ai/comfyui-workflow-skill",
     "name": "comfyui-workflow-skill",
     "description": "Natural language → ComfyUI workflow JSON. 34 built-in templates, 360+ node definitions, auto model download. Supports txt2img,       img2img, txt2vid, img2vid, audio, 3D generation across SD1.5/SDXL/SD3/FLUX/Wan2.2/HunyuanVideo/LTXV/Mochi/Cosmos + LLM integration.    Works as a skill for Claude Code, Cursor, and other AI coding agents.  ",
@@ -11527,6 +11580,40 @@
     "skillEvidence": "根目录存在 SKILL.md",
     "source": "GitHub topic: claude-skills",
     "checkedAt": "2026-12-07T08:25:25.289Z"
+  },
+  {
+    "repo": "chen9965/skillblock",
+    "name": "skillblock",
+    "description": "Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key needed. 让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。",
+    "tags": [
+      "adblock",
+      "adblocker",
+      "agent-security",
+      "agent-skill",
+      "agent-skills",
+      "ai-agents",
+      "ai-security",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "cli",
+      "codex",
+      "codex-skills",
+      "cursor",
+      "nodejs",
+      "prompt-injection",
+      "skill-audit",
+      "skill-md",
+      "skill-security",
+      "skills"
+    ],
+    "stars": 250,
+    "lastPush": "2026-12-22T22:54:05Z",
+    "pool": "ranked",
+    "readmeLength": 1454,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-skills",
+    "checkedAt": "2026-12-23T06:09:32.266Z"
   },
   {
     "repo": "wshuyi/remotion-video-skill",
@@ -15764,6 +15851,38 @@
     "checkedAt": "2026-12-12T14:52:50.863Z"
   },
   {
+    "repo": "kodaforge/fable5-mode",
+    "name": "fable5-mode",
+    "description": "Make Opus 4.8 (or any Claude model) work like Claude Fable 5 — a Claude Code skill + guard hooks (plan gate, model ceiling, per-task enforcement) for Fable-5-grade discipline: plan, self-verify, and route sub-agents, without Fable 5.",
+    "tags": [
+      "agent-hooks",
+      "agent-orchestration",
+      "agentic",
+      "ai-agents",
+      "ai-coding",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-fable-5",
+      "claude-skills",
+      "coding-agent",
+      "developer-tools",
+      "fable-5",
+      "fable5",
+      "llm",
+      "opus",
+      "prompt-engineering",
+      "subagents"
+    ],
+    "stars": 106,
+    "lastPush": "2026-07-15T06:00:30Z",
+    "pool": "ranked",
+    "readmeLength": 2850,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-skills",
+    "checkedAt": "2026-12-23T06:09:32.266Z"
+  },
+  {
     "repo": "ovid/paad",
     "name": "paad",
     "description": "The practices that made software work didn't stop working. They stopped keeping up. PAAD brings them back at AI speed.",
@@ -18804,6 +18923,29 @@
     "checkedAt": "2026-11-16T06:40:17.431Z"
   },
   {
+    "repo": "j3lte/dutch-data",
+    "name": "dutch-data",
+    "description": "Dutch public data (CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat, data.overheid.nl) for LLM agents: MCP server, CLI and Claude skills",
+    "tags": [
+      "claude",
+      "claude-skills",
+      "dutch",
+      "government-data",
+      "mcp",
+      "model-context-protocol",
+      "netherlands",
+      "open-data",
+      "skills"
+    ],
+    "stars": 63,
+    "lastPush": "2026-12-22T21:16:21Z",
+    "pool": "ranked",
+    "readmeLength": 3950,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-skills",
+    "checkedAt": "2026-12-23T06:09:32.266Z"
+  },
+  {
     "repo": "geekjourneyx/travel-guidebook",
     "name": "travel-guidebook",
     "description": "AI agent skill that generates beautifully typeset travel guidebook PDFs —  from research to print, powered by parallel agents and Amap MCP.",
@@ -18973,6 +19115,27 @@
     "skillEvidence": "README 提及 Claude Code Skill",
     "source": "GitHub topic: claude-skills",
     "checkedAt": "2026-12-19T05:23:07.223Z"
+  },
+  {
+    "repo": "arthcc/agente-de-vagas",
+    "name": "agente-de-vagas",
+    "description": "Prompt e skill em português para sua IA buscar vagas e se candidatar por você. Funciona no Muse, Claude e outras.",
+    "tags": [
+      "agente-ia",
+      "automacao",
+      "claude-skills",
+      "emprego",
+      "muse",
+      "prompt",
+      "vagas"
+    ],
+    "stars": 62,
+    "lastPush": "2026-12-22T17:28:45Z",
+    "pool": "ranked",
+    "readmeLength": 553,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-skills",
+    "checkedAt": "2026-12-23T06:09:32.266Z"
   },
   {
     "repo": "jordanrubin/future_tokens",
@@ -20042,6 +20205,36 @@
     "skillEvidence": "README 提及 Claude Code Skill",
     "source": "GitHub topic: claude-skills",
     "checkedAt": "2026-10-15T04:47:53.443Z"
+  },
+  {
+    "repo": "oaze-aigc/wechat-official-account-ops-skill",
+    "name": "wechat-official-account-ops-skill",
+    "description": "Muse 全链路自动托管微信公众号 skill：扫码接管账号、热点选题、原创写稿、授权配图、报纸感排版、定时群发（发表前管理员扫码确认），触发词「帮我托管微信公众号」",
+    "tags": [
+      "agent-skills",
+      "ai-agent",
+      "ai-writing",
+      "automation",
+      "claude-skills",
+      "content-automation",
+      "content-creation",
+      "muse",
+      "muse-skill",
+      "openclaw",
+      "publish-automation",
+      "skill",
+      "social-media-automation",
+      "wechat",
+      "wechat-mp",
+      "wechat-official-account"
+    ],
+    "stars": 56,
+    "lastPush": "2026-12-23T05:56:00Z",
+    "pool": "ranked",
+    "readmeLength": 356,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-skills",
+    "checkedAt": "2026-12-23T06:09:32.266Z"
   },
   {
     "repo": "yuzzyuk/marketing-os",

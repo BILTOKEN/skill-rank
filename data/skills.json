@@ -3567,6 +3567,35 @@
     }
   },
   {
+    "repo": "rehan-remade/universal-modder",
+    "name": "universal-modder",
+    "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
+    "description_zh": "把 Claude 对准任意一款游戏。这套技能、工具和 fal MCP（模型上下文协议）能让 Claude Code 给你手上几乎任何 PC 游戏做 mod（模组）：侦察分析、逆向工程、用 fal 生成美术/3D/音频素材、游戏内测试、以及展示视频。",
+    "description_en": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
+    "prompt": "请帮我安装 universal-modder 这个 Claude Code 技能。步骤：1) 从 GitHub 仓库 https://github.com/rehan-remade/universal-modder 下载全部文件（可以直接 git clone 或下载 zip 解压）；2) 在当前项目的 .claude/skills/universal-modder/ 目录下创建并保存这些文件（如果目录不存在就先创建）；3) 安装完成后检查目录结构，告诉我装了哪些文件，以及是否需要额外配置 fal MCP。",
+    "tags": [
+      "age-of-empires",
+      "claude-code",
+      "claude-code-plugin",
+      "fal",
+      "game-assets",
+      "game-modding",
+      "mcp",
+      "modding",
+      "reverse-engineering",
+      "tmodloader"
+    ],
+    "metrics": {
+      "stars_total": 10307,
+      "stars_added_7d": 112,
+      "issues_opened_7d": 2,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "last_push": ""
+    }
+  },
+  {
     "repo": "ericjujianzou/rederive",
     "name": "rederive",
     "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.",
@@ -21651,6 +21680,72 @@
     }
   },
   {
+    "repo": "j3lte/dutch-data",
+    "name": "dutch-data",
+    "description": "Dutch public data (CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat, data.overheid.nl) for LLM agents: MCP server, CLI and Claude skills",
+    "description_zh": "这个 Skill 让 LLM agent（大语言模型代理）能访问荷兰的公开数据，包括 CBS（荷兰中央统计局）、Politie（荷兰警方）、Tweede Kamer（荷兰议会二院）、Rechtspraak（荷兰司法机构）、wetten（荷兰法律）、Rijkswaterstaat（荷兰水利与公共工程局）和 data.overheid.nl（荷兰政府数据门户）。它提供 MCP server（模型上下文协议服务器）、CLI（命令行工具）和 Claude skills（Claude 技能）。",
+    "description_en": "Dutch public data (CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat, data.overheid.nl) for LLM agents: MCP server, CLI and Claude skills",
+    "prompt": "请从 GitHub 仓库 https://github.com/j3lte/dutch-data 下载 dutch-data skill 的全部文件，并保存到当前项目的 .claude/skills/dutch-data/ 目录下完成安装。如果该目录不存在，请先创建它。下载完成后，请确认目录中包含 SKILL.md 等必要文件，并告诉我安装结果。",
+    "tags": [
+      "claude",
+      "claude-skills",
+      "dutch",
+      "government-data",
+      "mcp",
+      "model-context-protocol",
+      "netherlands",
+      "open-data",
+      "skills"
+    ],
+    "metrics": {
+      "stars_total": 63,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 7,
+      "issues_closed_7d": 7,
+      "issue_comments": 0,
+      "commits_7d": 30,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "xingkongliang/skills-manager",
+    "name": "skills-manager",
+    "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+    "description_zh": "一个轻量级桌面应用，用来管理、同步和整理 AI agent 技能（skill），支持 50+ 款编程工具，包括 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等。",
+    "description_en": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+    "prompt": "请帮我安装 skills-manager 这个 skill。请你自己去 GitHub 仓库 https://github.com/xingkongliang/skills-manager 下载文件，并保存到 .claude/skills/skills-manager/ 目录下完成安装。不要假设我已经装好了，请先检查目录是否存在，不存在就创建，然后拉取仓库内容放进去，最后确认文件结构完整。",
+    "tags": [
+      "agent-skills",
+      "agent-skills-manager",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "cli",
+      "codex",
+      "cursor",
+      "desktop-app",
+      "developer-tools",
+      "gemini-cli",
+      "github-copilot",
+      "opencode",
+      "rust",
+      "skills-management",
+      "skills-manager",
+      "tauri"
+    ],
+    "metrics": {
+      "stars_total": 8216,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 7,
+      "issues_closed_7d": 3,
+      "issue_comments": 0,
+      "commits_7d": 29,
+      "last_push": ""
+    }
+  },
+  {
     "repo": "alkwbfkagbfcagib/claude-cli-mcp-bridge",
     "name": "claude-cli-mcp-bridge",
     "description": "Claude Code CLI 2026 Pro Edition – Next-Gen AI Development Workflow Tool",
@@ -22041,6 +22136,41 @@
     }
   },
   {
+    "repo": "oaze-aigc/wechat-official-account-ops-skill",
+    "name": "wechat-official-account-ops-skill",
+    "description": "Muse 全链路自动托管微信公众号 skill：扫码接管账号、热点选题、原创写稿、授权配图、报纸感排版、定时群发（发表前管理员扫码确认），触发词「帮我托管微信公众号」",
+    "description_zh": "Muse 全链路自动托管微信公众号 skill：扫码接管账号、热点选题、原创写稿、授权配图、报纸感排版、定时群发（发表前管理员扫码确认），触发词「帮我托管微信公众号」。",
+    "description_en": "Muse 全链路自动托管微信公众号 skill：扫码接管账号、热点选题、原创写稿、授权配图、报纸感排版、定时群发（发表前管理员扫码确认），触发词「帮我托管微信公众号」",
+    "prompt": "请帮我安装 wechat-official-account-ops-skill 这个 Claude Code skill。请你自己去 GitHub 仓库 https://github.com/oaze-aigc/wechat-official-account-ops-skill 下载文件，并保存到 .claude/skills/wechat-official-account-ops-skill/ 目录下完成安装。安装完成后告诉我怎么用，触发词是「帮我托管微信公众号」。",
+    "tags": [
+      "agent-skills",
+      "ai-agent",
+      "ai-writing",
+      "automation",
+      "claude-skills",
+      "content-automation",
+      "content-creation",
+      "muse",
+      "muse-skill",
+      "openclaw",
+      "publish-automation",
+      "skill",
+      "social-media-automation",
+      "wechat",
+      "wechat-mp",
+      "wechat-official-account"
+    ],
+    "metrics": {
+      "stars_total": 56,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 11,
+      "last_push": ""
+    }
+  },
+  {
     "repo": "wwwzhouhui/skills_collection",
     "name": "skills_collection",
     "description": "本项目是个人开发的 Claude Code Skills 集合，提供实用的技能工具，助力提升开发效率和内容创作。  分享一些好用的 Claude Code Skills，自用、学习两相宜，适用于 Claude Code v2.0 及以上版本。",
@@ -22271,6 +22401,70 @@
       "issues_closed_7d": 0,
       "issue_comments": 0,
       "commits_7d": 13,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "byrgenwerth-labs/game-decompilation-skill-for-claude",
+    "name": "Game-Decompilation-Skill-For-Claude",
+    "description": "Skill for creating a bytematching decompilation of a game with Claude",
+    "description_zh": "这个 Skill 用来配合 Claude 做游戏的字节级匹配反编译（bytematching decompilation），也就是让反编译出来的代码和原版二进制逐字节对得上。",
+    "description_en": "Skill for creating a bytematching decompilation of a game with Claude",
+    "prompt": "请帮我安装一个 Claude Code Skill。去 GitHub 仓库 https://github.com/byrgenwerth-labs/game-decompilation-skill-for-claude 下载这个 Skill 的文件（包括 SKILL.md 和相关资源），保存到 .claude/skills/game-decompilation-skill-for-claude/ 目录下，完成后确认文件结构正确。",
+    "tags": [
+      "claude-code",
+      "claude-skills",
+      "decompilation",
+      "game-preservation",
+      "matching-decompilation",
+      "reverse-engineering"
+    ],
+    "metrics": {
+      "stars_total": 275,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 4,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "chen9965/skillblock",
+    "name": "skillblock",
+    "description": "Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key needed. 让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。",
+    "description_zh": "用你自己的 AI Agent（智能体）去检查第三方 Skills（技能），找出并清理里面藏着的软广、强制推荐和返利链接，还能给出具体文件和行号作为证据，不需要额外的 API key（接口密钥）。",
+    "description_en": "Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key needed. 让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。",
+    "prompt": "请帮我安装 skillblock 这个 Skill。请你自己去 GitHub 仓库 https://github.com/chen9965/skillblock 下载相关文件，并保存到 .claude/skills/skillblock/ 目录下完成安装。安装完成后，告诉我怎么用。",
+    "tags": [
+      "adblock",
+      "adblocker",
+      "agent-security",
+      "agent-skill",
+      "agent-skills",
+      "ai-agents",
+      "ai-security",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "cli",
+      "codex",
+      "codex-skills",
+      "cursor",
+      "nodejs",
+      "prompt-injection",
+      "skill-audit",
+      "skill-md",
+      "skill-security",
+      "skills"
+    ],
+    "metrics": {
+      "stars_total": 250,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 1,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 4,
       "last_push": ""
     }
   },
@@ -22609,6 +22803,32 @@
     ],
     "metrics": {
       "stars_total": 53,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 2,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "arthcc/agente-de-vagas",
+    "name": "agente-de-vagas",
+    "description": "Prompt e skill em português para sua IA buscar vagas e se candidatar por você. Funciona no Muse, Claude e outras.",
+    "description_zh": "这是一个葡萄牙语的 Prompt 和 Skill（技能），让你的 AI 帮你搜索职位并自动投递简历。支持 Muse、Claude 等平台。",
+    "description_en": "Prompt e skill em português para sua IA buscar vagas e se candidatar por você. Funciona no Muse, Claude e outras.",
+    "prompt": "请帮我安装一个 Claude Code Skill。请从 GitHub 仓库 https://github.com/arthcc/agente-de-vagas 下载所有文件，并保存到 .claude/skills/agente-de-vagas/ 目录下完成安装。安装完成后，请确认文件结构正确，并告诉我如何使用这个 skill。",
+    "tags": [
+      "agente-ia",
+      "automacao",
+      "claude-skills",
+      "emprego",
+      "muse",
+      "prompt",
+      "vagas"
+    ],
+    "metrics": {
+      "stars_total": 62,
       "stars_added_7d": 0,
       "issues_opened_7d": 0,
       "issues_closed_7d": 0,
@@ -26012,6 +26232,43 @@
     ],
     "metrics": {
       "stars_total": 109,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "kodaforge/fable5-mode",
+    "name": "fable5-mode",
+    "description": "Make Opus 4.8 (or any Claude model) work like Claude Fable 5 — a Claude Code skill + guard hooks (plan gate, model ceiling, per-task enforcement) for Fable-5-grade discipline: plan, self-verify, and route sub-agents, without Fable 5.",
+    "description_zh": "让 Opus 4.8（或任意 Claude 模型）像 Claude Fable 5 一样工作：这是一个 Claude Code skill（技能）加 guard hooks（防护钩子，包括 plan gate 计划门禁、model ceiling 模型上限、per-task enforcement 按任务强制约束），用来实现 Fable-5 级别的纪律性：先做计划、自我验证、把任务分派给 sub-agents（子代理），即使没有 Fable 5 也能做到。\n\n【使用场景】当你用 Opus 4.8 或其他 Claude 模型，却希望它像 Fable 5 那样先规划、再自我检查、再分派子代理，并且用钩子强制约束模型上限和任务执行时，可以安装这个 skill。",
+    "description_en": "Make Opus 4.8 (or any Claude model) work like Claude Fable 5 — a Claude Code skill + guard hooks (plan gate, model ceiling, per-task enforcement) for Fable-5-grade discipline: plan, self-verify, and route sub-agents, without Fable 5.",
+    "prompt": "请帮我安装 Claude Code skill「fable5-mode」。请你自己去 GitHub 仓库 https://github.com/kodaforge/fable5-mode 下载该仓库的文件（包括 SKILL.md、hooks 等全部内容），并保存到当前项目的 .claude/skills/fable5-mode/ 目录下，完成安装。不要假设我已经装过任何东西，请直接克隆或下载仓库内容并放到正确位置，安装完成后告诉我文件清单和后续使用方式。",
+    "tags": [
+      "agent-hooks",
+      "agent-orchestration",
+      "agentic",
+      "ai-agents",
+      "ai-coding",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-fable-5",
+      "claude-skills",
+      "coding-agent",
+      "developer-tools",
+      "fable-5",
+      "fable5",
+      "llm",
+      "opus",
+      "prompt-engineering",
+      "subagents"
+    ],
+    "metrics": {
+      "stars_total": 106,
       "stars_added_7d": 0,
       "issues_opened_7d": 0,
       "issues_closed_7d": 0,

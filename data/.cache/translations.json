@@ -10792,5 +10792,54 @@
     "prompt": "请帮我安装一个 Claude Code Skill。GitHub 仓库地址是：https://github.com/fahniazz/shorts-studio-skills 。请你自己去这个仓库下载文件，保存到 .claude/skills/shorts-studio-skills/ 目录下，完成安装。安装完成后告诉我装好了，并简单说明这个 skill 能做什么。",
     "translatedAt": "2026-12-22T07:19:46.461Z",
     "backTranslationDiff": 0.7777777777777778
+  },
+  "j3lte/dutch-data": {
+    "sourceHash": "9d57c430bfd00617",
+    "chineseDescription": "这个 Skill 让 LLM agent（大语言模型代理）能访问荷兰的公开数据，包括 CBS（荷兰中央统计局）、Politie（荷兰警方）、Tweede Kamer（荷兰议会二院）、Rechtspraak（荷兰司法机构）、wetten（荷兰法律）、Rijkswaterstaat（荷兰水利与公共工程局）和 data.overheid.nl（荷兰政府数据门户）。它提供 MCP server（模型上下文协议服务器）、CLI（命令行工具）和 Claude skills（Claude 技能）。",
+    "prompt": "请从 GitHub 仓库 https://github.com/j3lte/dutch-data 下载 dutch-data skill 的全部文件，并保存到当前项目的 .claude/skills/dutch-data/ 目录下完成安装。如果该目录不存在，请先创建它。下载完成后，请确认目录中包含 SKILL.md 等必要文件，并告诉我安装结果。",
+    "translatedAt": "2026-12-23T06:22:21.521Z",
+    "backTranslationDiff": 0.9333333333333333
+  },
+  "xingkongliang/skills-manager": {
+    "sourceHash": "a7488efef8db150b",
+    "chineseDescription": "一个轻量级桌面应用，用来管理、同步和整理 AI agent 技能（skill），支持 50+ 款编程工具，包括 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等。",
+    "prompt": "请帮我安装 skills-manager 这个 skill。请你自己去 GitHub 仓库 https://github.com/xingkongliang/skills-manager 下载文件，并保存到 .claude/skills/skills-manager/ 目录下完成安装。不要假设我已经装好了，请先检查目录是否存在，不存在就创建，然后拉取仓库内容放进去，最后确认文件结构完整。",
+    "translatedAt": "2026-12-23T06:22:25.973Z",
+    "backTranslationDiff": 0.8888888888888888
+  },
+  "oaze-aigc/wechat-official-account-ops-skill": {
+    "sourceHash": "cbb4cd3a2ed77d35",
+    "chineseDescription": "Muse 全链路自动托管微信公众号 skill：扫码接管账号、热点选题、原创写稿、授权配图、报纸感排版、定时群发（发表前管理员扫码确认），触发词「帮我托管微信公众号」。",
+    "prompt": "请帮我安装 wechat-official-account-ops-skill 这个 Claude Code skill。请你自己去 GitHub 仓库 https://github.com/oaze-aigc/wechat-official-account-ops-skill 下载文件，并保存到 .claude/skills/wechat-official-account-ops-skill/ 目录下完成安装。安装完成后告诉我怎么用，触发词是「帮我托管微信公众号」。",
+    "translatedAt": "2026-12-23T06:22:30.521Z",
+    "backTranslationDiff": 0.33333333333333337
+  },
+  "byrgenwerth-labs/game-decompilation-skill-for-claude": {
+    "sourceHash": "32055847f96f9c76",
+    "chineseDescription": "这个 Skill 用来配合 Claude 做游戏的字节级匹配反编译（bytematching decompilation），也就是让反编译出来的代码和原版二进制逐字节对得上。",
+    "prompt": "请帮我安装一个 Claude Code Skill。去 GitHub 仓库 https://github.com/byrgenwerth-labs/game-decompilation-skill-for-claude 下载这个 Skill 的文件（包括 SKILL.md 和相关资源），保存到 .claude/skills/game-decompilation-skill-for-claude/ 目录下，完成后确认文件结构正确。",
+    "translatedAt": "2026-12-23T06:22:35.008Z",
+    "backTranslationDiff": 0.7142857142857143
+  },
+  "chen9965/skillblock": {
+    "sourceHash": "27ba0b7ec593c7b6",
+    "chineseDescription": "用你自己的 AI Agent（智能体）去检查第三方 Skills（技能），找出并清理里面藏着的软广、强制推荐和返利链接，还能给出具体文件和行号作为证据，不需要额外的 API key（接口密钥）。",
+    "prompt": "请帮我安装 skillblock 这个 Skill。请你自己去 GitHub 仓库 https://github.com/chen9965/skillblock 下载相关文件，并保存到 .claude/skills/skillblock/ 目录下完成安装。安装完成后，告诉我怎么用。",
+    "translatedAt": "2026-12-23T06:22:39.285Z",
+    "backTranslationDiff": 1
+  },
+  "arthcc/agente-de-vagas": {
+    "sourceHash": "da4d93b59966fcd4",
+    "chineseDescription": "这是一个葡萄牙语的 Prompt 和 Skill（技能），让你的 AI 帮你搜索职位并自动投递简历。支持 Muse、Claude 等平台。",
+    "prompt": "请帮我安装一个 Claude Code Skill。请从 GitHub 仓库 https://github.com/arthcc/agente-de-vagas 下载所有文件，并保存到 .claude/skills/agente-de-vagas/ 目录下完成安装。安装完成后，请确认文件结构正确，并告诉我如何使用这个 skill。",
+    "translatedAt": "2026-12-23T06:22:43.476Z",
+    "backTranslationDiff": 0.8333333333333334
+  },
+  "kodaforge/fable5-mode": {
+    "sourceHash": "c30098d6089edf11",
+    "chineseDescription": "让 Opus 4.8（或任意 Claude 模型）像 Claude Fable 5 一样工作：这是一个 Claude Code skill（技能）加 guard hooks（防护钩子，包括 plan gate 计划门禁、model ceiling 模型上限、per-task enforcement 按任务强制约束），用来实现 Fable-5 级别的纪律性：先做计划、自我验证、把任务分派给 sub-agents（子代理），即使没有 Fable 5 也能做到。\n\n【使用场景】当你用 Opus 4.8 或其他 Claude 模型，却希望它像 Fable 5 那样先规划、再自我检查、再分派子代理，并且用钩子强制约束模型上限和任务执行时，可以安装这个 skill。",
+    "prompt": "请帮我安装 Claude Code skill「fable5-mode」。请你自己去 GitHub 仓库 https://github.com/kodaforge/fable5-mode 下载该仓库的文件（包括 SKILL.md、hooks 等全部内容），并保存到当前项目的 .claude/skills/fable5-mode/ 目录下，完成安装。不要假设我已经装过任何东西，请直接克隆或下载仓库内容并放到正确位置，安装完成后告诉我文件清单和后续使用方式。",
+    "translatedAt": "2026-12-23T06:22:50.489Z",
+    "backTranslationDiff": 0.7916666666666666
   }
 }
