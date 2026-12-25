@@ -63,6 +63,33 @@
     }
   },
   {
+    "repo": "affaan-m/ecc",
+    "name": "ECC",
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "description_zh": "这是一个代理（agent）框架性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等工具提供技能（skills）、本能（instincts）、记忆（memory）、安全（security）以及研究优先的开发模式。【使用场景】适用于需要优化AI代理性能、增强记忆和安全性的开发场景。",
+    "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "prompt": "请安装 ECC 技能：从 https://github.com/affaan-m/ecc 克隆或下载仓库内容，并将所有文件保存到 .claude/skills/ecc/ 目录下，完成安装。",
+    "tags": [
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "developer-tools",
+      "llm",
+      "mcp",
+      "productivity"
+    ],
+    "metrics": {
+      "stars_total": 189786,
+      "stars_added_this_week": 0,
+      "issues_opened": 7,
+      "issues_closed": 0,
+      "issue_comments": 0,
+      "commits_this_week": 30,
+      "last_push": ""
+    }
+  },
+  {
     "repo": "shanraisshan/claude-code-best-practice",
     "name": "claude-code-best-practice",
     "description": "from vibe coding to agentic engineering - practice makes claude perfect",
@@ -102,39 +129,12 @@
     }
   },
   {
-    "repo": "affaan-m/ecc",
-    "name": "ECC",
-    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "description_zh": "这是一个代理（agent）框架性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等工具提供技能（skills）、本能（instincts）、记忆（memory）、安全（security）以及研究优先的开发模式。【使用场景】适用于需要优化AI代理性能、增强记忆和安全性的开发场景。",
-    "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "prompt": "请安装 ECC 技能：从 https://github.com/affaan-m/ecc 克隆或下载仓库内容，并将所有文件保存到 .claude/skills/ecc/ 目录下，完成安装。",
-    "tags": [
-      "ai-agents",
-      "anthropic",
-      "claude",
-      "claude-code",
-      "developer-tools",
-      "llm",
-      "mcp",
-      "productivity"
-    ],
-    "metrics": {
-      "stars_total": 189786,
-      "stars_added_this_week": 0,
-      "issues_opened": 7,
-      "issues_closed": 0,
-      "issue_comments": 0,
-      "commits_this_week": 30,
-      "last_push": ""
-    }
-  },
-  {
     "repo": "sickn33/agentic-awesome-skills",
     "name": "agentic-awesome-skills",
-    "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "description_zh": "3,925+ 个可复用的 AI agent skill（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件。",
-    "description_en": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "prompt": "请帮我安装 agentic-awesome-skills 这个 skill。请你自己去 GitHub 仓库 https://github.com/sickn33/agentic-awesome-skills 下载文件，并保存到 .claude/skills/agentic-awesome-skills/ 目录下完成安装。不要假设我已经装好了，你需要自己完成下载和安装。",
+    "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "description_zh": "3,946+ 个可复用的 AI agent skills（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件。",
+    "description_en": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "prompt": "请帮我安装 agentic-awesome-skills 这个 Claude Code skill。请你自己去 GitHub 仓库 https://github.com/sickn33/agentic-awesome-skills 下载所需文件，并保存到 .claude/skills/agentic-awesome-skills/ 目录中完成安装。不要假设我已经装好了，请自行下载并配置好。",
     "tags": [
       "agent-skills",
       "agentic-skills",
@@ -158,9 +158,9 @@
       "skill-library"
     ],
     "metrics": {
-      "stars_total": 54755,
-      "stars_added_7d": 3127,
-      "issues_opened_7d": 1,
+      "stars_total": 54957,
+      "stars_added_7d": 3329,
+      "issues_opened_7d": 0,
       "issues_closed_7d": 0,
       "issue_comments": 0,
       "commits_7d": 30,
@@ -170,10 +170,10 @@
   {
     "repo": "sickn33/antigravity-awesome-skills",
     "name": "agentic-awesome-skills",
-    "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "description_zh": "3,925+ 个可复用的 AI agent skills（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件。",
-    "description_en": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "prompt": "请从 GitHub 仓库 https://github.com/sickn33/antigravity-awesome-skills 下载这个 skill 的全部文件，并保存到 .claude/skills/antigravity-awesome-skills/ 目录下完成安装。下载后请确认目录结构和关键文件（如 SKILL.md）已就位，并告诉我安装结果。",
+    "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "description_zh": "3,946+ 个可复用的 AI agent skills（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件三种接入方式。",
+    "description_en": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "prompt": "请帮我安装 agentic-awesome-skills 这个 skill。请你自己去 GitHub 仓库 https://github.com/sickn33/antigravity-awesome-skills 下载相关文件，并保存到 .claude/skills/antigravity-awesome-skills/ 目录下完成安装。不要假设我已经装好了，请自行完成下载和目录创建。安装完成后告诉我装了什么、怎么用。",
     "tags": [
       "agent-skills",
       "agentic-skills",
@@ -197,9 +197,9 @@
       "skill-library"
     ],
     "metrics": {
-      "stars_total": 54755,
-      "stars_added_7d": 3127,
-      "issues_opened_7d": 1,
+      "stars_total": 54957,
+      "stars_added_7d": 3329,
+      "issues_opened_7d": 0,
       "issues_closed_7d": 0,
       "issue_comments": 0,
       "commits_7d": 30,
@@ -363,6 +363,45 @@
     }
   },
   {
+    "repo": "tt-a1i/archify",
+    "name": "archify",
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "description_zh": "把任何想法、方案或代码库变成可交互的图表或一页纸的答案：支持 10 种图表类型、架构诊断（Architecture Diagnosis）、故事视频（Story video）和 PR 走查（PR walkthrough）。这是一个 Agent Skill，适用于 Claude Code、Codex、Cursor 等工具。",
+    "description_en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "prompt": "请帮我安装 archify 这个 Skill：从 https://github.com/tt-a1i/archify 下载仓库文件，保存到 .claude/skills/archify/ 目录下（保留原有的目录结构，比如 SKILL.md 等文件），完成后告诉我安装了哪些文件、怎么使用。",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "architecture-diagram",
+      "claude-code",
+      "claude-skills",
+      "code-analysis",
+      "codex",
+      "coding-agents",
+      "deepseek-harness",
+      "developer-tools",
+      "diagrams",
+      "diagrams-as-code",
+      "dsh-plugin",
+      "flowchart",
+      "llm",
+      "mermaid",
+      "opencode",
+      "software-architecture",
+      "system-design",
+      "visualization"
+    ],
+    "metrics": {
+      "stars_total": 100165,
+      "stars_added_7d": 2316,
+      "issues_opened_7d": 2,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 30,
+      "last_push": ""
+    }
+  },
+  {
     "repo": "blader/humanizer",
     "name": "humanizer",
     "description": "Agent skill that removes signs of AI-generated writing from text",
@@ -428,45 +467,6 @@
       "stars_added_7d": 456,
       "issues_opened_7d": 30,
       "issues_closed_7d": 27,
-      "issue_comments": 0,
-      "commits_7d": 30,
-      "last_push": ""
-    }
-  },
-  {
-    "repo": "tt-a1i/archify",
-    "name": "archify",
-    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "description_zh": "把任何想法、方案或代码库变成可交互的图表或一页纸的答案：支持 10 种图表类型、架构诊断（Architecture Diagnosis）、故事视频（Story video）和 PR 走查（PR walkthrough）。这是一个 Agent Skill，适用于 Claude Code、Codex、Cursor 等工具。",
-    "description_en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "prompt": "请帮我安装 archify 这个 Skill：从 https://github.com/tt-a1i/archify 下载仓库文件，保存到 .claude/skills/archify/ 目录下（保留原有的目录结构，比如 SKILL.md 等文件），完成后告诉我安装了哪些文件、怎么使用。",
-    "tags": [
-      "agent-skills",
-      "ai-agents",
-      "architecture-diagram",
-      "claude-code",
-      "claude-skills",
-      "code-analysis",
-      "codex",
-      "coding-agents",
-      "deepseek-harness",
-      "developer-tools",
-      "diagrams",
-      "diagrams-as-code",
-      "dsh-plugin",
-      "flowchart",
-      "llm",
-      "mermaid",
-      "opencode",
-      "software-architecture",
-      "system-design",
-      "visualization"
-    ],
-    "metrics": {
-      "stars_total": 100165,
-      "stars_added_7d": 2316,
-      "issues_opened_7d": 2,
-      "issues_closed_7d": 0,
       "issue_comments": 0,
       "commits_7d": 30,
       "last_push": ""
@@ -551,41 +551,6 @@
     }
   },
   {
-    "repo": "elementalsouls/claude-bughunter",
-    "name": "Claude-BugHunter",
-    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-    "description_zh": "这是一个用于漏洞挖掘（bug hunting）和外部红队（red-team）工作的 Claude Code 技能包（skill bundle）：包含 88 个技能（skills）、17 个斜杠命令（slash commands）、681 条已公开披露报告（disclosed-report）的模式，覆盖 24 个核心漏洞类别（vulnerability classes），另外还附带企业身份（enterprise identity）和基础设施（infrastructure）攻击矩阵（attack matrices）。",
-    "description_en": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-    "prompt": "请从 GitHub 仓库 https://github.com/elementalsouls/claude-bughunter 下载这个 Claude Code 技能包（skill bundle），并安装到当前项目的 .claude/skills/claude-bughunter/ 目录。具体步骤：1) 用 git clone https://github.com/elementalsouls/claude-bughunter 克隆到临时目录（或直接下载仓库压缩包并解压）；2) 把仓库里的技能文件（skills、slash commands、patterns 等）复制到 .claude/skills/claude-bughunter/ 下，保持原有目录结构；3) 确认 .claude/skills/claude-bughunter/ 目录存在且内容完整；4) 告诉我安装结果和可用的技能/命令清单。不要假设我已经装过任何东西，请自行完成下载和安装。",
-    "tags": [
-      "ai-security",
-      "anthropic",
-      "application-security",
-      "bug-bounty",
-      "bugbounty",
-      "bugcrowd",
-      "claude",
-      "claude-code",
-      "claude-skills",
-      "ethical-hacking",
-      "hackerone",
-      "offensive-security",
-      "pentesting",
-      "red-team",
-      "security-tools",
-      "web-security"
-    ],
-    "metrics": {
-      "stars_total": 39999,
-      "stars_added_7d": 1695,
-      "issues_opened_7d": 8,
-      "issues_closed_7d": 8,
-      "issue_comments": 0,
-      "commits_7d": 23,
-      "last_push": ""
-    }
-  },
-  {
     "repo": "paperclipai/paperclip",
     "name": "paperclip",
     "description": "The open-source app everyone uses to manage agents at work",
@@ -621,6 +586,41 @@
       "issues_closed_7d": 0,
       "issue_comments": 0,
       "commits_7d": 30,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "elementalsouls/claude-bughunter",
+    "name": "Claude-BugHunter",
+    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "description_zh": "这是一个用于漏洞挖掘（bug hunting）和外部红队（red-team）工作的 Claude Code 技能包（skill bundle）：包含 88 个技能（skills）、17 个斜杠命令（slash commands）、681 条已公开披露报告（disclosed-report）的模式，覆盖 24 个核心漏洞类别（vulnerability classes），另外还附带企业身份（enterprise identity）和基础设施（infrastructure）攻击矩阵（attack matrices）。",
+    "description_en": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "prompt": "请从 GitHub 仓库 https://github.com/elementalsouls/claude-bughunter 下载这个 Claude Code 技能包（skill bundle），并安装到当前项目的 .claude/skills/claude-bughunter/ 目录。具体步骤：1) 用 git clone https://github.com/elementalsouls/claude-bughunter 克隆到临时目录（或直接下载仓库压缩包并解压）；2) 把仓库里的技能文件（skills、slash commands、patterns 等）复制到 .claude/skills/claude-bughunter/ 下，保持原有目录结构；3) 确认 .claude/skills/claude-bughunter/ 目录存在且内容完整；4) 告诉我安装结果和可用的技能/命令清单。不要假设我已经装过任何东西，请自行完成下载和安装。",
+    "tags": [
+      "ai-security",
+      "anthropic",
+      "application-security",
+      "bug-bounty",
+      "bugbounty",
+      "bugcrowd",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "ethical-hacking",
+      "hackerone",
+      "offensive-security",
+      "pentesting",
+      "red-team",
+      "security-tools",
+      "web-security"
+    ],
+    "metrics": {
+      "stars_total": 39999,
+      "stars_added_7d": 1695,
+      "issues_opened_7d": 8,
+      "issues_closed_7d": 8,
+      "issue_comments": 0,
+      "commits_7d": 23,
       "last_push": ""
     }
   },
@@ -664,45 +664,6 @@
     }
   },
   {
-    "repo": "kajisho5/ffmpeg-skill",
-    "name": "ffmpeg-skill",
-    "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-    "description_zh": "给编码 agent（coding agent）用的本地视频编辑器：包含 41 个 FFmpeg 工具，提供机器可读的契约（machine-readable contract）和 MCP server（模型上下文协议服务器），支持 Claude Code、Cursor 和 Codex。可做剪切、字幕（captions）、画面重构图（reframe）、响度（loudness）调整、各平台导出。全程本地运行，不上云，不需要 API key。",
-    "description_en": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-    "prompt": "请帮我安装 ffmpeg-skill 这个 Claude Code 技能。步骤：1) 从 GitHub 仓库 https://github.com/kajisho5/ffmpeg-skill 下载全部文件（可以用 git clone https://github.com/kajisho5/ffmpeg-skill 或直接下载 zip 解压）；2) 在当前项目的 .claude/skills/ffmpeg-skill/ 目录下创建技能目录（如果目录不存在就新建）；3) 把仓库里的技能文件（包括 SKILL.md 及配套脚本、配置等）复制到 .claude/skills/ffmpeg-skill/ 下；4) 检查依赖是否齐全（比如 ffmpeg 是否已安装），如有缺失请告诉我怎么装；5) 安装完成后确认目录结构和 SKILL.md 是否就位，并简要说明怎么使用。",
-    "tags": [
-      "agent-skills",
-      "ai-agents",
-      "audio-processing",
-      "captions",
-      "claude-code",
-      "codex",
-      "coding-agent",
-      "cursor",
-      "ffmpeg",
-      "gemini-cli-extension",
-      "loudness-normalization",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "python",
-      "subtitles",
-      "transcoding",
-      "video",
-      "video-editing",
-      "whisper"
-    ],
-    "metrics": {
-      "stars_total": 13690,
-      "stars_added_7d": 3246,
-      "issues_opened_7d": 15,
-      "issues_closed_7d": 4,
-      "issue_comments": 0,
-      "commits_7d": 30,
-      "last_push": ""
-    }
-  },
-  {
     "repo": "santifer/career-ops",
     "name": "career-ops",
     "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
@@ -742,27 +703,41 @@
     }
   },
   {
-    "repo": "snailsploit/claude-red",
-    "name": "Claude-Red",
-    "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-    "description_zh": "claude-red 是一个为 Claude skills 系统精选的进攻性安全技能库。每个技能都是一个结构化的 SKILL.md 文件，能让 Claude 掌握针对特定攻击面的专家级方法论——从 SQL 注入（SQLi）到 shellcode，从 EDR 绕过到漏洞利用开发。",
-    "description_en": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-    "prompt": "请从 https://github.com/snailsploit/claude-red 下载整个仓库，并将所有文件保存到 .claude/skills/claude-red/ 目录下，完成安装。",
+    "repo": "kajisho5/ffmpeg-skill",
+    "name": "ffmpeg-skill",
+    "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "description_zh": "给编码 agent（coding agent）用的本地视频编辑器：包含 41 个 FFmpeg 工具，提供机器可读的契约（machine-readable contract）和 MCP server（模型上下文协议服务器），支持 Claude Code、Cursor 和 Codex。可做剪切、字幕（captions）、画面重构图（reframe）、响度（loudness）调整、各平台导出。全程本地运行，不上云，不需要 API key。",
+    "description_en": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "prompt": "请帮我安装 ffmpeg-skill 这个 Claude Code 技能。步骤：1) 从 GitHub 仓库 https://github.com/kajisho5/ffmpeg-skill 下载全部文件（可以用 git clone https://github.com/kajisho5/ffmpeg-skill 或直接下载 zip 解压）；2) 在当前项目的 .claude/skills/ffmpeg-skill/ 目录下创建技能目录（如果目录不存在就新建）；3) 把仓库里的技能文件（包括 SKILL.md 及配套脚本、配置等）复制到 .claude/skills/ffmpeg-skill/ 下；4) 检查依赖是否齐全（比如 ffmpeg 是否已安装），如有缺失请告诉我怎么装；5) 安装完成后确认目录结构和 SKILL.md 是否就位，并简要说明怎么使用。",
     "tags": [
-      "claude-ai",
-      "claude-pt",
-      "claude-skills",
-      "redteam",
-      "redteam-tools",
-      "skills"
+      "agent-skills",
+      "ai-agents",
+      "audio-processing",
+      "captions",
+      "claude-code",
+      "codex",
+      "coding-agent",
+      "cursor",
+      "ffmpeg",
+      "gemini-cli-extension",
+      "loudness-normalization",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "subtitles",
+      "transcoding",
+      "video",
+      "video-editing",
+      "whisper"
     ],
     "metrics": {
-      "stars_total": 1362,
-      "stars_added_7d": 0,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
+      "stars_total": 13690,
+      "stars_added_7d": 3246,
+      "issues_opened_7d": 15,
+      "issues_closed_7d": 4,
       "issue_comments": 0,
-      "commits_7d": 0,
+      "commits_7d": 30,
       "last_push": ""
     }
   },
@@ -788,6 +763,55 @@
       "issues_closed_7d": 1,
       "issue_comments": 0,
       "commits_7d": 3,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "garrytan/gstack",
+    "name": "gstack",
+    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+    "description_zh": "让你放心上线 AI 写的代码：提供代码审查（review）、质量保证（QA）、危险命令防护（destructive-command guard），以及自带证据的 PR（pull request），适用于 Claude Code 和其他编程 agent。",
+    "description_en": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+    "prompt": "请帮我安装 gstack 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/garrytan/gstack 下载全部文件（可以用 git clone https://github.com/garrytan/gstack 或直接下载压缩包）；2) 在项目根目录创建 .claude/skills/gstack/ 目录；3) 把仓库里的文件复制到 .claude/skills/gstack/ 下，确保 SKILL.md 等文件放在该目录中；4) 安装完成后告诉我目录结构和怎么使用。如果本地没有 git，就用 curl 下载仓库的 zip 包再解压。",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "code-review",
+      "codex"
+    ],
+    "metrics": {
+      "stars_total": 143173,
+      "stars_added_7d": 657,
+      "issues_opened_7d": 1,
+      "issues_closed_7d": 1,
+      "issue_comments": 0,
+      "commits_7d": 30,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "snailsploit/claude-red",
+    "name": "Claude-Red",
+    "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+    "description_zh": "claude-red 是一个为 Claude skills 系统精选的进攻性安全技能库。每个技能都是一个结构化的 SKILL.md 文件，能让 Claude 掌握针对特定攻击面的专家级方法论——从 SQL 注入（SQLi）到 shellcode，从 EDR 绕过到漏洞利用开发。",
+    "description_en": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+    "prompt": "请从 https://github.com/snailsploit/claude-red 下载整个仓库，并将所有文件保存到 .claude/skills/claude-red/ 目录下，完成安装。",
+    "tags": [
+      "claude-ai",
+      "claude-pt",
+      "claude-skills",
+      "redteam",
+      "redteam-tools",
+      "skills"
+    ],
+    "metrics": {
+      "stars_total": 1362,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
       "last_push": ""
     }
   },
@@ -821,30 +845,6 @@
       "issues_closed_7d": 2,
       "issue_comments": 0,
       "commits_7d": 0,
-      "last_push": ""
-    }
-  },
-  {
-    "repo": "garrytan/gstack",
-    "name": "gstack",
-    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-    "description_zh": "让你放心上线 AI 写的代码：提供代码审查（review）、质量保证（QA）、危险命令防护（destructive-command guard），以及自带证据的 PR（pull request），适用于 Claude Code 和其他编程 agent。",
-    "description_en": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-    "prompt": "请帮我安装 gstack 这个 Claude Code Skill。步骤：1) 从 GitHub 仓库 https://github.com/garrytan/gstack 下载全部文件（可以用 git clone https://github.com/garrytan/gstack 或直接下载压缩包）；2) 在项目根目录创建 .claude/skills/gstack/ 目录；3) 把仓库里的文件复制到 .claude/skills/gstack/ 下，确保 SKILL.md 等文件放在该目录中；4) 安装完成后告诉我目录结构和怎么使用。如果本地没有 git，就用 curl 下载仓库的 zip 包再解压。",
-    "tags": [
-      "agent-skills",
-      "ai-agents",
-      "claude-code",
-      "code-review",
-      "codex"
-    ],
-    "metrics": {
-      "stars_total": 143173,
-      "stars_added_7d": 657,
-      "issues_opened_7d": 1,
-      "issues_closed_7d": 1,
-      "issue_comments": 0,
-      "commits_7d": 30,
       "last_push": ""
     }
   },
@@ -923,6 +923,45 @@
       "issues_closed_7d": 0,
       "issue_comments": 0,
       "commits_7d": 20,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "nexu-io/open-design",
+    "name": "open-design",
+    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+    "description_zh": "首个协作式 AI 设计智能体工作空间（Collaborative AI Design Agent Workspace）。本地优先（local-first）且开源。你可以和团队、AI 智能体一起制作动效（motion）、原型（prototype）、网站、应用、仪表盘（dashboard）、演示文稿、图片和视频。在同一个工作空间里分享作品、交换反馈、一起迭代。",
+    "description_en": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+    "prompt": "请帮我安装 open-design 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/nexu-io/open-design 下载该 Skill 的全部文件（如果仓库根目录有 SKILL.md 或 skill 定义文件，以它为准；也可以先克隆仓库到临时目录再复制）；2) 在项目里创建目录 .claude/skills/open-design/，把下载的文件放进去，保持原有目录结构；3) 确认 SKILL.md 等文件已就位，然后告诉我安装完成，并简要说明这个 Skill 能做什么、怎么触发使用。注意：不要假设我本地已经有这个仓库，请你自己去 https://github.com/nexu-io/open-design 获取。",
+    "tags": [
+      "agent-skills",
+      "ai-design",
+      "byok",
+      "claude-code-for-design",
+      "claude-design",
+      "codex-design",
+      "cursor-design",
+      "deepseek",
+      "deepseek-harness",
+      "design-systems",
+      "desktop-app",
+      "desktop-apps",
+      "dsh",
+      "dsh-plugin",
+      "figma-alternative",
+      "hermes-agent",
+      "local-first",
+      "prototyping",
+      "ui-generator",
+      "vibe-coding"
+    ],
+    "metrics": {
+      "stars_total": 102261,
+      "stars_added_7d": 1629,
+      "issues_opened_7d": 18,
+      "issues_closed_7d": 1,
+      "issue_comments": 0,
+      "commits_7d": 30,
       "last_push": ""
     }
   },
@@ -1181,45 +1220,6 @@
     }
   },
   {
-    "repo": "nexu-io/open-design",
-    "name": "open-design",
-    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-    "description_zh": "首个协作式 AI 设计智能体工作空间（Collaborative AI Design Agent Workspace）。本地优先（local-first）且开源。你可以和团队、AI 智能体一起制作动效（motion）、原型（prototype）、网站、应用、仪表盘（dashboard）、演示文稿、图片和视频。在同一个工作空间里分享作品、交换反馈、一起迭代。",
-    "description_en": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-    "prompt": "请帮我安装 open-design 这个 Skill。步骤：1) 从 GitHub 仓库 https://github.com/nexu-io/open-design 下载该 Skill 的全部文件（如果仓库根目录有 SKILL.md 或 skill 定义文件，以它为准；也可以先克隆仓库到临时目录再复制）；2) 在项目里创建目录 .claude/skills/open-design/，把下载的文件放进去，保持原有目录结构；3) 确认 SKILL.md 等文件已就位，然后告诉我安装完成，并简要说明这个 Skill 能做什么、怎么触发使用。注意：不要假设我本地已经有这个仓库，请你自己去 https://github.com/nexu-io/open-design 获取。",
-    "tags": [
-      "agent-skills",
-      "ai-design",
-      "byok",
-      "claude-code-for-design",
-      "claude-design",
-      "codex-design",
-      "cursor-design",
-      "deepseek",
-      "deepseek-harness",
-      "design-systems",
-      "desktop-app",
-      "desktop-apps",
-      "dsh",
-      "dsh-plugin",
-      "figma-alternative",
-      "hermes-agent",
-      "local-first",
-      "prototyping",
-      "ui-generator",
-      "vibe-coding"
-    ],
-    "metrics": {
-      "stars_total": 102261,
-      "stars_added_7d": 1629,
-      "issues_opened_7d": 18,
-      "issues_closed_7d": 1,
-      "issue_comments": 0,
-      "commits_7d": 30,
-      "last_push": ""
-    }
-  },
-  {
     "repo": "donchitos/claude-code-game-studios",
     "name": "Claude-Code-Game-Studios",
     "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
@@ -1247,34 +1247,6 @@
       "issues_closed_7d": 1,
       "issue_comments": 0,
       "commits_7d": 0,
-      "last_push": ""
-    }
-  },
-  {
-    "repo": "artemnovitckii/claude-animation-skills",
-    "name": "claude-animation-skills",
-    "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
-    "description_zh": "这个 Skill 包含 16 个 Claude Code 技能，不用任何素材就能做短视频（reels）动画，风格有 PS2、模拟人生（Sims）、Roblox、Anthropic、Vox、低多边形（low-poly）、我的世界（Minecraft）、Kurzgesagt 等等。你只要输入技能名和你的想法就行。",
-    "description_en": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
-    "prompt": "请帮我安装 claude-animation-skills 这个 Skill。请你自己去 GitHub 仓库 https://github.com/artemnovitckii/claude-animation-skills 下载全部文件，保存到当前项目的 .claude/skills/claude-animation-skills/ 目录下（如果目录不存在就创建）。下载完成后，确认 SKILL.md 等文件都已就位，并告诉我安装好了。不要假设我已经装过任何东西，全部由你完成。",
-    "tags": [
-      "animation",
-      "claude-code",
-      "claude-skills",
-      "hyperframes",
-      "low-poly",
-      "motion-graphics",
-      "reels",
-      "threejs",
-      "voxel"
-    ],
-    "metrics": {
-      "stars_total": 2711,
-      "stars_added_7d": 577,
-      "issues_opened_7d": 1,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 1,
       "last_push": ""
     }
   },
@@ -1353,6 +1325,34 @@
       "issues_closed_7d": 2,
       "issue_comments": 0,
       "commits_7d": 4,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "artemnovitckii/claude-animation-skills",
+    "name": "claude-animation-skills",
+    "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+    "description_zh": "这个 Skill 包含 16 个 Claude Code 技能，不用任何素材就能做短视频（reels）动画，风格有 PS2、模拟人生（Sims）、Roblox、Anthropic、Vox、低多边形（low-poly）、我的世界（Minecraft）、Kurzgesagt 等等。你只要输入技能名和你的想法就行。",
+    "description_en": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+    "prompt": "请帮我安装 claude-animation-skills 这个 Skill。请你自己去 GitHub 仓库 https://github.com/artemnovitckii/claude-animation-skills 下载全部文件，保存到当前项目的 .claude/skills/claude-animation-skills/ 目录下（如果目录不存在就创建）。下载完成后，确认 SKILL.md 等文件都已就位，并告诉我安装好了。不要假设我已经装过任何东西，全部由你完成。",
+    "tags": [
+      "animation",
+      "claude-code",
+      "claude-skills",
+      "hyperframes",
+      "low-poly",
+      "motion-graphics",
+      "reels",
+      "threejs",
+      "voxel"
+    ],
+    "metrics": {
+      "stars_total": 2711,
+      "stars_added_7d": 577,
+      "issues_opened_7d": 1,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 1,
       "last_push": ""
     }
   },
@@ -1509,6 +1509,45 @@
     }
   },
   {
+    "repo": "alchaincyf/nuwa-skill",
+    "name": "nuwa-skill",
+    "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
+    "description_zh": "你想蒸馏（distill）的下一个员工，何必是同事。可以蒸馏任何人的思维方式——心智模型（mental model）、决策启发式（decision heuristic）、表达 DNA。Distill how anyone thinks. 【使用场景】当你想把某个人的思考方式、决策逻辑和表达风格提炼成可复用的 AI 技能时使用，比如模仿某位专家的分析框架，或复刻某个角色的说话风格。",
+    "description_en": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
+    "prompt": "请帮我安装 nuwa-skill 这个 Claude Code 技能。步骤：1）从 GitHub 仓库 https://github.com/alchaincyf/nuwa-skill 下载全部文件（可以用 git clone https://github.com/alchaincyf/nuwa-skill.git 或直接抓取仓库内容）；2）在当前项目的 .claude/skills/nuwa-skill/ 目录下创建并保存这些文件，保持原有目录结构；3）安装完成后告诉我这个技能怎么用。如果 .claude/skills/ 目录不存在就先创建。",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "decision-making",
+      "deepseek-harness",
+      "dsh-plugin",
+      "gemini-cli",
+      "hermes-agent",
+      "huashu-skills",
+      "mental-models",
+      "nuwa-skill",
+      "openclaw",
+      "opencode",
+      "persona",
+      "prompt-engineering",
+      "skills"
+    ],
+    "metrics": {
+      "stars_total": 37768,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 2,
+      "last_push": ""
+    }
+  },
+  {
     "repo": "aaryan1524/visualize",
     "name": "Visualize",
     "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
@@ -1619,45 +1658,6 @@
     }
   },
   {
-    "repo": "alchaincyf/nuwa-skill",
-    "name": "nuwa-skill",
-    "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
-    "description_zh": "你想蒸馏（distill）的下一个员工，何必是同事。可以蒸馏任何人的思维方式——心智模型（mental model）、决策启发式（decision heuristic）、表达 DNA。Distill how anyone thinks. 【使用场景】当你想把某个人的思考方式、决策逻辑和表达风格提炼成可复用的 AI 技能时使用，比如模仿某位专家的分析框架，或复刻某个角色的说话风格。",
-    "description_en": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
-    "prompt": "请帮我安装 nuwa-skill 这个 Claude Code 技能。步骤：1）从 GitHub 仓库 https://github.com/alchaincyf/nuwa-skill 下载全部文件（可以用 git clone https://github.com/alchaincyf/nuwa-skill.git 或直接抓取仓库内容）；2）在当前项目的 .claude/skills/nuwa-skill/ 目录下创建并保存这些文件，保持原有目录结构；3）安装完成后告诉我这个技能怎么用。如果 .claude/skills/ 目录不存在就先创建。",
-    "tags": [
-      "agent-skills",
-      "ai-agents",
-      "claude-code",
-      "claude-code-skills",
-      "claude-skills",
-      "codex",
-      "cursor",
-      "decision-making",
-      "deepseek-harness",
-      "dsh-plugin",
-      "gemini-cli",
-      "hermes-agent",
-      "huashu-skills",
-      "mental-models",
-      "nuwa-skill",
-      "openclaw",
-      "opencode",
-      "persona",
-      "prompt-engineering",
-      "skills"
-    ],
-    "metrics": {
-      "stars_total": 37768,
-      "stars_added_7d": 0,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 2,
-      "last_push": ""
-    }
-  },
-  {
     "repo": "hesreallyhim/awesome-claude-code",
     "name": "awesome-claude-code",
     "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
@@ -1717,6 +1717,42 @@
       "issues_closed_7d": 0,
       "issue_comments": 0,
       "commits_7d": 0,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "composiohq/awesome-claude-skills",
+    "name": "awesome-claude-skills",
+    "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+    "description_zh": "一个精选的列表，包含优秀的 Claude Skills、资源和工具，用于定制 Claude AI 工作流。【使用场景】快速发现和安装各种 Claude Skills，扩展 Claude 的功能。",
+    "description_en": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+    "prompt": "请从 https://github.com/composiohq/awesome-claude-skills 下载该仓库，并将所有文件保存到 .claude/skills/awesome-claude-skills/ 目录下，完成安装。",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "antigravity",
+      "automation",
+      "claude",
+      "claude-code",
+      "codex",
+      "composio",
+      "cursor",
+      "developer-tools",
+      "gemini-cli",
+      "mcp",
+      "openai-codex",
+      "rube",
+      "saas",
+      "skill",
+      "workflow-automation"
+    ],
+    "metrics": {
+      "stars_total": 61535,
+      "stars_added_this_week": 0,
+      "issues_opened": 2,
+      "issues_closed": 0,
+      "issue_comments": 0,
+      "commits_this_week": 4,
       "last_push": ""
     }
   },
@@ -1957,42 +1993,6 @@
       "issues_closed_7d": 0,
       "issue_comments": 0,
       "commits_7d": 1,
-      "last_push": ""
-    }
-  },
-  {
-    "repo": "composiohq/awesome-claude-skills",
-    "name": "awesome-claude-skills",
-    "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
-    "description_zh": "一个精选的列表，包含优秀的 Claude Skills、资源和工具，用于定制 Claude AI 工作流。【使用场景】快速发现和安装各种 Claude Skills，扩展 Claude 的功能。",
-    "description_en": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
-    "prompt": "请从 https://github.com/composiohq/awesome-claude-skills 下载该仓库，并将所有文件保存到 .claude/skills/awesome-claude-skills/ 目录下，完成安装。",
-    "tags": [
-      "agent-skills",
-      "ai-agents",
-      "antigravity",
-      "automation",
-      "claude",
-      "claude-code",
-      "codex",
-      "composio",
-      "cursor",
-      "developer-tools",
-      "gemini-cli",
-      "mcp",
-      "openai-codex",
-      "rube",
-      "saas",
-      "skill",
-      "workflow-automation"
-    ],
-    "metrics": {
-      "stars_total": 61535,
-      "stars_added_this_week": 0,
-      "issues_opened": 2,
-      "issues_closed": 0,
-      "issue_comments": 0,
-      "commits_this_week": 4,
       "last_push": ""
     }
   },
@@ -3298,6 +3298,37 @@
     }
   },
   {
+    "repo": "voltagent/awesome-openclaw-skills",
+    "name": "awesome-openclaw-skills",
+    "description": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞",
+    "description_zh": "这个仓库从 ClawHub（OpenClaw 官方 skills 注册表）的 6,000 多个条目里精选出一批 OpenClaw skills，并按类别整理好了。🦞",
+    "description_en": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞",
+    "prompt": "请帮我安装 awesome-openclaw-skills 这个 skill：从 GitHub 仓库 https://github.com/voltagent/awesome-openclaw-skills 下载全部文件，保存到当前项目的 .claude/skills/awesome-openclaw-skills/ 目录下。如果目录不存在就先创建，下载完成后确认文件结构完整。",
+    "tags": [
+      "agent-skills",
+      "awesome",
+      "awesome-list",
+      "awesome-lists",
+      "clawd",
+      "clawdbot",
+      "clawdbot-skill",
+      "clawdhub",
+      "moltbot",
+      "moltbot-skills",
+      "openclaw",
+      "openclaw-skills"
+    ],
+    "metrics": {
+      "stars_total": 54385,
+      "stars_added_7d": 117,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 2,
+      "last_push": ""
+    }
+  },
+  {
     "repo": "shinyobjectz/raea",
     "name": "raea",
     "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
@@ -3454,37 +3485,6 @@
       "issues_closed_7d": 7,
       "issue_comments": 0,
       "commits_7d": 6,
-      "last_push": ""
-    }
-  },
-  {
-    "repo": "voltagent/awesome-openclaw-skills",
-    "name": "awesome-openclaw-skills",
-    "description": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞",
-    "description_zh": "这个仓库从 ClawHub（OpenClaw 官方 skills 注册表）的 6,000 多个条目里精选出一批 OpenClaw skills，并按类别整理好了。🦞",
-    "description_en": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞",
-    "prompt": "请帮我安装 awesome-openclaw-skills 这个 skill：从 GitHub 仓库 https://github.com/voltagent/awesome-openclaw-skills 下载全部文件，保存到当前项目的 .claude/skills/awesome-openclaw-skills/ 目录下。如果目录不存在就先创建，下载完成后确认文件结构完整。",
-    "tags": [
-      "agent-skills",
-      "awesome",
-      "awesome-list",
-      "awesome-lists",
-      "clawd",
-      "clawdbot",
-      "clawdbot-skill",
-      "clawdhub",
-      "moltbot",
-      "moltbot-skills",
-      "openclaw",
-      "openclaw-skills"
-    ],
-    "metrics": {
-      "stars_total": 54385,
-      "stars_added_7d": 117,
-      "issues_opened_7d": 0,
-      "issues_closed_7d": 0,
-      "issue_comments": 0,
-      "commits_7d": 2,
       "last_push": ""
     }
   },
@@ -22135,6 +22135,41 @@
     }
   },
   {
+    "repo": "abdelaalimouid/tellgis",
+    "name": "tellgis",
+    "description": "Ask for the map. Get one you can trust. An AI agent does your QGIS work from a plain request and checks it for silent mistakes. Claude Code, Codex.",
+    "description_zh": "要地图，就给你一张靠得住的地图。AI agent（智能体）根据一句普通请求完成你的 QGIS 工作，并检查其中不易察觉的错误。支持 Claude Code、Codex。",
+    "description_en": "Ask for the map. Get one you can trust. An AI agent does your QGIS work from a plain request and checks it for silent mistakes. Claude Code, Codex.",
+    "prompt": "请帮我安装 tellgis 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/abdelaalimouid/tellgis 下载该仓库的文件，保存到当前项目的 .claude/skills/tellgis/ 目录下（如果目录不存在就创建）。安装完成后，确认 SKILL.md 等文件已就位，并告诉我安装结果。",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "earth-observation",
+      "geoai",
+      "geospatial",
+      "gis",
+      "landsat",
+      "ndvi",
+      "pyqgis",
+      "qgis",
+      "remote-sensing",
+      "sentinel-2"
+    ],
+    "metrics": {
+      "stars_total": 69,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 11,
+      "last_push": ""
+    }
+  },
+  {
     "repo": "wwwzhouhui/skills_collection",
     "name": "skills_collection",
     "description": "本项目是个人开发的 Claude Code Skills 集合，提供实用的技能工具，助力提升开发效率和内容创作。  分享一些好用的 Claude Code Skills，自用、学习两相宜，适用于 Claude Code v2.0 及以上版本。",
@@ -22603,6 +22638,69 @@
     }
   },
   {
+    "repo": "muyang520/muprobe-agent",
+    "name": "MuProbe-Agent",
+    "description": "MuProbe Agent — AI-Native Mobile Reverse Engineering Workbench for macOS, Windows & Linux (60FPS iOS/Android Mirroring, Go MITM Proxy, 18 AI Clients Hub, Codec & Runnable cURL Sandbox, 10 Mobile RE Skills) | AI 真机同屏移动逆向工作台",
+    "description_zh": "MuProbe Agent 是一个 AI 原生的移动端逆向工程工作台，支持 macOS、Windows 和 Linux。它提供 60FPS 的 iOS/Android 真机同屏镜像、Go 语言实现的 MITM 代理、可接入 18 个 AI 客户端的中心、编解码与可运行 cURL 沙箱，以及 10 个移动逆向技能。简单说，就是把真机投屏、抓包、AI 辅助和逆向工具打包在一起的工作台。",
+    "description_en": "MuProbe Agent — AI-Native Mobile Reverse Engineering Workbench for macOS, Windows & Linux (60FPS iOS/Android Mirroring, Go MITM Proxy, 18 AI Clients Hub, Codec & Runnable cURL Sandbox, 10 Mobile RE Skills) | AI 真机同屏移动逆向工作台",
+    "prompt": "请帮我安装 MuProbe-Agent 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/muyang520/muprobe-agent 下载全部文件，并保存到当前项目的 .claude/skills/muprobe-agent/ 目录下。如果该目录不存在，请先创建。下载完成后，请确认目录结构完整，并告诉我安装结果。",
+    "tags": [
+      "agent-skills",
+      "ai-agent",
+      "android-reverse-engineering",
+      "claude-code",
+      "claude-skills",
+      "cyberchef",
+      "flutter",
+      "frida",
+      "ida-pro",
+      "ios-reverse-engineering",
+      "jadx",
+      "mcp",
+      "mcp-server",
+      "mitm",
+      "mitmproxy",
+      "mobile-security",
+      "model-context-protocol",
+      "reverse-engineering",
+      "scrcpy",
+      "unidbg"
+    ],
+    "metrics": {
+      "stars_total": 64,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 2,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 3,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "adaptyteam/paywall-expert",
+    "name": "paywall-expert",
+    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "description_zh": "这个 Claude Code skill 用来做付费墙（paywall）和定价决策：该上线、先等等，还是回滚，并且把背后的钱算清楚。",
+    "description_en": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "prompt": "请帮我安装 paywall-expert 这个 Claude Code skill。去 GitHub 仓库 https://github.com/adaptyteam/paywall-expert 下载它的文件，保存到 .claude/skills/paywall-expert/ 目录下，完成后告诉我装好了。",
+    "tags": [
+      "claude-code",
+      "claude-skills",
+      "paywall",
+      "pricing",
+      "subscriptions"
+    ],
+    "metrics": {
+      "stars_total": 1140,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 2,
+      "last_push": ""
+    }
+  },
+  {
     "repo": "dagoste/squadra",
     "name": "squadra",
     "description": "Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code and forecast work. Track progress, decisions and evidence in a bilingual local dashboard, with MCP plugins. Browse skills and verified security audits.",
@@ -22638,6 +22736,45 @@
       "issues_closed_7d": 0,
       "issue_comments": 0,
       "commits_7d": 30,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "jackywxsz/motioncool",
+    "name": "motioncool",
+    "description": "Art-driven, IP-ready motion graphics Agent Skill — 11 art styles (3 free open-source), local watermark-free MP4s. Works with DeepSeek, Claude, Gemini & ChatGPT.",
+    "description_zh": "一个由艺术驱动的、可直接用于 IP 的动效图形 Agent Skill（智能体技能）——内置 11 种艺术风格（其中 3 种为免费开源），可本地生成无水印 MP4 视频。兼容 DeepSeek、Claude、Gemini 和 ChatGPT。",
+    "description_en": "Art-driven, IP-ready motion graphics Agent Skill — 11 art styles (3 free open-source), local watermark-free MP4s. Works with DeepSeek, Claude, Gemini & ChatGPT.",
+    "prompt": "请帮我安装 motioncool 这个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/jackywxsz/motioncool 下载全部文件，并保存到当前项目的 .claude/skills/motioncool/ 目录下（如果目录不存在就创建）。下载完成后，请检查目录结构是否完整，并告诉我安装结果。不要假设我已经装过任何东西，所有步骤都由你自动完成。",
+    "tags": [
+      "agent-skill",
+      "ai-video",
+      "animation",
+      "chinese",
+      "claude-code",
+      "claude-code-skill",
+      "codex",
+      "content-creation",
+      "cursor",
+      "deepseek",
+      "explainer-video",
+      "motion-design",
+      "motion-graphics",
+      "motioncool",
+      "product-video",
+      "programmatic-video",
+      "promo-video",
+      "remotion",
+      "talking-head",
+      "vibe-motion"
+    ],
+    "metrics": {
+      "stars_total": 258,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 2,
       "last_push": ""
     }
   },
@@ -22722,6 +22859,43 @@
     ],
     "metrics": {
       "stars_total": 62,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 2,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "quangpl/browser-extension-skills",
+    "name": "browser-extension-skills",
+    "description": "Chrome extension development skills for AI coding agents (Claude Code, Codex, Cursor): Manifest V3, WXT, CRXJS, MV2 to MV3 migration, security audit, testing and Chrome Web Store publishing.",
+    "description_zh": "面向 AI 编程代理（Claude Code、Codex、Cursor）的 Chrome 扩展开发技能：Manifest V3、WXT、CRXJS、MV2 到 MV3 迁移、安全审计、测试以及 Chrome Web Store 发布。",
+    "description_en": "Chrome extension development skills for AI coding agents (Claude Code, Codex, Cursor): Manifest V3, WXT, CRXJS, MV2 to MV3 migration, security audit, testing and Chrome Web Store publishing.",
+    "prompt": "请帮我安装 browser-extension-skills 这个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/quangpl/browser-extension-skills 下载所需文件，并保存到 .claude/skills/browser-extension-skills/ 目录下完成安装。不要假设我已经装好了，请直接执行下载和安装步骤。",
+    "tags": [
+      "agent",
+      "agent-skills",
+      "ai-agents",
+      "browser-extension",
+      "chrome-extension",
+      "chrome-extension-development",
+      "chrome-extensions",
+      "chrome-web-store",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "coding",
+      "crxjs",
+      "cursor",
+      "manifest-v3",
+      "skills",
+      "wxt"
+    ],
+    "metrics": {
+      "stars_total": 69,
       "stars_added_7d": 0,
       "issues_opened_7d": 0,
       "issues_closed_7d": 0,
@@ -28011,6 +28185,31 @@
     ],
     "metrics": {
       "stars_total": 57,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "matteoikarieth96/cartoon-shorts-skill",
+    "name": "cartoon-shorts-skill",
+    "description": "Claude Code skill: interview-first animated cartoon shorts (9:16) for YouTube Shorts, TikTok and Reels, rendered locally with SVG, headless Chrome and ffmpeg",
+    "description_zh": "Claude Code 技能（Skill）：先访谈再动手的动画卡通短视频（9:16 竖屏），适用于 YouTube Shorts、TikTok 和 Reels，用 SVG、无头 Chrome（headless Chrome）和 ffmpeg 在本地渲染。",
+    "description_en": "Claude Code skill: interview-first animated cartoon shorts (9:16) for YouTube Shorts, TikTok and Reels, rendered locally with SVG, headless Chrome and ffmpeg",
+    "prompt": "请帮我安装一个 Claude Code 技能（Skill）。请你自己去 GitHub 仓库 https://github.com/matteoikarieth96/cartoon-shorts-skill 下载全部文件，并保存到 .claude/skills/cartoon-shorts-skill/ 目录下完成安装。不要假设我已经装过任何东西，请直接克隆或下载该仓库内容，确认目录结构正确（SKILL.md 等文件都在 .claude/skills/cartoon-shorts-skill/ 下），安装完成后告诉我怎么用。",
+    "tags": [
+      "agent-skills",
+      "animation",
+      "claude-code",
+      "claude-skills",
+      "tiktok",
+      "youtube-shorts"
+    ],
+    "metrics": {
+      "stars_total": 56,
       "stars_added_7d": 0,
       "issues_opened_7d": 0,
       "issues_closed_7d": 0,

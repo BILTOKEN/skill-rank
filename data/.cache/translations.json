@@ -5684,10 +5684,10 @@
     "backTranslationDiff": 0
   },
   "sickn33/antigravity-awesome-skills": {
-    "sourceHash": "560eaa0c3cca75e1",
-    "chineseDescription": "3,925+ 个可复用的 AI agent skills（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件。",
-    "prompt": "请从 GitHub 仓库 https://github.com/sickn33/antigravity-awesome-skills 下载这个 skill 的全部文件，并保存到 .claude/skills/antigravity-awesome-skills/ 目录下完成安装。下载后请确认目录结构和关键文件（如 SKILL.md）已就位，并告诉我安装结果。",
-    "translatedAt": "2026-12-24T06:45:21.921Z",
+    "sourceHash": "76cfd0792f658889",
+    "chineseDescription": "3,946+ 个可复用的 AI agent skills（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件三种接入方式。",
+    "prompt": "请帮我安装 agentic-awesome-skills 这个 skill。请你自己去 GitHub 仓库 https://github.com/sickn33/antigravity-awesome-skills 下载相关文件，并保存到 .claude/skills/antigravity-awesome-skills/ 目录下完成安装。不要假设我已经装好了，请自行完成下载和目录创建。安装完成后告诉我装了什么、怎么用。",
+    "translatedAt": "2026-12-25T06:28:25.049Z",
     "backTranslationDiff": 0.8095238095238095
   },
   "iofficeai/aionui": {
@@ -7854,10 +7854,10 @@
     "backTranslationDiff": 0.2222222222222222
   },
   "sickn33/agentic-awesome-skills": {
-    "sourceHash": "560eaa0c3cca75e1",
-    "chineseDescription": "3,925+ 个可复用的 AI agent skill（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件。",
-    "prompt": "请帮我安装 agentic-awesome-skills 这个 skill。请你自己去 GitHub 仓库 https://github.com/sickn33/agentic-awesome-skills 下载文件，并保存到 .claude/skills/agentic-awesome-skills/ 目录下完成安装。不要假设我已经装好了，你需要自己完成下载和安装。",
-    "translatedAt": "2026-12-24T06:45:18.017Z",
+    "sourceHash": "76cfd0792f658889",
+    "chineseDescription": "3,946+ 个可复用的 AI agent skills（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件。",
+    "prompt": "请帮我安装 agentic-awesome-skills 这个 Claude Code skill。请你自己去 GitHub 仓库 https://github.com/sickn33/agentic-awesome-skills 下载所需文件，并保存到 .claude/skills/agentic-awesome-skills/ 目录中完成安装。不要假设我已经装好了，请自行下载并配置好。",
+    "translatedAt": "2026-12-25T06:28:21.941Z",
     "backTranslationDiff": 0.8095238095238095
   },
   "nulightjens/humanizer-stack": {
@@ -10890,5 +10890,47 @@
     "prompt": "请帮我安装一个 Claude Code 技能。去 GitHub 仓库 https://github.com/yangchenghan2515/paper-snowball-no-s2 下载全部文件，保存到 .claude/skills/paper-snowball-no-s2/ 目录下，完成后告诉我安装好了。",
     "translatedAt": "2026-12-24T06:46:34.594Z",
     "backTranslationDiff": 0.24
+  },
+  "abdelaalimouid/tellgis": {
+    "sourceHash": "68e89e51abf81539",
+    "chineseDescription": "要地图，就给你一张靠得住的地图。AI agent（智能体）根据一句普通请求完成你的 QGIS 工作，并检查其中不易察觉的错误。支持 Claude Code、Codex。",
+    "prompt": "请帮我安装 tellgis 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/abdelaalimouid/tellgis 下载该仓库的文件，保存到当前项目的 .claude/skills/tellgis/ 目录下（如果目录不存在就创建）。安装完成后，确认 SKILL.md 等文件已就位，并告诉我安装结果。",
+    "translatedAt": "2026-12-25T06:28:28.450Z",
+    "backTranslationDiff": 0.875
+  },
+  "muyang520/muprobe-agent": {
+    "sourceHash": "a1b3aae84fefa5f0",
+    "chineseDescription": "MuProbe Agent 是一个 AI 原生的移动端逆向工程工作台，支持 macOS、Windows 和 Linux。它提供 60FPS 的 iOS/Android 真机同屏镜像、Go 语言实现的 MITM 代理、可接入 18 个 AI 客户端的中心、编解码与可运行 cURL 沙箱，以及 10 个移动逆向技能。简单说，就是把真机投屏、抓包、AI 辅助和逆向工具打包在一起的工作台。",
+    "prompt": "请帮我安装 MuProbe-Agent 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/muyang520/muprobe-agent 下载全部文件，并保存到当前项目的 .claude/skills/muprobe-agent/ 目录下。如果该目录不存在，请先创建。下载完成后，请确认目录结构完整，并告诉我安装结果。",
+    "translatedAt": "2026-12-25T06:28:32.111Z",
+    "backTranslationDiff": 0.782608695652174
+  },
+  "adaptyteam/paywall-expert": {
+    "sourceHash": "948457be65967748",
+    "chineseDescription": "这个 Claude Code skill 用来做付费墙（paywall）和定价决策：该上线、先等等，还是回滚，并且把背后的钱算清楚。",
+    "prompt": "请帮我安装 paywall-expert 这个 Claude Code skill。去 GitHub 仓库 https://github.com/adaptyteam/paywall-expert 下载它的文件，保存到 .claude/skills/paywall-expert/ 目录下，完成后告诉我装好了。",
+    "translatedAt": "2026-12-25T06:28:34.925Z",
+    "backTranslationDiff": 0.7692307692307692
+  },
+  "jackywxsz/motioncool": {
+    "sourceHash": "eb41bb6029a7ebb1",
+    "chineseDescription": "一个由艺术驱动的、可直接用于 IP 的动效图形 Agent Skill（智能体技能）——内置 11 种艺术风格（其中 3 种为免费开源），可本地生成无水印 MP4 视频。兼容 DeepSeek、Claude、Gemini 和 ChatGPT。",
+    "prompt": "请帮我安装 motioncool 这个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/jackywxsz/motioncool 下载全部文件，并保存到当前项目的 .claude/skills/motioncool/ 目录下（如果目录不存在就创建）。下载完成后，请检查目录结构是否完整，并告诉我安装结果。不要假设我已经装过任何东西，所有步骤都由你自动完成。",
+    "translatedAt": "2026-12-25T06:28:38.582Z",
+    "backTranslationDiff": 0.9444444444444444
+  },
+  "quangpl/browser-extension-skills": {
+    "sourceHash": "cd234f6c21bdf2c6",
+    "chineseDescription": "面向 AI 编程代理（Claude Code、Codex、Cursor）的 Chrome 扩展开发技能：Manifest V3、WXT、CRXJS、MV2 到 MV3 迁移、安全审计、测试以及 Chrome Web Store 发布。",
+    "prompt": "请帮我安装 browser-extension-skills 这个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/quangpl/browser-extension-skills 下载所需文件，并保存到 .claude/skills/browser-extension-skills/ 目录下完成安装。不要假设我已经装好了，请直接执行下载和安装步骤。",
+    "translatedAt": "2026-12-25T06:28:41.586Z",
+    "backTranslationDiff": 0.7894736842105263
+  },
+  "matteoikarieth96/cartoon-shorts-skill": {
+    "sourceHash": "704846a9bc0ad883",
+    "chineseDescription": "Claude Code 技能（Skill）：先访谈再动手的动画卡通短视频（9:16 竖屏），适用于 YouTube Shorts、TikTok 和 Reels，用 SVG、无头 Chrome（headless Chrome）和 ffmpeg 在本地渲染。",
+    "prompt": "请帮我安装一个 Claude Code 技能（Skill）。请你自己去 GitHub 仓库 https://github.com/matteoikarieth96/cartoon-shorts-skill 下载全部文件，并保存到 .claude/skills/cartoon-shorts-skill/ 目录下完成安装。不要假设我已经装过任何东西，请直接克隆或下载该仓库内容，确认目录结构正确（SKILL.md 等文件都在 .claude/skills/cartoon-shorts-skill/ 下），安装完成后告诉我怎么用。",
+    "translatedAt": "2026-12-25T06:28:46.311Z",
+    "backTranslationDiff": 0.8421052631578947
   }
 }
