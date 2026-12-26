@@ -9303,11 +9303,11 @@
     "backTranslationDiff": 0.3529411764705882
   },
   "threerocks/article2media": {
-    "sourceHash": "52a6b22543f9d9c5",
-    "chineseDescription": "这个开源 Skill（技能）能把一篇文章或一条视频（抖音、B 站、YouTube，先把视频转成逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频。支持 21 套主题，自带自动验收，零 npm 依赖，适用于 Claude Code / Codex。",
-    "prompt": "请帮我安装 article2media 这个 Skill。请你自己去 GitHub 仓库 https://github.com/threerocks/article2media 下载全部文件，保存到当前项目的 .claude/skills/article2media/ 目录下（如果目录不存在就创建）。安装完成后，检查一下 SKILL.md 等文件是否齐全，然后告诉我怎么用。注意：不要假设我已经提前下载好了，所有文件都请你从 https://github.com/threerocks/article2media 获取。",
-    "translatedAt": "2026-11-10T07:49:42.211Z",
-    "backTranslationDiff": 0.75
+    "sourceHash": "f5390bfb3c5ac56a",
+    "chineseDescription": "把一篇文章或一条视频，做成手机长图、X 长图、知识卡片和图文海报的 Claude Code / Codex Skill。",
+    "prompt": "请帮我安装 article2media 这个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/threerocks/article2media 下载全部文件，并保存到 .claude/skills/article2media/ 目录下完成安装。安装完成后，请确认目录结构和 SKILL.md 是否存在，并告诉我安装结果。不要假设我已经克隆过仓库，请直接自己下载。",
+    "translatedAt": "2026-12-26T06:36:33.429Z",
+    "backTranslationDiff": 0.33333333333333337
   },
   "vibha-ramprakash/claude-video-effects": {
     "sourceHash": "e69f721c31416654",
@@ -9527,11 +9527,11 @@
     "backTranslationDiff": 0.2777777777777778
   },
   "kajisho5/ffmpeg-skill": {
-    "sourceHash": "de0bc19674316c09",
-    "chineseDescription": "给编码 agent（coding agent）用的本地视频编辑器：包含 41 个 FFmpeg 工具，提供机器可读的契约（machine-readable contract）和 MCP server（模型上下文协议服务器），支持 Claude Code、Cursor 和 Codex。可做剪切、字幕（captions）、画面重构图（reframe）、响度（loudness）调整、各平台导出。全程本地运行，不上云，不需要 API key。",
-    "prompt": "请帮我安装 ffmpeg-skill 这个 Claude Code 技能。步骤：1) 从 GitHub 仓库 https://github.com/kajisho5/ffmpeg-skill 下载全部文件（可以用 git clone https://github.com/kajisho5/ffmpeg-skill 或直接下载 zip 解压）；2) 在当前项目的 .claude/skills/ffmpeg-skill/ 目录下创建技能目录（如果目录不存在就新建）；3) 把仓库里的技能文件（包括 SKILL.md 及配套脚本、配置等）复制到 .claude/skills/ffmpeg-skill/ 下；4) 检查依赖是否齐全（比如 ffmpeg 是否已安装），如有缺失请告诉我怎么装；5) 安装完成后确认目录结构和 SKILL.md 是否就位，并简要说明怎么使用。",
-    "translatedAt": "2026-12-02T22:05:53.747Z",
-    "backTranslationDiff": 0.4347826086956522
+    "sourceHash": "9a0d0d93e7741e0f",
+    "chineseDescription": "给 AI agent（智能体）用的视频剪辑工具：你只要说清楚想改什么，它就在你本机用 FFmpeg（命令行视频处理工具）一次调用完成，并检查生成的文件。支持加字幕、转竖屏、去掉停顿、调整响度。适用于 Claude Code、Cursor 和 Codex。全程本地运行，不用云服务，也不用 API key（接口密钥）。",
+    "prompt": "请帮我安装 ffmpeg-skill 这个 Claude Code Skill（技能）。请你自己去 GitHub 仓库 https://github.com/kajisho5/ffmpeg-skill 下载全部文件，保存到当前项目的 .claude/skills/ffmpeg-skill/ 目录下（如果目录不存在就创建）。下载完成后，请检查目录结构是否完整，确认 SKILL.md 等文件都在正确位置，并告诉我安装结果。不要假设我已经装过任何东西，全部由你自行完成。",
+    "translatedAt": "2026-12-26T06:36:20.446Z",
+    "backTranslationDiff": 0.4
   },
   "erkamyaman/unslopovich": {
     "sourceHash": "455a7fa794256228",
@@ -9751,11 +9751,11 @@
     "backTranslationDiff": 0.36363636363636365
   },
   "frendysanusi/agent-pentest-skills": {
-    "sourceHash": "9e2332d9bb3a0b85",
-    "chineseDescription": "基于 AI 的 Web 应用渗透测试技能（penetration testing skills），配合 Claude Code 使用。简单说，就是让 Claude Code 帮你做 Web 应用的渗透测试，用 AI 来驱动整个测试流程。",
-    "prompt": "帮我安装一个 Claude Code 技能：agent-pentest-skills。请你去 GitHub 仓库 https://github.com/frendysanusi/agent-pentest-skills 下载这个仓库的所有文件，保存到当前项目的 .claude/skills/agent-pentest-skills/ 目录下（如果目录不存在就先创建）。下载完成后，确认一下目录结构是否正确，然后告诉我安装好了，以及这个技能怎么用。",
-    "translatedAt": "2026-11-25T08:59:58.178Z",
-    "backTranslationDiff": 0.25
+    "sourceHash": "4832d372feb57be3",
+    "chineseDescription": "基于 AI Agent（Claude Code、Codex、DeepSeek、Qwen）的 Web 应用渗透测试技能（penetration testing skills）。",
+    "prompt": "请帮我安装一个 Claude Code Skill。请访问 GitHub 仓库 https://github.com/frendysanusi/agent-pentest-skills ，下载其中的技能文件，并保存到 .claude/skills/agent-pentest-skills/ 目录下完成安装。安装完成后，请确认文件已正确放置，并告诉我如何使用这个技能。",
+    "translatedAt": "2026-12-26T06:36:46.107Z",
+    "backTranslationDiff": 0.8333333333333334
   },
   "matinsizen/ai-3d-animator-skill": {
     "sourceHash": "152e11df4b02ab93",
@@ -9807,11 +9807,11 @@
     "backTranslationDiff": 0.33333333333333337
   },
   "mjmirza/app-store-compliance": {
-    "sourceHash": "572f44a05a7ddd50",
-    "chineseDescription": "帮你避开 App Store 和 Google Play 常见的审核拒绝。提供开放的操作手册（playbook）和提交前检查（pre-submission guard），收录了 128 个有据可查的拒绝案例及修复方法，包含隐私清单（privacy manifest）和 Data safety 检查，跟踪 117 个合规截止日期（EU AI Act、DSA、COPPA、年龄相关法律），并附带一个给 AI 编程代理（AI coding agents）用的 skill。",
-    "prompt": "请帮我安装 app-store-compliance 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/mjmirza/app-store-compliance 下载全部文件，保存到 .claude/skills/app-store-compliance/ 目录下，完成安装。如果目录不存在就先创建，安装完后告诉我装了哪些文件、怎么用。",
-    "translatedAt": "2026-11-29T07:56:57.655Z",
-    "backTranslationDiff": 0.10344827586206895
+    "sourceHash": "7b931a21bd5567ae",
+    "chineseDescription": "帮你避开 App Store 和 Google Play 常见的审核被拒问题。这是一个开放的操作手册（playbook）和提交前检查工具（guard），包含 128 个有记录的拒绝模式（rejection patterns）及修复方法、隐私清单（privacy manifest）和 Data safety 检查、122 个跟踪中的截止日期（EU AI Act、DSA、COPPA、年龄相关法律），还附带一个给 AI 编程代理（AI coding agents）用的 skill。",
+    "prompt": "请从 GitHub 仓库 https://github.com/mjmirza/app-store-compliance 下载这个 skill 的全部文件，保存到当前项目的 .claude/skills/app-store-compliance/ 目录下完成安装。先克隆或下载仓库内容，确认目录结构正确（包含 SKILL.md 等文件），如果目标目录已存在就先备份或覆盖。安装完成后告诉我装了哪些文件、怎么用。",
+    "translatedAt": "2026-12-26T06:36:24.941Z",
+    "backTranslationDiff": 0.7586206896551724
   },
   "innei/artideck": {
     "sourceHash": "bc9d921eb7bc2ed6",
@@ -10451,11 +10451,11 @@
     "backTranslationDiff": 0.24
   },
   "mcncarl/yichen-skills": {
-    "sourceHash": "7b95c382e777adb4",
-    "chineseDescription": "yichen-skills 包含 9 个 skill 和 1 个 Codex plugin（插件），用于处理微信、企业微信（WeCom）和 QQ 数据，以及微信公众号文章、归档、转录（transcription）和发布。适用于 Claude Code、Codex 及兼容的 agent（智能体）。仅供个人非商业使用。",
-    "prompt": "请帮我安装 yichen-skills：从 GitHub 仓库 https://github.com/mcncarl/yichen-skills 下载全部文件，保存到 .claude/skills/yichen-skills/ 目录下，完成后确认目录结构和 SKILL.md 文件是否就位。",
-    "translatedAt": "2026-12-24T06:45:25.993Z",
-    "backTranslationDiff": 0.8888888888888888
+    "sourceHash": "1cac64bd5396def4",
+    "chineseDescription": "yichen-skills 是一套包含 9 个 skill 和一个 Codex 插件（plugin）的工具集，支持导出微信公众号文章、抖音和小红书的收藏内容，以及把音视频转成文字，还能处理微信、企业微信（WeCom）和 QQ 的数据，并完成归档和发布。适用于 Claude Code 和 Codex，个人非商业使用免费。",
+    "prompt": "请帮我安装 yichen-skills。请你自己去 GitHub 仓库 https://github.com/mcncarl/yichen-skills 下载全部文件，保存到当前项目的 .claude/skills/yichen-skills/ 目录下完成安装。不要假设我已经装过任何东西，下载完成后请确认目录结构和 SKILL.md 等关键文件是否齐全，并告诉我安装结果。",
+    "translatedAt": "2026-12-26T06:36:28.781Z",
+    "backTranslationDiff": 0.8333333333333334
   },
   "syphodev-yt/roblox-ai-skills": {
     "sourceHash": "8411667239c35c6a",
@@ -10521,11 +10521,11 @@
     "backTranslationDiff": 0.3529411764705882
   },
   "liyupi/vibefather": {
-    "sourceHash": "4a59997855a36681",
-    "chineseDescription": "给 AI 编程代理（AI coding agent）用的 Vibe coding 网站模板库：它包含一个 Agent Skill、一个远程 MCP server（模型上下文协议服务器）和一个 CLI（命令行工具），支持 Claude Code、Codex、Cursor、Copilot 和 Gemini CLI。库里有 850+ 个原创模板，每个模板都带在线 demo（演示）、可直接复用的 prompt（提示词）和 DESIGN.md。你可以用它搭建落地页、SaaS 站点、作品集、商店、仪表盘和 3D 网站。关键词：AI 建站、网站模板、MCP。",
-    "prompt": "请从 GitHub 仓库 https://github.com/liyupi/vibefather 下载 vibefather 这个 Agent Skill，并把它安装到当前项目的 .claude/skills/vibefather/ 目录下。具体步骤：1）用 git clone https://github.com/liyupi/vibefather 克隆仓库到临时目录（如果 git 不可用，就用 curl 下载仓库压缩包并解压）；2）把仓库里的 Skill 相关文件（包括 SKILL.md 等）复制到 .claude/skills/vibefather/；3）确认目录结构正确、SKILL.md 存在；4）告诉我安装结果和这个 Skill 的用法。不要假设我已经装过任何东西，请你自己完成下载和安装。",
-    "translatedAt": "2026-12-24T06:45:35.933Z",
-    "backTranslationDiff": 0.7941176470588236
+    "sourceHash": "2aae6c6cf5371519",
+    "chineseDescription": "面向 AI 编程代理（AI coding agents）的 Vibe coding 网站模板库：包含一个 Agent Skill、一个远程 MCP server（模型上下文协议服务器）和一个 CLI（命令行工具），支持 Claude Code、Codex、Cursor、Copilot 和 Gemini CLI。提供 890+ 个原创模板，每个模板都附带在线演示（live demo）、可直接使用的完整 prompt 和 DESIGN.md。可用来搭建落地页（landing page）、SaaS 网站、作品集（portfolio）、电商店铺、数据看板（dashboard）和 3D 网站。关键词：AI 建站 · 网站模板 · MCP。",
+    "prompt": "请帮我安装 vibefather 这个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/liyupi/vibefather 下载该仓库的文件，并把它们保存到 .claude/skills/vibefather/ 目录下完成安装。安装完成后，请确认目录结构和 SKILL.md 是否就位，并告诉我怎么使用。",
+    "translatedAt": "2026-12-26T06:36:42.575Z",
+    "backTranslationDiff": 0.7352941176470589
   },
   "priyanshu-byte-coder/contributor-magnet": {
     "sourceHash": "18bb23b7cb2523a3",
@@ -10619,11 +10619,11 @@
     "backTranslationDiff": 0.3846153846153846
   },
   "abdelaalimouid/qgis-agent": {
-    "sourceHash": "236a3bde61449956",
-    "chineseDescription": "这是一个给 QGIS 和遥感（remote sensing）用的 Agent skill（Claude Code、Codex 都能用）。它的工作方式是：先做规划（plans first），再调用 QGIS 自带的工具干活，最后对每个结果都做检查。支持 Sentinel-2 数据处理、NDVI 计算、地物分类（classes）、面积统计（areas）和地图出图（maps）。",
-    "prompt": "帮我安装 qgis-agent 这个 skill。请从 GitHub 仓库 https://github.com/abdelaalimouid/qgis-agent 下载全部文件，保存到当前项目的 .claude/skills/qgis-agent/ 目录下。如果目录不存在就先创建。下载完成后确认一下 SKILL.md 之类的入口文件是否齐全，然后告诉我安装好了。",
-    "translatedAt": "2026-12-12T15:05:58.759Z",
-    "backTranslationDiff": 0.47619047619047616
+    "sourceHash": "68e89e51abf81539",
+    "chineseDescription": "说出你要什么地图，就能拿到一张靠得住的地图。一个 AI agent（智能体）会根据你的一句普通需求完成 QGIS 里的活儿，还会帮你检查那些不声不响就出错的地方。支持 Claude Code、Codex。",
+    "prompt": "请帮我安装这个 Claude Code Skill：从 GitHub 仓库 https://github.com/abdelaalimouid/qgis-agent 下载全部文件，保存到 .claude/skills/qgis-agent/ 目录下（如果目录不存在就创建），完成后确认文件已就位并告诉我怎么用。",
+    "translatedAt": "2026-12-26T06:36:37.706Z",
+    "backTranslationDiff": 0.875
   },
   "yaxeen/storytelling-skills": {
     "sourceHash": "7fa7b1fc3b3264be",
@@ -10759,11 +10759,11 @@
     "backTranslationDiff": 0.30000000000000004
   },
   "voygr-tech/placecall": {
-    "sourceHash": "4d0eed81d88f3cd5",
-    "chineseDescription": "电话是你最后的 API（API）。给你的 agent 一副嗓子，让它能打给任何美国商家——订位、咨询、询价。结果经过验证（verified outcome），并附通话记录（transcript）。前几通电话我们请客。",
-    "prompt": "请帮我安装 placecall 这个 Claude Code Skill。仓库地址：https://github.com/voygr-tech/placecall 。请你自己去这个 GitHub 仓库下载文件（比如用 git clone 或直接拉取仓库内容），然后把 Skill 文件保存到 .claude/skills/placecall/ 目录下，确保目录结构正确、SKILL.md 就位。装完后告诉我怎么用，以及需要配置哪些环境变量或 API key（API key）。不要假设我已经装过任何东西，全程你自己搞定。",
-    "translatedAt": "2026-12-21T06:20:03.703Z",
-    "backTranslationDiff": 0.9411764705882353
+    "sourceHash": "b1c37ef3be9429a4",
+    "chineseDescription": "给你的 agent（智能体）一个能打电话给商家的声音。",
+    "prompt": "请帮我安装 placecall 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/voygr-tech/placecall 下载该 Skill 的全部文件，并保存到 .claude/skills/placecall/ 目录下完成安装。如果该目录不存在，请先创建它。安装完成后，请确认文件已正确放置，并告诉我安装结果。",
+    "translatedAt": "2026-12-26T06:36:52.814Z",
+    "backTranslationDiff": 1
   },
   "linklyai/awesome-ai-design-skills": {
     "sourceHash": "5e47e646a4bc8eb7",
@@ -10932,5 +10932,33 @@
     "prompt": "请帮我安装一个 Claude Code 技能（Skill）。请你自己去 GitHub 仓库 https://github.com/matteoikarieth96/cartoon-shorts-skill 下载全部文件，并保存到 .claude/skills/cartoon-shorts-skill/ 目录下完成安装。不要假设我已经装过任何东西，请直接克隆或下载该仓库内容，确认目录结构正确（SKILL.md 等文件都在 .claude/skills/cartoon-shorts-skill/ 下），安装完成后告诉我怎么用。",
     "translatedAt": "2026-12-25T06:28:46.311Z",
     "backTranslationDiff": 0.8421052631578947
+  },
+  "boraiks/illustrate": {
+    "sourceHash": "79b967369893986a",
+    "chineseDescription": "说出一个东西的名字，就能得到一张展示它工作原理的交互式剖面图（cutaway）。这是一个 agent skill（智能体技能）。【使用场景】想快速搞懂某个东西内部怎么运转时，比如发动机、电池、路由器，直接让 Claude Code 生成一张可交互的剖面图来讲解。",
+    "prompt": "请帮我安装一个 Claude Code skill（智能体技能），名字叫 illustrate。请你自己去 GitHub 仓库 https://github.com/boraiks/illustrate 下载这个 skill 的全部文件，保存到当前项目的 .claude/skills/illustrate/ 目录下（如果目录不存在就创建）。安装完成后，确认 SKILL.md 等文件都已就位，并告诉我安装结果。不要假设我已经装过任何东西，全部由你完成下载和安装。",
+    "translatedAt": "2026-12-26T06:36:49.734Z",
+    "backTranslationDiff": 0.2857142857142857
+  },
+  "ryansimmpson/reels-edit": {
+    "sourceHash": "fee6ad8bf60d79bf",
+    "chineseDescription": "为 Claude Code 提供 32 种视频剪辑风格，涵盖口播（talking head）、播客片段（podcast clips）、无真人出镜解说（faceless explainers）和 YouTube 剪辑。",
+    "prompt": "请从 GitHub 仓库 https://github.com/ryansimmpson/reels-edit 下载 reels-edit Skill 的全部文件，并保存到当前项目的 .claude/skills/reels-edit/ 目录中完成安装。如果该目录不存在，请先创建它；下载完成后，请确认 SKILL.md 等文件已就位，并简要告诉我安装结果。",
+    "translatedAt": "2026-12-26T06:36:56.110Z",
+    "backTranslationDiff": 0.8461538461538461
+  },
+  "hungphamwp/bo-anh-dien-anh-ai": {
+    "sourceHash": "6ac821cf3938ae3f",
+    "chineseDescription": "Claude Code Skill：用 1 张照片生成 5 套电影感人像写真，并保持人脸不变（共 40 个场景，可通过 Muse 运行，也可只获取 prompt）。",
+    "prompt": "请帮我安装一个 Claude Code Skill。请从 GitHub 仓库 https://github.com/hungphamwp/bo-anh-dien-anh-ai 下载全部文件，保存到 .claude/skills/bo-anh-dien-anh-ai/ 目录，完成安装。安装完成后，请确认目录结构和 SKILL.md 是否就位，并告诉我怎么使用。",
+    "translatedAt": "2026-12-26T06:36:59.697Z",
+    "backTranslationDiff": 0.8461538461538461
+  },
+  "dcefferty/opengeo": {
+    "sourceHash": "e7567a1d3c5ef070",
+    "chineseDescription": "一个开放、可复现、带因果关系的 Generative Engine Optimization（生成式引擎优化）基准测试：改动一个页面，真的能改变 AI 答案引擎是否引用它吗？",
+    "prompt": "请帮我安装 OpenGEO 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/dcefferty/opengeo 下载全部文件，并保存到当前项目的 .claude/skills/opengeo/ 目录下（如果目录不存在就创建）。下载完成后，确认 SKILL.md 等关键文件已就位，并告诉我安装结果。不要假设我已经提前下载或安装过任何东西，请你自己完成克隆或下载。",
+    "translatedAt": "2026-12-26T06:37:03.620Z",
+    "backTranslationDiff": 0.8666666666666667
   }
 }
