@@ -13366,6 +13366,46 @@
     "lastPush": "2026-11-23T15:36:44Z"
   },
   {
+    "repo": "adsorgcn/chanlun-engine-skill",
+    "name": "chanlun-engine-skill",
+    "description": "让 AI 帮你做缠论分析：自动画笔、线段、中枢，标出三类买卖点与背驰，每个信号都带失效价位。脚本负责计算，AI 负责讲人话；可复核、不荐股。适配 WorkBuddy / Claude Code / Codex / OpenClaw。Chan Theory (缠中说禅) engine for AI agents.",
+    "tags": [
+      "agent-skills",
+      "chan-theory",
+      "chanlun",
+      "claude-code",
+      "claude-skill",
+      "claude-skills",
+      "czsc",
+      "deterministic",
+      "llm",
+      "mcp",
+      "quant",
+      "quantitative-trading",
+      "stock-analysis",
+      "technical-analysis",
+      "trading"
+    ],
+    "stars": 89,
+    "lastPush": "2026-12-06T14:19:44Z"
+  },
+  {
+    "repo": "firmanjp/ui-video-showcase",
+    "name": "ui-video-showcase",
+    "description": "Claude Code skill: turn a React section into a cinematic product video (3D tilt, camera tour, depth of field, MP4)",
+    "tags": [
+      "claude-code",
+      "claude-skills",
+      "ffmpeg",
+      "playwright",
+      "product-video",
+      "react",
+      "video"
+    ],
+    "stars": 89,
+    "lastPush": "2026-12-26T06:45:53Z"
+  },
+  {
     "repo": "shihaanhussain/odysseus",
     "name": "odysseus",
     "description": "5,001 animation, motion and image styles with AI prompts, negative prompts and video plans. Free gallery and Claude skill.",
@@ -15030,6 +15070,19 @@
     "lastPush": "2026-12-01T12:03:00Z"
   },
   {
+    "repo": "sefxvn16/viet-style",
+    "name": "viet-style",
+    "description": "Quy tắc ký tự, dấu câu và thể thức cho văn bản tiếng Việt: quy định chung, văn bản hành chính và hồ sơ dự án theo Nghị định 30/2020/NĐ-CP, học thuật theo APA 7. Skill độc lập, chỉ gồm văn bản.",
+    "tags": [
+      "claude",
+      "claude-skills",
+      "vietnamese",
+      "writing-assistant"
+    ],
+    "stars": 65,
+    "lastPush": "2026-12-09T13:32:32Z"
+  },
+  {
     "repo": "testdouble/han",
     "name": "han",
     "description": "Han: AI skills and agents for \"Solo\" product engineers and small teams",
@@ -15928,6 +15981,35 @@
     "lastPush": "2026-12-13T04:40:00Z"
   },
   {
+    "repo": "yuzhang-zhong/roblox-style-video",
+    "name": "roblox-style-video",
+    "description": "Make Roblox-style videos from a script. Free local MP4 rendering, R6/R15 character direction, storyboards, optional AI video prompts and clip editing. Agent Skill for Claude Code and Codex.",
+    "tags": [
+      "agent-skill",
+      "agent-skills",
+      "ai-video",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skill",
+      "claude-skills",
+      "codex-skill",
+      "codex-skills",
+      "cursor-skills",
+      "github-copilot",
+      "kling",
+      "machinima",
+      "openclaw",
+      "prompt-engineering",
+      "roblox",
+      "seedance",
+      "short-video",
+      "storyboard",
+      "video-generation"
+    ],
+    "stars": 59,
+    "lastPush": "2026-12-25T02:08:16Z"
+  },
+  {
     "repo": "agricidaniel/skill-forge",
     "name": "skill-forge",
     "description": "Ultimate Claude Code skill creator — design, scaffold, build, review, evolve, and publish production-grade AI agent skills",
@@ -16064,6 +16146,32 @@
     ],
     "stars": 58,
     "lastPush": "2026-11-28T05:51:17Z"
+  },
+  {
+    "repo": "ownway18/adm-google-ads-skill",
+    "name": "adm-google-ads-skill",
+    "description": "Agent Skill and remote MCP server for Google Ads: reports, search terms and AI campaign drafts in Claude Code, Codex, Cursor and Windsurf.",
+    "tags": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "codex-skills",
+      "cursor",
+      "cursor-skills",
+      "google-ads",
+      "google-ads-api",
+      "google-ads-automation",
+      "google-ads-mcp",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ppc",
+      "windsurf"
+    ],
+    "stars": 58,
+    "lastPush": "2026-10-12T06:49:01Z"
   },
   {
     "repo": "akxan/ppt-agent-skill",
@@ -16219,6 +16327,21 @@
     ],
     "stars": 57,
     "lastPush": "2026-12-21T02:52:38Z"
+  },
+  {
+    "repo": "jakeschincariol/ecom-skill",
+    "name": "ecom-skill",
+    "description": "11 Claude skills that find a viral store, reverse engineer it and launch your own version.",
+    "tags": [
+      "claude",
+      "claude-skills",
+      "dropshipping",
+      "ecommerce",
+      "posthog",
+      "shopify-alternative"
+    ],
+    "stars": 57,
+    "lastPush": "2026-12-06T16:27:54Z"
   },
   {
     "repo": "geeksfino/openskills",
@@ -24463,6 +24586,30 @@
     ],
     "stars": 20,
     "lastPush": "2026-11-17T09:45:51Z"
+  },
+  {
+    "repo": "atukunare/ywiky",
+    "name": "Ywiky",
+    "description": "Your AI forgets. A wiki doesn't. Turn chat-pasted text/links into a verified, translated, searchable wiki knowledge base — verify links, filter ads, summarize in your language, save to a wiki, and alert on time-sensitive items. Zero dependencies (curl + Python stdlib), platform-independent agent skill for Claude Code / Codex / Cursor / Hermes.",
+    "tags": [
+      "agent-skills",
+      "ai-agent",
+      "bookmark",
+      "claude-code",
+      "claude-code-skill",
+      "codex",
+      "knowledge-base",
+      "llm",
+      "local-first",
+      "markdown",
+      "note-taking",
+      "rag",
+      "second-brain",
+      "skill",
+      "wiki"
+    ],
+    "stars": 20,
+    "lastPush": "2026-12-27T03:58:25Z"
   },
   {
     "repo": "eniktab/scientific-paper-writer",
@@ -36803,6 +36950,43 @@
     "lastPush": "2026-12-21T23:32:58Z"
   },
   {
+    "repo": "xycu/10x-orchestrate",
+    "name": "10x-orchestrate",
+    "description": "Agent orchestrating AI SDLC workflows (10xDevs + OpenSpec)",
+    "tags": [
+      "10xdevs",
+      "ai-agent",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "llm-routing",
+      "openspec",
+      "sdlc",
+      "sdlc-tools"
+    ],
+    "stars": 5,
+    "lastPush": "2026-12-27T01:29:51Z"
+  },
+  {
+    "repo": "alexospina9803-arch/humaniza-texto-skill",
+    "name": "Humaniza-texto-skill",
+    "description": "humaniza texto y borra rastros de IA en textos",
+    "tags": [
+      "claude-code-skill",
+      "claude-skills",
+      "human-ai-collaboration",
+      "humanize-ai",
+      "humanize-ai-text",
+      "humanize-ai-writing",
+      "humanize-text",
+      "humanizer",
+      "prompt",
+      "prompt-injection"
+    ],
+    "stars": 5,
+    "lastPush": "2026-12-27T02:12:33Z"
+  },
+  {
     "repo": "rivia7/cc-audit",
     "name": "cc-audit",
     "description": "A Claude Code skill that audits a repository against Anthropic's Claude Code engineering best practices and writes a scored, read-only compliance report.",
@@ -39176,6 +39360,29 @@
     ],
     "stars": 4,
     "lastPush": "2026-12-22T23:25:21Z"
+  },
+  {
+    "repo": "labteral/gfx906-stack",
+    "name": "gfx906-stack",
+    "description": "Support, recipes and optimizations for AMD gfx906 GPUs (Radeon VII, Radeon Pro VII, Instinct MI50/MI60): Proxmox passthrough, ROCm, Strata and llama.cpp patches, benchmarks and CI on real hardware",
+    "tags": [
+      "agent-skill",
+      "amd",
+      "claude-code-skill",
+      "gfx906",
+      "hip",
+      "llama-cpp",
+      "llm-inference",
+      "mi50",
+      "moe",
+      "proxmox",
+      "radeon-vii",
+      "rocm",
+      "vfio",
+      "vulkan"
+    ],
+    "stars": 4,
+    "lastPush": "2026-12-26T17:05:00Z"
   },
   {
     "repo": "yslab-ai/manuscript-writing",
