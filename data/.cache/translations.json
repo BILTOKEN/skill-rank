@@ -11037,5 +11037,26 @@
     "prompt": "请帮我安装一个 Claude Code Skill，名字叫 not-just-x。请你自己去 GitHub 仓库 https://github.com/farrashaykar/not-just-x 下载这个仓库的文件，然后保存到 .claude/skills/not-just-x/ 目录下完成安装。不要假设我已经装过任何东西，全程由你自行下载和配置。安装完成后告诉我装好了，并简单说明怎么用。\n\n【使用场景】当你写文案、改稿子，或者觉得文字太像 AI 生成的时候，用这个技能把机器味去掉，同时保住事实和语气。",
     "translatedAt": "2026-12-29T07:53:24.286Z",
     "backTranslationDiff": 1
+  },
+  "rodesignerai/roblox-skills": {
+    "sourceHash": "ece82a95dbcdc754",
+    "chineseDescription": "这是一套给 AI agent（智能体）用的技能包，帮你在 Claude Code、Codex 和 Cursor 里做 Roblox 游戏：包括游戏 UI（界面）、特效、Luau（Roblox 的脚本语言）、Blender 导出、商店美术素材，从有想法到正式发布都能覆盖。",
+    "prompt": "请帮我安装 roblox-skills 技能包。请你自己去 GitHub 仓库 https://github.com/rodesignerai/roblox-skills 下载文件，并保存到当前项目的 .claude/skills/roblox-skills/ 目录下完成安装。如果目录不存在就创建它，安装完成后告诉我装好了哪些内容。",
+    "translatedAt": "2026-12-30T06:53:40.850Z",
+    "backTranslationDiff": 0.30000000000000004
+  },
+  "haremank/image-prompt-compiler": {
+    "sourceHash": "b0ff15f1da3a2e35",
+    "chineseDescription": "多模型图像提示词 IR 编译器与 Agent 工作流（Flux / Z-Image / SDXL / Pony / Illustrious / NovelAI / Wan / Midjourney）。中文提需求，英文出成品。",
+    "prompt": "请帮我安装一个 Claude Code Skill，名字叫 image-prompt-compiler。\n\n1. 从 GitHub 仓库 https://github.com/haremank/image-prompt-compiler 下载该 Skill 的全部文件（如果 git clone 不方便，就用 curl 或 wget 拉取仓库压缩包再解压）。\n2. 把下载下来的文件保存到当前项目的 .claude/skills/image-prompt-compiler/ 目录下（目录不存在就创建）。\n3. 确认该目录里有 SKILL.md 等 Skill 必需文件，结构正确。\n4. 安装完成后告诉我装好了，并简单说明这个 Skill 是干什么的：它是一个多模型图像提示词 IR 编译器与 Agent 工作流，支持 Flux / Z-Image / SDXL / Pony / Illustrious / NovelAI / Wan / Midjourney，可以用中文提需求、输出英文成品提示词。\n\n注意：不要假设我已经装过，请自己完成下载和安装。",
+    "translatedAt": "2026-12-30T06:53:44.530Z",
+    "backTranslationDiff": 0.19999999999999996
+  },
+  "jaredrhod/ai-marketing-skills": {
+    "sourceHash": "d697e2e2fbd98417",
+    "chineseDescription": "这套营销基本功（marketing fundamentals）能让 AI 真正帮你赚钱，内容用我自己的口吻写成，既可以作为现成的 Claude skill 直接安装，也可以当作文件丢进你的 vault 里用。",
+    "prompt": "请帮我安装一个 Claude Code skill。去 GitHub 仓库 https://github.com/jaredrhod/ai-marketing-skills 下载全部文件，保存到 .claude/skills/ai-marketing-skills/ 目录下（如果目录不存在就创建）。下载完成后确认 SKILL.md 等文件都在正确位置，然后告诉我安装好了。",
+    "translatedAt": "2026-12-30T06:53:47.916Z",
+    "backTranslationDiff": 0.8666666666666667
   }
 }

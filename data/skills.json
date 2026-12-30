@@ -22815,6 +22815,45 @@
     }
   },
   {
+    "repo": "rodesignerai/roblox-skills",
+    "name": "roblox-skills",
+    "description": "AI agent skills for building Roblox games with Claude Code, Codex and Cursor: game UI, effects, Luau, Blender export, store art, from idea to release.",
+    "description_zh": "这是一套给 AI agent（智能体）用的技能包，帮你在 Claude Code、Codex 和 Cursor 里做 Roblox 游戏：包括游戏 UI（界面）、特效、Luau（Roblox 的脚本语言）、Blender 导出、商店美术素材，从有想法到正式发布都能覆盖。",
+    "description_en": "AI agent skills for building Roblox games with Claude Code, Codex and Cursor: game UI, effects, Luau, Blender export, store art, from idea to release.",
+    "prompt": "请帮我安装 roblox-skills 技能包。请你自己去 GitHub 仓库 https://github.com/rodesignerai/roblox-skills 下载文件，并保存到当前项目的 .claude/skills/roblox-skills/ 目录下完成安装。如果目录不存在就创建它，安装完成后告诉我装好了哪些内容。",
+    "tags": [
+      "agent-skills",
+      "AI",
+      "ai-agents",
+      "blender",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "game-development",
+      "game-ui",
+      "gamedev",
+      "luau",
+      "mcp",
+      "roblox",
+      "roblox-development",
+      "roblox-game",
+      "roblox-studio",
+      "roblox-ui",
+      "vfx"
+    ],
+    "metrics": {
+      "stars_total": 59,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 23,
+      "last_push": ""
+    }
+  },
+  {
     "repo": "codesiddhant/3d-animator-lite",
     "name": "3d-animator-lite",
     "description": "3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no credits. Text to 3D video with ocean, clouds, rain, lightning, motion blur, seamless loops, 4K. Works with Codex and Antigravity. Live demo inside.",
@@ -24183,6 +24222,36 @@
     ],
     "metrics": {
       "stars_total": 90,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 1,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "haremank/image-prompt-compiler",
+    "name": "image-prompt-compiler",
+    "description": "多模型图像提示词 IR 编译器与 Agent 工作流（Flux / Z-Image / SDXL / Pony / Illustrious / NovelAI / Wan / Midjourney）。中文提需求，英文出成品。",
+    "description_zh": "多模型图像提示词 IR 编译器与 Agent 工作流（Flux / Z-Image / SDXL / Pony / Illustrious / NovelAI / Wan / Midjourney）。中文提需求，英文出成品。",
+    "description_en": "多模型图像提示词 IR 编译器与 Agent 工作流（Flux / Z-Image / SDXL / Pony / Illustrious / NovelAI / Wan / Midjourney）。中文提需求，英文出成品。",
+    "prompt": "请帮我安装一个 Claude Code Skill，名字叫 image-prompt-compiler。\n\n1. 从 GitHub 仓库 https://github.com/haremank/image-prompt-compiler 下载该 Skill 的全部文件（如果 git clone 不方便，就用 curl 或 wget 拉取仓库压缩包再解压）。\n2. 把下载下来的文件保存到当前项目的 .claude/skills/image-prompt-compiler/ 目录下（目录不存在就创建）。\n3. 确认该目录里有 SKILL.md 等 Skill 必需文件，结构正确。\n4. 安装完成后告诉我装好了，并简单说明这个 Skill 是干什么的：它是一个多模型图像提示词 IR 编译器与 Agent 工作流，支持 Flux / Z-Image / SDXL / Pony / Illustrious / NovelAI / Wan / Midjourney，可以用中文提需求、输出英文成品提示词。\n\n注意：不要假设我已经装过，请自己完成下载和安装。",
+    "tags": [
+      "agent-skills",
+      "claude-code-skill",
+      "codex-skill",
+      "flux",
+      "image-generation",
+      "midjourney",
+      "prompt-engineering",
+      "sdxl",
+      "skill-md",
+      "stable-diffusion",
+      "workflow"
+    ],
+    "metrics": {
+      "stars_total": 84,
       "stars_added_7d": 0,
       "issues_opened_7d": 0,
       "issues_closed_7d": 0,
@@ -25680,6 +25749,42 @@
       "issues_closed": 0,
       "issue_comments": 0,
       "commits_this_week": 0,
+      "last_push": ""
+    }
+  },
+  {
+    "repo": "jaredrhod/ai-marketing-skills",
+    "name": "ai-marketing-skills",
+    "description": "The marketing fundamentals that make AI actually make you money, written in my own voice, as a ready-to-install Claude skill or drop-in files for your vault.",
+    "description_zh": "这套营销基本功（marketing fundamentals）能让 AI 真正帮你赚钱，内容用我自己的口吻写成，既可以作为现成的 Claude skill 直接安装，也可以当作文件丢进你的 vault 里用。",
+    "description_en": "The marketing fundamentals that make AI actually make you money, written in my own voice, as a ready-to-install Claude skill or drop-in files for your vault.",
+    "prompt": "请帮我安装一个 Claude Code skill。去 GitHub 仓库 https://github.com/jaredrhod/ai-marketing-skills 下载全部文件，保存到 .claude/skills/ai-marketing-skills/ 目录下（如果目录不存在就创建）。下载完成后确认 SKILL.md 等文件都在正确位置，然后告诉我安装好了。",
+    "tags": [
+      "agent-skills",
+      "AI",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "copywriting",
+      "digital-marketing",
+      "direct-response",
+      "email-marketing",
+      "facebook-ads",
+      "lead-generation",
+      "llm",
+      "marketing",
+      "sales-funnel",
+      "small-business"
+    ],
+    "metrics": {
+      "stars_total": 323,
+      "stars_added_7d": 0,
+      "issues_opened_7d": 0,
+      "issues_closed_7d": 0,
+      "issue_comments": 0,
+      "commits_7d": 0,
       "last_push": ""
     }
   },
