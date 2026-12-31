@@ -16595,6 +16595,40 @@
     "checkedAt": "2026-12-28T06:49:55.625Z"
   },
   {
+    "repo": "hany202507/finance-ai-skills",
+    "name": "finance-ai-skills",
+    "description": "한국 회계사 · 세무사용 Claude Code 스킬(오픈소스). 법인세 · 부가세 · 양도소득세 · 원천세 신고 검토, 현금흐름표 · 리스 · 결산, 외부감사 JET · DART DSD 푸팅. Claude Code skills for Korean accounting, tax and audit.",
+    "tags": [
+      "accounting",
+      "agent-skills",
+      "ai-agent",
+      "anthropic",
+      "audit",
+      "capital-gains-tax",
+      "cash-flow-statement",
+      "claude-code",
+      "claude-skills",
+      "corporate-tax",
+      "dart",
+      "finance",
+      "ifrs-16",
+      "journal-entry-testing",
+      "k-ifrs",
+      "korea",
+      "mcp",
+      "payroll",
+      "tax",
+      "vat"
+    ],
+    "stars": 96,
+    "lastPush": "2026-12-22T19:22:49Z",
+    "pool": "ranked",
+    "readmeLength": 7474,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-skills",
+    "checkedAt": "2026-12-31T06:38:13.311Z"
+  },
+  {
     "repo": "xquik-dev/x-twitter-scraper",
     "name": "x-twitter-scraper",
     "description": "Twitter scraper API skill for tweet search, advanced Twitter search, profile tweets, follower export, media download, monitors, webhooks, MCP, and posting automation: send tweets and replies.",
@@ -18020,6 +18054,37 @@
     "skillEvidence": "README 提及 Claude Code Skill",
     "source": "GitHub topic: claude-skills",
     "checkedAt": "2026-12-20T05:12:23.676Z"
+  },
+  {
+    "repo": "kkmookhey/outpace",
+    "name": "outpace",
+    "description": "Incident response toolkit for AI agents and responders: hunt logs for known attacker indicators, investigate a breach from EDR, web, database, cloud and identity logs, and write an evidence-cited report. Three Claude Code and Codex skills, an offline scanner and an indicator feed (STIX, CSV, Sigma). Read-only, no network.",
+    "tags": [
+      "agent-skills",
+      "ai-security",
+      "claude-code",
+      "claude-skills",
+      "cloud-forensics",
+      "codex",
+      "detection-engineering",
+      "dfir",
+      "digital-forensics",
+      "incident-response",
+      "indicators-of-compromise",
+      "ioc",
+      "log-analysis",
+      "sigma",
+      "stix",
+      "threat-hunting",
+      "threat-intelligence"
+    ],
+    "stars": 73,
+    "lastPush": "2026-12-31T06:46:08Z",
+    "pool": "ranked",
+    "readmeLength": 2674,
+    "skillEvidence": "README 提及 Claude Code Skill",
+    "source": "GitHub topic: claude-skills",
+    "checkedAt": "2026-12-31T06:38:13.311Z"
   },
   {
     "repo": "zhenyuanpan822/relationship-candlestick-lab",
@@ -20038,6 +20103,27 @@
     "skillEvidence": "存在 .claude/skills/**/SKILL.md",
     "source": "GitHub topic: claude-skills",
     "checkedAt": "2026-12-26T06:04:38.712Z"
+  },
+  {
+    "repo": "therealelliot13/whole-form-soft-skeuomorphism",
+    "name": "whole-form-soft-skeuomorphism",
+    "description": "A comprehensive methodology for designing distinctive, semantically accurate, whole-form soft-skeuomorphic app icons. Use for concept development, visual direction exploration, reference adaptation, image-generation prompting, critique, and refinement of macOS and iOS app icons.",
+    "tags": [
+      "agent-skills",
+      "app-icon",
+      "claude-skills",
+      "design-system",
+      "ios-design",
+      "prompt-engineering",
+      "skeuomorphism"
+    ],
+    "stars": 60,
+    "lastPush": "2026-12-18T11:01:26Z",
+    "pool": "ranked",
+    "readmeLength": 674,
+    "skillEvidence": "根目录存在 SKILL.md",
+    "source": "GitHub topic: claude-skills",
+    "checkedAt": "2026-12-31T06:38:13.311Z"
   },
   {
     "repo": "mensfeld/craftdesk",
