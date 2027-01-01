@@ -4424,11 +4424,11 @@
     "backTranslationDiff": 0.8695652173913043
   },
   "maxritter/pilot-shell": {
-    "sourceHash": "8fbf326a5805365a",
-    "chineseDescription": "把软件工厂（Software Factory）写成代码，专门给 AI 编程代理（AI coding agent）用。你可以在自己的仓库里定义各个阶段（stage）、检查项（check）和审批（approval）流程。QualityLayer 在本地运行，直接架在你现有的代理之上。",
-    "prompt": "请帮我安装 qualitylayer 这个 Skill。请你自己去 GitHub 仓库 https://github.com/maxritter/pilot-shell 下载所需文件，并保存到 .claude/skills/pilot-shell/ 目录下完成安装。不要假设我已经装好了，请直接克隆或下载该仓库内容到目标目录，安装完成后告诉我结果。",
-    "translatedAt": "2026-12-29T07:53:02.434Z",
-    "backTranslationDiff": 0.9285714285714286
+    "sourceHash": "7c0b6f77ee65ce89",
+    "chineseDescription": "把软件工厂（Software factory）写成代码，供 Claude Code、Codex 和其他 AI 编程代理（AI coding agents）使用。它在本地运行，并且始终让你参与其中（you in the loop）。【使用场景】当你想让 AI 编程代理按一套可复用的工程流程和规范来干活，同时保留人工把关时，就适合用它。",
+    "prompt": "请帮我安装 qualitylayer 这个 Skill。请你自己去 GitHub 仓库 https://github.com/maxritter/pilot-shell 下载所需文件，并保存到 .claude/skills/pilot-shell/ 目录，完成安装。不要假设我已经提前装好了，请直接执行下载和安装步骤，装完后告诉我结果。",
+    "translatedAt": "2027-01-01T07:35:54.205Z",
+    "backTranslationDiff": 0.23076923076923073
   },
   "elementalsouls/claude-bughunter": {
     "sourceHash": "d48fa705013d8628",
@@ -4655,11 +4655,11 @@
     "backTranslationDiff": 0.36
   },
   "axtonliu/smart-illustrator": {
-    "sourceHash": "bc87c2329dc52451",
-    "chineseDescription": "AI驱动的文章插图工具，具备智能位置检测和封面学习系统。这是一个 Claude Code Skill。",
-    "prompt": "请从 https://github.com/axtonliu/smart-illustrator 下载 smart-illustrator Skill 文件，保存到 .claude/skills/smart-illustrator/ 目录完成安装。",
-    "translatedAt": "2026-05-26T14:34:25.372Z",
-    "backTranslationDiff": 0.23076923076923073
+    "sourceHash": "c65a624f41c78ed2",
+    "chineseDescription": "AI 驱动的文章配图工具，能智能识别插图位置，并带有封面学习系统。这是一个 Claude Code Skill，作者是 Axton Liu（@axtonliu）。",
+    "prompt": "请帮我安装 smart-illustrator 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/axtonliu/smart-illustrator 下载全部文件，保存到 .claude/skills/smart-illustrator/ 目录下，完成安装。安装完成后告诉我怎么用。",
+    "translatedAt": "2027-01-01T07:36:07.151Z",
+    "backTranslationDiff": 0.8
   },
   "hoangsonww/claude-code-agent-monitor": {
     "sourceHash": "e8f9094233ee84a3",
@@ -5684,11 +5684,11 @@
     "backTranslationDiff": 0
   },
   "sickn33/antigravity-awesome-skills": {
-    "sourceHash": "5b455295ed1f9ebd",
-    "chineseDescription": "4,039+ 个可复用的 AI agent skills（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。支持 CLI、MCP 和插件。",
-    "prompt": "请从 GitHub 仓库 https://github.com/sickn33/antigravity-awesome-skills 下载这个 skill 的全部文件，并保存到当前项目的 .claude/skills/antigravity-awesome-skills/ 目录下完成安装。如果该目录不存在，请先创建。下载完成后，请确认目录中包含 SKILL.md 等必要文件，并告诉我安装结果。",
-    "translatedAt": "2026-12-31T07:07:09.035Z",
-    "backTranslationDiff": 0.7619047619047619
+    "sourceHash": "cec9e9a37e25313b",
+    "chineseDescription": "4,077+ 个可复用的 AI agent skills（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、由 agent 自主选择以及计划预览功能。提供 CLI、MCP 和插件。",
+    "prompt": "请帮我安装 agentic-awesome-skills 这个 skill。请你自己去 GitHub 仓库 https://github.com/sickn33/antigravity-awesome-skills 下载所需文件，并保存到 .claude/skills/antigravity-awesome-skills/ 目录下完成安装。不要假设我已经提前下载或安装过任何东西，请全程自行完成下载和放置。",
+    "translatedAt": "2027-01-01T07:35:47.530Z",
+    "backTranslationDiff": 0.8095238095238095
   },
   "iofficeai/aionui": {
     "sourceHash": "ad22f3d935f09b0d",
@@ -6314,11 +6314,11 @@
     "backTranslationDiff": 0.21739130434782605
   },
   "axtonliu/axton-obsidian-visual-skills": {
-    "sourceHash": "e020150aeb1de518",
-    "chineseDescription": "Obsidian 的可视化技能包：用 Claude Code 从文本生成 Canvas、Excalidraw 和 Mermaid 图表",
-    "prompt": "请从 https://github.com/axtonliu/axton-obsidian-visual-skills 下载该技能包，并将所有文件保存到 .claude/skills/axton-obsidian-visual-skills/ 目录下，完成安装。",
-    "translatedAt": "2026-05-31T17:02:24.038Z",
-    "backTranslationDiff": 0.3571428571428571
+    "sourceHash": "b3ce4bfad00f8f42",
+    "chineseDescription": "Obsidian 可视化技能包：用 Claude Code 把文字直接生成 Canvas、Excalidraw 和 Mermaid 图表——作者 Axton Liu (@axtonliu)。\n\n【使用场景】当你想在 Obsidian 里快速把笔记或想法变成可视化图表（画布、手绘图、流程图）时，装这个技能包，让 Claude Code 帮你自动生成。",
+    "prompt": "请帮我安装一个 Claude Code 技能包。GitHub 仓库地址：https://github.com/axtonliu/axton-obsidian-visual-skills\n\n请你自己去这个仓库下载文件，保存到 .claude/skills/axton-obsidian-visual-skills/ 目录下完成安装。不要假设我已经装好了，全程由你操作。安装完成后告诉我装了什么、怎么用。",
+    "translatedAt": "2027-01-01T07:36:00.642Z",
+    "backTranslationDiff": 0.25
   },
   "virgiliojr94/book-to-skill": {
     "sourceHash": "dce6bf5a278ddb10",
@@ -7070,11 +7070,11 @@
     "backTranslationDiff": 0.2222222222222222
   },
   "axtonliu/ai-pair": {
-    "sourceHash": "17689cca0deec3ba",
-    "chineseDescription": "协调多个 AI 模型（Claude + GPT + Gemini）组成异构团队。一个负责创作，两个负责审查。这是一个 Claude Code Skill。",
-    "prompt": "请从 https://github.com/axtonliu/ai-pair 下载文件，并保存到 .claude/skills/ai-pair/ 目录，完成安装。",
-    "translatedAt": "2026-06-03T18:36:45.254Z",
-    "backTranslationDiff": 0.08333333333333337
+    "sourceHash": "d81fac0a662a7eb1",
+    "chineseDescription": "把多个 AI 模型（Claude + GPT + Gemini）当成一个异构团队来协作：一个负责创作，另外两个负责评审。这是一个 Claude Code Skill，作者是 Axton Liu（@axtonliu）。",
+    "prompt": "请帮我安装 ai-pair 这个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/axtonliu/ai-pair 下载文件，并保存到 .claude/skills/ai-pair/ 目录下完成安装。安装完成后，请确认文件结构正确，并告诉我怎么使用。",
+    "translatedAt": "2027-01-01T07:36:04.037Z",
+    "backTranslationDiff": 0.7857142857142857
   },
   "dylantmoore/stata-skill": {
     "sourceHash": "9805fe97d62f510b",
@@ -7854,10 +7854,10 @@
     "backTranslationDiff": 0.2222222222222222
   },
   "sickn33/agentic-awesome-skills": {
-    "sourceHash": "5b455295ed1f9ebd",
-    "chineseDescription": "4,039+ 个可复用的 AI agent skills（技能），支持 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 提供本地目录发现、agent 自主选择和计划预览功能。支持 CLI、MCP 和插件。",
-    "prompt": "请帮我安装 agentic-awesome-skills 这个 skill。请你自己去 GitHub 仓库 https://github.com/sickn33/agentic-awesome-skills 下载相关文件，并保存到 .claude/skills/agentic-awesome-skills/ 目录下完成安装。不要假设我已经提前下载好了，你需要自己完成下载和安装的全部步骤。",
-    "translatedAt": "2026-12-31T07:07:05.926Z",
+    "sourceHash": "cec9e9a37e25313b",
+    "chineseDescription": "4,077+ 个可复用的 AI agent skills（技能），适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、由 agent 自主选择以及计划预览功能。支持 CLI、MCP 和插件。",
+    "prompt": "请帮我安装 agentic-awesome-skills 这个 skill。请直接从 GitHub 仓库 https://github.com/sickn33/agentic-awesome-skills 下载文件，并保存到 .claude/skills/agentic-awesome-skills/ 目录下完成安装。如果该目录不存在，请先创建它。安装完成后，请确认目录中的文件结构完整，并告诉我安装结果。",
+    "translatedAt": "2027-01-01T07:35:44.666Z",
     "backTranslationDiff": 0.8095238095238095
   },
   "nulightjens/humanizer-stack": {
@@ -10619,11 +10619,11 @@
     "backTranslationDiff": 0.3846153846153846
   },
   "abdelaalimouid/qgis-agent": {
-    "sourceHash": "68e89e51abf81539",
-    "chineseDescription": "说出你要什么地图，就能拿到一张靠得住的地图。一个 AI agent（智能体）会根据你的一句普通需求完成 QGIS 里的活儿，还会帮你检查那些不声不响就出错的地方。支持 Claude Code、Codex。",
-    "prompt": "请帮我安装这个 Claude Code Skill：从 GitHub 仓库 https://github.com/abdelaalimouid/qgis-agent 下载全部文件，保存到 .claude/skills/qgis-agent/ 目录下（如果目录不存在就创建），完成后确认文件已就位并告诉我怎么用。",
-    "translatedAt": "2026-12-26T06:36:37.706Z",
-    "backTranslationDiff": 0.875
+    "sourceHash": "7a866a57b5c7b718",
+    "chineseDescription": "QGIS agent skill（原名 qgis-agent）。你提需求，它给你一张靠得住的地图：Claude Code 或 Codex 这类 AI agent 或 LLM（大语言模型）会替你完成 QGIS 工作，并检查有没有不易察觉的错误。",
+    "prompt": "请帮我安装一个 Claude Code skill。GitHub 仓库地址是 https://github.com/abdelaalimouid/qgis-agent 。请你自己去这个仓库下载文件，保存到 .claude/skills/qgis-agent/ 目录下完成安装，不要假设我已经装好了。安装完成后告诉我怎么用。",
+    "translatedAt": "2027-01-01T07:35:50.879Z",
+    "backTranslationDiff": 0.6470588235294117
   },
   "yaxeen/storytelling-skills": {
     "sourceHash": "7fa7b1fc3b3264be",
@@ -10892,11 +10892,11 @@
     "backTranslationDiff": 0.24
   },
   "abdelaalimouid/tellgis": {
-    "sourceHash": "68e89e51abf81539",
-    "chineseDescription": "要地图，就给你一张靠得住的地图。AI agent（智能体）根据一句普通请求完成你的 QGIS 工作，并检查其中不易察觉的错误。支持 Claude Code、Codex。",
-    "prompt": "请帮我安装 tellgis 这个 Claude Code Skill。请从 GitHub 仓库 https://github.com/abdelaalimouid/tellgis 下载该仓库的文件，保存到当前项目的 .claude/skills/tellgis/ 目录下（如果目录不存在就创建）。安装完成后，确认 SKILL.md 等文件已就位，并告诉我安装结果。",
-    "translatedAt": "2026-12-25T06:28:28.450Z",
-    "backTranslationDiff": 0.875
+    "sourceHash": "7a866a57b5c7b718",
+    "chineseDescription": "QGIS agent skill（原 qgis-agent）。你只管说要什么地图，它给你一张靠谱的：由 AI agent 或 LLM（比如 Claude Code、Codex）替你干 QGIS 的活，还会自己检查有没有那种不声不响的隐蔽错误。",
+    "prompt": "请帮我安装 tellgis 这个 Claude Code skill。请你自己去 GitHub 仓库 https://github.com/abdelaalimouid/tellgis 下载所需文件，并保存到 .claude/skills/tellgis/ 目录下完成安装。安装完成后告诉我怎么用。",
+    "translatedAt": "2027-01-01T07:35:57.587Z",
+    "backTranslationDiff": 0.8235294117647058
   },
   "muyang520/muprobe-agent": {
     "sourceHash": "ed5c74adfa9792a1",
@@ -11032,11 +11032,11 @@
     "backTranslationDiff": 0.16666666666666663
   },
   "farrashaykar/not-just-x": {
-    "sourceHash": "b9e42de8e3efe851",
-    "chineseDescription": "适用于各种媒介的反 AI 味（anti-slop）与拟人化（humanizer）技能，支持英文、印尼语和普通话（beta）。它能识别机器生成的写作习惯，同时保留事实和原有语气。不需要前沿模型（frontier model）也能用。",
-    "prompt": "请帮我安装一个 Claude Code Skill，名字叫 not-just-x。请你自己去 GitHub 仓库 https://github.com/farrashaykar/not-just-x 下载这个仓库的文件，然后保存到 .claude/skills/not-just-x/ 目录下完成安装。不要假设我已经装过任何东西，全程由你自行下载和配置。安装完成后告诉我装好了，并简单说明怎么用。\n\n【使用场景】当你写文案、改稿子，或者觉得文字太像 AI 生成的时候，用这个技能把机器味去掉，同时保住事实和语气。",
-    "translatedAt": "2026-12-29T07:53:24.286Z",
-    "backTranslationDiff": 1
+    "sourceHash": "b2ce3d0b000a3c5f",
+    "chineseDescription": "这是一个适用于各种媒介的「反AI味」和「人味化」技能（skill），支持英语和印尼语，另有测试版（beta）的中文、日语、韩语和法语。它能识别机器生成的写作习惯，同时保留事实和原有语气。不需要前沿模型（frontier model）也能用。",
+    "prompt": "请帮我安装一个 Claude Code 技能（skill）。请从 GitHub 仓库 https://github.com/farrashaykar/not-just-x 下载该技能的全部文件，并保存到当前项目的 .claude/skills/not-just-x/ 目录下（如果目录不存在就创建）。下载完成后，请确认技能文件（比如 SKILL.md 等）已经就位，并告诉我安装结果。",
+    "translatedAt": "2027-01-01T07:36:10.376Z",
+    "backTranslationDiff": 0.9545454545454546
   },
   "rodesignerai/roblox-skills": {
     "sourceHash": "ece82a95dbcdc754",
@@ -11079,5 +11079,12 @@
     "prompt": "请从 GitHub 仓库 https://github.com/therealelliot13/whole-form-soft-skeuomorphism 下载这个 Skill 的全部文件，并保存到当前项目的 .claude/skills/whole-form-soft-skeuomorphism/ 目录下完成安装。安装完成后，请确认目录结构和文件是否完整，并告诉我怎么使用它。\n\n【使用场景】当你要为 macOS 或 iOS App 设计图标，需要做概念发散、确定视觉方向、参考图改编、写图像生成提示词、评审或打磨图标时，就可以用这个 Skill。",
     "translatedAt": "2026-12-31T07:07:44.614Z",
     "backTranslationDiff": 0.19047619047619047
+  },
+  "jakeschincariol/card-skill": {
+    "sourceHash": "fb55bddf3d5e6ac4",
+    "chineseDescription": "11 个 Claude skill（技能），能帮你找到最稀有的 Pokémon 卡牌发售（drop），追踪它们的库存情况，在发售的瞬间帮你把订单排好，并在价格最高点转卖。没有你的同意，不会买也不会卖任何东西。",
+    "prompt": "请从 GitHub 仓库 https://github.com/jakeschincariol/card-skill 下载 card-skill 的全部文件，并保存到 .claude/skills/card-skill/ 目录下完成安装。下载完成后，请确认目录结构正确，并告诉我安装结果。",
+    "translatedAt": "2027-01-01T07:36:13.348Z",
+    "backTranslationDiff": 0.92
   }
 }
