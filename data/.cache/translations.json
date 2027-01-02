@@ -11086,5 +11086,40 @@
     "prompt": "请从 GitHub 仓库 https://github.com/jakeschincariol/card-skill 下载 card-skill 的全部文件，并保存到 .claude/skills/card-skill/ 目录下完成安装。下载完成后，请确认目录结构正确，并告诉我安装结果。",
     "translatedAt": "2027-01-01T07:36:13.348Z",
     "backTranslationDiff": 0.92
+  },
+  "anhnx000/viet-nhu-nguoi-vietnamese-humanizer": {
+    "sourceHash": "c406066a876f8687",
+    "chineseDescription": "这是一个越南语 humanizer（去 AI 味）skill，适用于 Claude Code、Codex 和 Cursor。它能把读起来像 AI 写的越南语改写成自然的人话，同时保留人名、数字、日期和否定表达。项目附带 Vietnamese Humanizer Benchmark（76 个测试用例，在 Claude 和 GPT 上跑过），不搞 AI 检测器那套花招。采用 MIT 协议，转载需保留署名链接。越南语原话：Viết tiếng Việt bớt giọng AI（写越南语少点 AI 腔）。",
+    "prompt": "请从 GitHub 仓库 https://github.com/anhnx000/viet-nhu-nguoi-vietnamese-humanizer 下载这个 skill 的全部文件，保存到当前项目的 .claude/skills/viet-nhu-nguoi-vietnamese-humanizer/ 目录下完成安装。你可以用 git clone 或直接下载仓库压缩包再解压，确保 SKILL.md 等文件放在该目录里。安装完成后告诉我装好了，并简单说明怎么用。",
+    "translatedAt": "2027-01-02T06:47:56.084Z",
+    "backTranslationDiff": 0.8181818181818181
+  },
+  "og-response/motion-designer": {
+    "sourceHash": "732c2598004efdd8",
+    "chineseDescription": "Ogorama：给 Claude Code 和 Codex 用的 AI 视频技能（skill）。输入一行文字，直接输出成品 MP4：动效设计（motion design）、产品发布视频、Blender 里的照片级 3D、音乐和音效，全部用代码搞定。",
+    "prompt": "请帮我安装 motion-designer 这个 Claude Code 技能（skill）。\n\n1. 从 GitHub 仓库 https://github.com/og-response/motion-designer 下载全部文件。\n2. 保存到当前项目的 .claude/skills/motion-designer/ 目录下（如果目录不存在就创建）。\n3. 确认 SKILL.md 等文件都在正确位置，并告诉我安装完成。\n\n注意：不要假设我已经装过，请自己下载安装。",
+    "translatedAt": "2027-01-02T06:47:59.568Z",
+    "backTranslationDiff": 0.85
+  },
+  "pestopost/claude-marketing-skills": {
+    "sourceHash": "326f8897240f11a5",
+    "chineseDescription": "这是一套免费的 Claude 社交媒体技能包（Skill），帮你做社媒账号审计（audit）、数据报告（report）、文案去 AI 味（humanizer）、钩子标题（hooks）、内容二次利用（repurposing）、主页优化（profile）和内容计划（content plan）。说白了就是给做社媒的人准备的一堆现成工具，装上就能用。",
+    "prompt": "请帮我安装 claude-marketing-skills 这个 Claude Code Skill。请你自己去 GitHub 仓库 https://github.com/pestopost/claude-marketing-skills 下载文件，并把它们保存到 .claude/skills/claude-marketing-skills/ 目录下完成安装。不要假设我已经装好了，请直接执行下载和保存操作，装完后告诉我安装了哪些技能以及怎么用。",
+    "translatedAt": "2027-01-02T06:48:03.085Z",
+    "backTranslationDiff": 0.6153846153846154
+  },
+  "dososo/blcaptain-book-pages": {
+    "sourceHash": "0df990b62a6f6246",
+    "chineseDescription": "书页图文 · 把一篇文章排成书刊内页风格的多页图片，提供 16 套版式，可直接发到 X 和小红书。适用于 Claude Code / Codex 的 Agent Skill（智能体技能）。把文章转成书页风格的图片。",
+    "prompt": "请帮我安装一个 Claude Code Skill（智能体技能）：blcaptain-book-pages。请你自己去 GitHub 仓库 https://github.com/dososo/blcaptain-book-pages 下载全部文件，保存到 .claude/skills/blcaptain-book-pages/ 目录下，完成安装。不要假设我已经装好了，直接下载并放好即可。装完后告诉我怎么用。",
+    "translatedAt": "2027-01-02T06:48:06.155Z",
+    "backTranslationDiff": 0.6428571428571428
+  },
+  "eddizege/photoskin": {
+    "sourceHash": "4ee2e526ef75b040",
+    "chineseDescription": "这是一个 Claude Code 技能（skill）：给一个普通的 3D 模型（3D model）加上逼真的表面材质（surface），全部用代码生成，不需要任何图片文件（image files）。基于 three.js，目前还是实验性的（experimental）。",
+    "prompt": "请帮我安装 photoskin 这个 Claude Code 技能。它的 GitHub 仓库地址是 https://github.com/eddizege/photoskin 。请你自己去这个仓库下载所有文件，保存到 .claude/skills/photoskin/ 目录下，完成安装。安装完成后告诉我怎么用。",
+    "translatedAt": "2027-01-02T06:48:09.425Z",
+    "backTranslationDiff": 0.8571428571428572
   }
 }

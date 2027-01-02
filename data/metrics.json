@@ -20316,6 +20316,43 @@
     "fetchedAt": "2027-01-01T07:32:17.922Z"
   },
   {
+    "repo": "anhnx000/viet-nhu-nguoi-vietnamese-humanizer",
+    "name": "viet-nhu-nguoi-vietnamese-humanizer",
+    "description": "Vietnamese humanizer skill for Claude Code, Codex and Cursor. Rewrites AI-sounding Vietnamese so it reads like a person wrote it, keeping names, numbers, dates and negations. Ships the Vietnamese Humanizer Benchmark (76 cases, run on Claude and GPT), no AI-detector tricks. MIT, copies keep the credit link. Viết tiếng Việt bớt giọng AI.",
+    "tags": [
+      "agent-skills",
+      "ai-humanizer",
+      "ai-writing",
+      "anti-slop",
+      "chatgpt",
+      "chong-giong-van-ai",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "copywriting",
+      "human-voice",
+      "humanize-ai-text",
+      "humanizer",
+      "llm",
+      "tieng-viet",
+      "viet-nhu-nguoi",
+      "vietnamese",
+      "vietnamese-humanizer",
+      "vietnamese-nlp",
+      "writing-assistant"
+    ],
+    "stars_total": 152,
+    "stars_added_7d": 0,
+    "issues_opened_7d": 0,
+    "issues_closed_7d": 0,
+    "issue_comments": 0,
+    "commits_7d": 30,
+    "commits_capped": true,
+    "last_push": "2027-01-02T06:03:23Z",
+    "pool": "ranked",
+    "fetchedAt": "2027-01-02T06:47:44.125Z"
+  },
+  {
     "repo": "anhnx000/viet-nhu-nguoi",
     "name": "viet-nhu-nguoi",
     "description": "Vietnamese humanizer skill for Claude Code, Codex and Cursor. Rewrites AI-sounding Vietnamese so it reads like a person wrote it, keeping names, numbers, dates and negations. Ships the Vietnamese Humanizer Benchmark (76 cases, run on Claude and GPT), no AI-detector tricks. MIT, copies keep the credit link. Viết tiếng Việt bớt giọng AI.",
@@ -21640,6 +21677,35 @@
     "last_push": "2026-10-15T08:00:35Z",
     "pool": "ranked",
     "fetchedAt": "2027-01-01T07:32:56.590Z"
+  },
+  {
+    "repo": "og-response/motion-designer",
+    "name": "motion-designer",
+    "description": "Ogorama: AI video skill for Claude Code & Codex. One line in, finished MP4 out: motion design, product launch videos, photoreal 3D in Blender, music and sound, all made by code.",
+    "tags": [
+      "agent-skills",
+      "ai-video",
+      "ai-video-generator",
+      "blender",
+      "claude-code",
+      "claude-code-video",
+      "claude-skills",
+      "codex",
+      "generative-music",
+      "motion-design",
+      "motion-graphics",
+      "product-video"
+    ],
+    "stars_total": 126,
+    "stars_added_7d": 0,
+    "issues_opened_7d": 0,
+    "issues_closed_7d": 0,
+    "issue_comments": 0,
+    "commits_7d": 11,
+    "commits_capped": false,
+    "last_push": "2027-01-02T03:28:57Z",
+    "pool": "ranked",
+    "fetchedAt": "2027-01-02T06:47:45.466Z"
   },
   {
     "repo": "prefecthq/colin",
@@ -24024,6 +24090,34 @@
     "fetchedAt": "2027-01-01T07:33:43.139Z"
   },
   {
+    "repo": "pestopost/claude-marketing-skills",
+    "name": "claude-marketing-skills",
+    "description": "Free Claude skills for social media: audit, report, humanizer, hooks, repurposing, profile and content plan",
+    "tags": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "content-marketing",
+      "humanizer",
+      "instagram",
+      "linkedin",
+      "marketing",
+      "social-media",
+      "social-media-marketing"
+    ],
+    "stars_total": 86,
+    "stars_added_7d": 0,
+    "issues_opened_7d": 0,
+    "issues_closed_7d": 0,
+    "issue_comments": 0,
+    "commits_7d": 4,
+    "commits_capped": false,
+    "last_push": "2027-01-02T03:25:01Z",
+    "pool": "ranked",
+    "fetchedAt": "2027-01-02T06:47:46.844Z"
+  },
+  {
     "repo": "phumwiwat/3d-inflate",
     "name": "3d-inflate",
     "description": "AI agent skill (SKILL.md) that turns PNG images and procedural or AI-generated models into low-poly, game-ready FiveM / GTA V props: Blender + Sollumz export, animation, PBR materials and particle effects.",
@@ -25071,6 +25165,29 @@
     "fetchedAt": "2027-01-01T07:35:13.570Z"
   },
   {
+    "repo": "eddizege/photoskin",
+    "name": "photoskin",
+    "description": "Claude Code skill: gives a plain 3D model a realistic surface made of code, no image files. three.js, experimental.",
+    "tags": [
+      "3d",
+      "claude-code",
+      "claude-skills",
+      "procedural-textures",
+      "threejs",
+      "webgl"
+    ],
+    "stars_total": 73,
+    "stars_added_7d": 0,
+    "issues_opened_7d": 0,
+    "issues_closed_7d": 0,
+    "issue_comments": 0,
+    "commits_7d": 1,
+    "commits_capped": false,
+    "last_push": "2026-12-30T17:35:47Z",
+    "pool": "ranked",
+    "fetchedAt": "2027-01-02T06:47:48.065Z"
+  },
+  {
     "repo": "ythx-101/agent-sop",
     "name": "agent-sop",
     "description": "Human-gated SOP skill for multi-agent coding: discovers installed agent CLIs (Claude Code, Codex, Gemini CLI…), assigns writer/reviewer/scout slots by capability, enforces cross-vendor review, evidence-based verification and human signoff before deploy. 人类守门的多 Agent 协作 SOP。",
@@ -26096,6 +26213,33 @@
     "last_push": "2027-01-01T07:25:36Z",
     "pool": "watchlist",
     "fetchedAt": "2027-01-01T07:34:49.996Z"
+  },
+  {
+    "repo": "dososo/blcaptain-book-pages",
+    "name": "blcaptain-book-pages",
+    "description": "书页图文 · 把一篇文章排成像书刊内页的多页图片，16 套版式，直接发 X 和小红书。适用于 Claude Code / Codex 的 Agent Skill。Turn articles into book-style page images.",
+    "tags": [
+      "agent-skills",
+      "article-to-image",
+      "blcaptain",
+      "chinese",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "codex-skills",
+      "typography",
+      "xiaohongshu"
+    ],
+    "stars_total": 62,
+    "stars_added_7d": 0,
+    "issues_opened_7d": 0,
+    "issues_closed_7d": 0,
+    "issue_comments": 0,
+    "commits_7d": 2,
+    "commits_capped": false,
+    "last_push": "2027-01-01T07:51:10Z",
+    "pool": "ranked",
+    "fetchedAt": "2027-01-02T06:47:50.136Z"
   },
   {
     "repo": "alchaincyf/tramstop-skill",
